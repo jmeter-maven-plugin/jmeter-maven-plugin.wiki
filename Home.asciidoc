@@ -4,11 +4,13 @@ The JMeter jar was build off of JMeter 2.3.2.
 
 Here are the steps needed to get the JMeter Maven plugin working for you.  This list is mostly borrowed from James’ original documentation on the subject.
 
-=1. Download the support jars and install them.=
+=1. Download the support jars and install them.
 
 Unzip the file, and then use mvn to install the jars in your repo using the following command (again, thanks James).
 
-`mvn deploy:deploy-file -DgroupId=org.apache.jmeter -DartifactId=jmeter -Dversion=2.3 -Dpackaging=jar -Dfile=jmeter-2.3.jar -DpomFile=jmeter-2.3.pom -Durl=file://<repo dir>`
+```bash
+mvn deploy:deploy-file -DgroupId=org.apache.jmeter -DartifactId=jmeter -Dversion=2.3 -Dpackaging=jar -Dfile=jmeter-2.3.jar -DpomFile=jmeter-2.3.pom -Durl=file://<repo dir>
+```
 
 `mvn deploy:deploy-file -DgroupId=jcharts -DartifactId=jcharts -Dversion=0.7.5 -Dpackaging=jar -Dfile=jcharts-0.7.5.jar -Durl=file://<repo dir>`
 
