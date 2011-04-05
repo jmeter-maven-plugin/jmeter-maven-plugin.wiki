@@ -118,6 +118,6 @@ Then, in your pom.xml, you can define that variable like so:
 </jmeterUserProperties>
 ```
 
-This has the same effect as using -D on the command line, as described here (search for section 2.4.7).
+This has the same effect as using -J on the command line, as described here (search for section 2.4.7).
 
 You should now have all you need to run maven-jmeter-plugin.
