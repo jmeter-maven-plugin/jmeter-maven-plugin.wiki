@@ -8,7 +8,7 @@ A place to discuss usage of the maven-jmeter-plugin, let people know how you use
 
 Homepage: http://groups.google.com/group/maven-jmeter-plugin-users[http://groups.google.com/group/maven-jmeter-plugin-users]
 
-Group Email: maven-jmeter-plugin-users@googlegroups.com[mailto:maven-jmeter-plugin-users@googlegroups.com]
+Group Email: maven-jmeter-plugin-users@googlegroups.com
 
 *Devs Group*
 
@@ -16,7 +16,7 @@ A place to discuss the development of the maven-jmeter-plugin, or ask about feat
 
 Homepage: http://groups.google.com/group/maven-jmeter-plugin-devs[http://groups.google.com/group/maven-jmeter-plugin-devs]
 
-Group Email: maven-jmeter-plugin-devs@googlegroups.com[mailto:maven-jmeter-plugin-devs@googlegroups.com]
+Group Email: maven-jmeter-plugin-devs@googlegroups.com
 
 *Build Server*
 
