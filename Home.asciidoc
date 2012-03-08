@@ -1,123 +1,31 @@
-The Maven JMeter Plugin allows you to automate JMeter tests in Maven.  It was originally borrowed from here
+*Website*
 
-The JMeter jar was build off of JMeter 2.3.2.
+Website for this project: http://jmeter.lazerycode.com/[http://jmeter.lazerycode.com/]
 
-Here are the steps needed to get the JMeter Maven plugin working for you.  This list is mostly borrowed from James’ original documentation on the subject.
+*Users Group*
 
-= 1. Download the support jars and install them.
+A place to discuss usage of the maven-jmeter-plugin, let people know how you use it here.
 
-Unzip the file, and then use mvn to install the jars in your repo using the following command (again, thanks James).
+Homepage: http://groups.google.com/group/maven-jmeter-plugin-users[http://groups.google.com/group/maven-jmeter-plugin-users]
 
-```bash
-mvn deploy:deploy-file \
-           -DgroupId=org.apache.jmeter \
-           -DartifactId=jmeter \
-           -Dversion=2.3 \
-           -Dpackaging=jar \
-           -Dfile=jmeter-2.3.jar \
-           -DpomFile=jmeter-2.3.pom \
-           -Durl=file://<repo dir>
-```
+Group Email: maven-jmeter-plugin-users@googlegroups.com[mailto:maven-jmeter-plugin-users@googlegroups.com]
 
-```bash
-mvn deploy:deploy-file \
-           -DgroupId=jcharts \
-           -DartifactId=jcharts \
-           -Dversion=0.7.5 \
-           -Dpackaging=jar \
-           -Dfile=jcharts-0.7.5.jar \
-           -Durl=file://<repo dir>
-```
-```bash 
-mvn deploy:deploy-file \
-           -DgroupId=org.apache.jorphan \
-           -DartifactId=jorphan \
-           -Dversion=2.3 \
-           -Dpackaging=jar \
-           -Dfile=jorphan-2.3.jar \
-           -Durl=file://<repo dir>
-```
+*Devs Group*
 
-```bash
-mvn deploy:deploy-file \
-            -DgroupId=org.mozilla.javascript \
-            -DartifactId=javascript \
-            -Dversion=1.0 \
-            -Dpackaging=jar \
-            -Dfile=javascript-1.0.jar \
-            -Durl=file://<repo dir>
-```
+A place to discuss the development of the maven-jmeter-plugin, or ask about features you would like to see added.
 
-= 2. Download the maven Jmeter Plugin and install it.
+Homepage: http://groups.google.com/group/maven-jmeter-plugin-devs[http://groups.google.com/group/maven-jmeter-plugin-devs]
 
-Unzip the file, and then use mvn to install this jar in your repo.
+Group Email: maven-jmeter-plugin-devs@googlegroups.com[mailto:maven-jmeter-plugin-devs@googlegroups.com]
 
-```bash 
-mvn deploy:deploy-file \
-          -DgroupId=org.apache.jmeter \
-          -DartifactId=maven-jmeter-plugin \
-          -Dversion=1.0 \
-          -Dpackaging=jar \
-          -Dfile=maven-jmeter-plugin-1.0.jar \
-          -DpomFile=maven-jmeter-plugin-1.0.pom \
-          -Durl=file://<repo dir>
-```
+*Build Server*
 
-= 3. Add the dependency to your project pom
+You can see the state of the current codebase by looking at the CI server - http://ci.lazerycode.com[http://ci.lazerycode.com]
 
-Add the following to your pom:
-```xml
-<plugin>
-    <groupId>org.apache.jmeter</groupId>
-    <artifactId>maven-jmeter-plugin</artifactId>
-    <version>1.0</version>
-    <executions>
-        <execution>
-            <id>jmeter-tests</id>
-            <phase>verify</phase>
-            <goals>
-                <goal>jmeter</goal>
-            </goals>
-       </execution>
-    </executions>
-    <configuration>
-        <reportDir>${project.build.directory}/jmeter-reports</reportDir>
-        <jmeterUserProperties>
-            <!-- for user properites -->
-        </jmeterUserProperties>
-    </configuration>
-</plugin>
-```
+*Full Documentation*
 
-I’ll go over some of the options later.
+Up to date documentation is available by checking out the code and running 
 
-= 4. Create some JMeter tests
+`mvn site:run`
 
-This one should be simple enough, unless you don’t know about JMeter.  It can be a bit daunting and counterintuitive at first, but once you start to get the hang of it, it will be like second nature, and you will realize how powerful the tool can be.
-
-Once you create your JMeter tests, you’ll want to copy them to `<Project Dir>/src/test/jmeter.`
-
-= 5. Copy over jmeter.properties
-
-Oh, you do have JMeter, right?  Else you wouldn’t have been able to do step 4.  Copy `<JMETER_HOME>/bin/jmeter.properties` to `<Project Dir>/src/test/jmeter`.  You can make any tweaks necessary to the jmeter.properties file you see fit.
-
-= 6. Run mvn verify
-
-All your tests should run in maven now!
-
-= `<jmeterUserProperties>`
-
-In this section, you can define properties in JMeter files.  For example, you could define a hostname in your JMeter test like this:
-
-`${__P(someVariableName, localhost)`
-
-Then, in your pom.xml, you can define that variable like so:
-```xml
-<jmeterUserProperties>
-   <someVariableName>hostname.com</someVariableName>
-</jmeterUserProperties>
-```
-
-This has the same effect as using -J on the command line, as described here (search for section 2.4.7).
-
-You should now have all you need to run maven-jmeter-plugin.
+on the command line, this information will also be mirrored on http://jmeter.lazerycode.com[http://jmeter.lazerycode.com] in the near future.
