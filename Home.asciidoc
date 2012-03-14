@@ -1,3 +1,5 @@
+https://github.com/Ronnie76er/jmeter-maven-plugin/wiki/Release-Notes[Release Notes]
+
 *Website*
 
 Website for this project: http://jmeter.lazerycode.com/[http://jmeter.lazerycode.com/]
