@@ -7,7 +7,7 @@
 
 * New group.id -> `com.lazerycode.jmeter`
 * New artifact.id -> `jmeter-maven-plugin`
-* Depends on the official Apache JMeter 2.6 artifacts (now available at http://repo1.maven.org/maven2/org/apache/jmeter/
+* Depends on the official Apache JMeter 2.6 artifacts (now available at http://repo1.maven.org/maven2/org/apache/jmeter/)
 * Incompatible configuration element changes
 * Custom property file locations cannnot be configured directly any more, they have to be put into `src/test/jmeter/`
 
