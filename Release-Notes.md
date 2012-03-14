@@ -9,8 +9,7 @@
 
   * New artifact.id -> `jmeter-maven-plugin`
 
-  * Depends on the official Apache JMeter 2.6 artifacts (now available at [http://repo1.maven.org/maven2/org/apache/jmeter/][repo1.maven.org/maven2/org/apache/jmeter/]
-
+  * Depends on the official Apache JMeter 2.6 artifacts (now available at http://repo1.maven.org/maven2/org/apache/jmeter/
   * Incompatible configuration element changes
 
       * Custom property file locations cannnot be configured directly any more, they have to be put into <<src/test/jmeter/>>
@@ -42,18 +41,21 @@
   * New properties
 
     (Used to configure Proxy)
+
     * proxyConfiguration->host
     * proxyConfiguration->port
     * proxyConfiguration->username
     * proxyConfiguration->password
     * proxyConfiguration->nonProxyHosts
 
-    * suppressJMeterOutput(Default: true) - suppress JMeter output to standard out.
-
     (Used to configure handling of remote testing)
+
     * remoteConfiguration->start
     * remoteConfiguration->stop
     * remoteConfiguration->startAll
     * remoteConfiguration->startAndStopOnce
+    
+    (Other)
 
+    * suppressJMeterOutput(Default: true) - suppress JMeter output to standard out.
     * testResultsTimestamp(Default: true) - enableReports/disable timestamping of the results filename(s).
