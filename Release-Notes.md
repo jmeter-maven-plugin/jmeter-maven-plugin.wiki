@@ -1,9 +1,9 @@
-## Version 1.4.1 Release Notes
+# Version 1.4.1 Release Notes
 
 * issue #34 - plugin now uses the jmeter.exit.check.pause set in the final jmeter.properties used by the plugin and is no longer hard coded to 2000.
 * issue #37 - plugin now uses a listener instead of scanning log files to work out when test has completed.
 
-## Version 1.4.0 Release Notes
+# Version 1.4.0 Release Notes
 
 * New group.id -> `com.lazerycode.jmeter`
 * New artifact.id -> `jmeter-maven-plugin`
@@ -11,7 +11,7 @@
 * Incompatible configuration element changes
 * Custom property file locations cannnot be configured directly any more, they have to be put into `src/test/jmeter/`
 
-### Renamed/moved properties
+## Renamed/moved properties
 
 * includes -> testFilesIncluded
 * excludes -> testFilesExcluded
@@ -26,9 +26,9 @@
 
 * jmeterDefaultPropertiesFile -> propertiesJMeter
 
-### New properties
+## New properties
 
-(Used to configure Proxy)
+### Used to configure Proxy
 
 * proxyConfiguration->host
 * proxyConfiguration->port
@@ -36,14 +36,14 @@
 * proxyConfiguration->password
 * proxyConfiguration->nonProxyHosts
 
-(Used to configure handling of remote testing)
+### Used to configure handling of remote testing
 
 * remoteConfiguration->start
 * remoteConfiguration->stop
 * remoteConfiguration->startAll
 * remoteConfiguration->startAndStopOnce
    
-(Other)
+### Other
 
 * suppressJMeterOutput(Default: true) - suppress JMeter output to standard out.
 * testResultsTimestamp(Default: true) - enableReports/disable timestamping of the results filename(s).
