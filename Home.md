@@ -2,9 +2,12 @@
 
 The current release of this plugin is **1.8.0**.  See the [release notes](https://github.com/Ronnie76er/jmeter-maven-plugin/wiki/Release-Notes) for change information.
 
-## Full Documentation
+## Documentation
 
-Up to date documentation is available by checking out the code and running the following command on the command line:
+[Basic Configuration](https://github.com/Ronnie76er/jmeter-maven-plugin/wiki/Basic-Configuration)
+[Advanced Configuration](https://github.com/Ronnie76er/jmeter-maven-plugin/wiki/Advanced-Configuration)
+
+Documentation is also available by checking out the code and running the following command on the command line:
 
     mvn site:run
 
