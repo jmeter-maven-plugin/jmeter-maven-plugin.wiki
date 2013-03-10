@@ -1,11 +1,11 @@
 # Selecting Tests To Run
 
 * [Running All Tests](#1)
-* [Specifying testFilesIncluded](#2)
-* [Specifying testFilesIncluded using regex](#3)
-* [Specifying testFilesExcluded](#4)
-* [Specifying testFilesExcluded using regex](#5)
-* [Specifying the testFilesDirectory](#6)
+* [Specifying &lt;testFilesIncluded&gt;](#2)
+* [Specifying &lt;testFilesIncluded&gt; Using Regex](#3)
+* [Specifying &lt;testFilesExcluded&gt;](#4)
+* [Specifying &lt;testFilesExcluded&gt; Using Regex](#5)
+* [Specifying The &lt;testFilesDirectory&gt;](#6)
 
 ***
 
@@ -48,7 +48,7 @@ So to run all the tests type:
 	mvn verify
 
 <a id="2"/>
-##Specifying testFilesIncluded
+##Specifying &lt;testFilesIncluded&gt;
 
 You can explicitly specify which tests in the **${project.base.directory}/src/test/jmeter** should be run by using the &lt;jMeterTestFiles&gt; tag:
 
@@ -88,7 +88,7 @@ You can explicitly specify which tests in the **${project.base.directory}/src/te
 This time when you type **mvn verify** only **test1.jmx** and **test2.jmx* will be run.
 
 <a id="3"/>
-##Specifying testFilesIncluded using regex
+##Specifying &lt;testFilesIncluded&gt; Using Regex
 
 You can also use a regex to specify which tests to include, below is a simple example showing how to include all tests starting with the text **foo**:
 
@@ -126,7 +126,7 @@ You can also use a regex to specify which tests to include, below is a simple ex
 
 
 <a id="4"/>
-##Specifying testFilesExcluded
+##Specifying &lt;testFilesExcluded&gt;
 
 Rather than specifying which tests should be run, you could alternatively specify which tests in the **${project.base.directory}/src/test/jmeter** you do not wish to run by using the &lt;excludeJMeterTestFiles&gt; tag:
 
@@ -157,7 +157,7 @@ Rather than specifying which tests should be run, you could alternatively specif
 This time when you type **mvn verify** all tests in the tests in the **${project.base.directory}/src/test/jmeter** apart from **test3.jmx** and **test4.jmx** will be run.
 
 <a id="5"/>
-##Specifying testFilesExcluded using regex
+##Specifying &lt;testFilesExcluded&gt; Using Regex
 
 You can also use a regex to specify which tests to exclude, below is a simple example showing how to include all tests ending with the text **bar**:
 
@@ -185,7 +185,7 @@ You can also use a regex to specify which tests to exclude, below is a simple ex
 	+---+
 
 <a id="6"/>
-##Specifying the testFilesDirectory
+##Specifying The &lt;testFilesDirectory&gt;
 
 You can specify the directory where the test files are located in your file system (by default the plugin will assume they are in **${project.base.directory}/src/test/jmeter**)
 
