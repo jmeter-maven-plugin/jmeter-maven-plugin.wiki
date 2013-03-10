@@ -36,4 +36,4 @@ Group Email: [maven-jmeter-plugin-devs@googlegroups.com](mailto:maven-jmeter-plu
 
 ## Build Server
 
-You can see the state of the current codebase by looking at the CI server - [http://ci.lazerycode.com](http://ci.lazerycode.com)
+You can see the state of the current codebase by looking at the [CI Server].(http://ci.lazerycode.com/overview.html)
