@@ -42,6 +42,6 @@
 
 ##Additional Configuration Options
 
-* Setting &lt;ignoreResultFailures&gt;
-* Setting &lt;suppressJMeterOutput&gt;
-* Setting &lt;skipTests&gt;
+* [Setting &lt;ignoreResultFailures&gt;](Additional-Configuration-Options#wiki-1)
+* [Setting &lt;suppressJMeterOutput&gt;](Additional-Configuration-Options#wiki-2)
+* [Setting &lt;skipTests&gt;](Additional-Configuration-Options#wiki-3)
