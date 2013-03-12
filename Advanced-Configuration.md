@@ -20,7 +20,7 @@
 
 * [How To &lt;overrideRootLogLevel&gt;](Log-Levels#wiki-1)
 
-## Modify Properties
+## Modifying Properties
 
 * Adding Additional Properties To &lt;propertiesJMeter&gt;
 * Adding Additional Properties To &lt;propertiesSaveService&gt;
