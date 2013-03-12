@@ -1,12 +1,12 @@
 #Setting the &lt;proxyConfig&gt;
 
-If you configure proxy settings to be used by JMeter, the proxy settings will be used to run *every* test.
+If you configure proxy settings to be used by JMeter, the proxy settings will be used to run **every** test.
 
 Setting a proxy host is mandatory, if you do not set a proxy host the rest of the proxy configuration will be ignored.  If you do not set a proxy port it will always default to port 80.
 
-&lt;username&gt; and &lt;password&gt; are optional settings that do not have to be set.
+**&lt;username&gt;** and **&lt;password&gt;** are optional settings that do not have to be set.
 
-You can also set an optional &lt;hostExclusions&lt; element to notify JMeter of hosts that should not be proxied, this is a regular expression based setting.
+You can also set an optional **&lt;hostExclusions&lt;** element to notify JMeter of hosts that should not be proxied, this is a regular expression based setting.
 
 	+---+
 	<project>
