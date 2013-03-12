@@ -247,3 +247,41 @@ Each property specified is merged into the JMeter properties file system.propert
 		[...]
 	</project>
 	+---+
+
+<a id="7">
+
+<a id="8">
+##Specifying A &lt;customPropertiesFile&gt;
+
+This will allow you to set an absolute path to JMeter custom (test dependent) properties file.  This is the equivalent of setting " --addprop my.properties" on the command line.
+
++---+
+	<project>
+		[...]
+		<build>
+			<pluginManagement>
+				<plugins>
+					<plugin>
+						<groupId>${project.groupId}</groupId>
+						<artifactId>${project.artifactId}</artifactId>
+						<version>${project.version}</version>
+						<executions>
+							<execution>
+								<id>jmeter-tests</id>
+								<phase>verify</phase>
+								<goals>
+									<goal>jmeter</goal>
+								</goals>
+							</execution>
+						</executions>
+						<configuration>
+							<customPropertiesFile>/user/home/myuser/remote.properties</customPropertiesFile>
+						</configuration>
+					</plugin>
+				</plugins>
+			</pluginManagement>
+		</build>
+		[...]
+	</project>
+	+---+
+
