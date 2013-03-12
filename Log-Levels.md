@@ -45,4 +45,4 @@ Setting the root log level will always override any settings for individual cate
 <a id="2"/>
 ##Individual Log Levels
 
-You can override individual log levels by setting them in your jmeter.properties file.  If you want to override them in the POM have a look at Adding Additional Properties To **&lt;propertiesJMeter&gt;**.
+You can override individual log levels by setting them in your jmeter.properties file.  If you want to override them in the POM have a look at Adding [Additional Properties To **&lt;propertiesJMeter&gt;**](Modifying-Properties#wiki-1).
