@@ -255,7 +255,7 @@ Each property specified is merged into the JMeter properties file system.propert
 
 This will allow you to set an absolute path to JMeter custom (test dependent) properties file.  This is the equivalent of setting " --addprop my.properties" on the command line.
 
-+---+
+	+---+
 	<project>
 		[...]
 		<build>
@@ -284,4 +284,3 @@ This will allow you to set an absolute path to JMeter custom (test dependent) pr
 		[...]
 	</project>
 	+---+
-
