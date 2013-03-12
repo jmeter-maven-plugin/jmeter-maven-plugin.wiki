@@ -22,7 +22,7 @@
 
 ## Modifying Properties
 
-* [Using Your Own Properties Files]((Modifying-Properties#wiki-1))
+* [Using Your Own Properties Files](Modifying-Properties#wiki-1)
 * [Adding Additional Properties To &lt;propertiesJMeter&gt;](Modifying-Properties#wiki-2)
 * [Adding Additional Properties To &lt;propertiesSaveService&gt;](Modifying-Properties#wiki-3)
 * [Adding Additional Properties To &lt;propertiesUpgrade&gt;](Modifying-Properties#wiki-4)
