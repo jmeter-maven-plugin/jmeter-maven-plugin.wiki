@@ -212,7 +212,7 @@ Each property specified is merged into the JMeter properties file **global.prope
 <a id="6">
 ##Adding Additional Properties To &lt;propertiesSystem&gt;
 
-JMeter can set system properties, these are global environment properties accessible by all applications running in the same JVM (They are not accessible outside the JVM).  To set system properties you will need to specify each property in your **pom.xml** in the config element **&lt;propertiesSystem&gt;**. (The example below shows a property called **my.system.property** being set).
+JMeter can set system properties, these are global environment properties accessible by all applications running in the same JVM (They are not accessible outside the JVM).  To set system properties you will need to specify each property in your **pom.xml** in the config element **&lt;propertiesSystem&gt;** (The example below shows a property called **my.system.property** being set).
 
 Each property specified is merged into the JMeter properties file system.properties, it will overwrite any identical properties within the file.
 
