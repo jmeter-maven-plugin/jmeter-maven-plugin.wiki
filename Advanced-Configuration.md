@@ -11,36 +11,36 @@
 
 ## Test Results File Format
 
-* testResultsTimestamp
-* appendResultsTimestamp
-* resultsFileNameDateFormat
-* resultsFileFormat
+* Disabling The &lt;testResultsTimestamp&gt;
+* Enabling &lt;appendResultsTimestamp&gt;
+* Setting The &lt;resultsFileNameDateFormat&gt;
+* Choosing The &lt;resultsFileFormat&gt;
 
 ##Log Levels
 
-* overrideRootLogLevel
+* How To &lt;overrideRootLogLevel&gt;
 
 ## Modify Properties
 
-* propertiesJMeter
-* propertiesSaveService
-* propertiesUpgrade
-* propertiesUser
-* propertiesGlobal
-* propertiesSystem
-* propertiesReplacedByCustomFiles
-* customPropertiesFile
+* Adding Additional Properties To &lt;propertiesJMeter&gt;
+* Adding Additional Properties To &lt;propertiesSaveService&gt;
+* Adding Additional Properties To &lt;propertiesUpgrade&gt;
+* Adding Additional Properties To &lt;propertiesUser&gt;
+* Adding Additional Properties To &lt;propertiesGlobal&gt;
+* Adding Additional Properties To &lt;propertiesSystem&gt;
+* &lt;propertiesReplacedByCustomFiles&gt;
+* Specifying A &lt;customPropertiesFile&gt;
 
 ## Proxy Configuration
 
-* proxyConfig
+* Configuring The &lt;proxyConfig&gt;
 
 ## Remote Server Configuration
 
-* remoteConfig
+* Configuring The &lt;remoteConfig&gt;
 
 ## Additional Configuration options
 
-* ignoreResultFailures
-* suppressJMeterOutput
-* skipTests
+* Setting &lt;ignoreResultFailures&gt;
+* Setting &lt;suppressJMeterOutput&gt;
+* Setting &lt;skipTests&gt;
