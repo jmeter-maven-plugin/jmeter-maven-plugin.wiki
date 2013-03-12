@@ -1,6 +1,6 @@
-# Advanced Configuration
+#Advanced Configuration
 
-## Selecting Tests
+##Selecting Tests
 
 * [Running All Tests](Selecting-Tests-To-Run#wiki-1)
 * [Specifying &lt;testFilesIncluded&gt;](Selecting-Tests-To-Run#wiki-2)
@@ -9,7 +9,7 @@
 * [Specifying &lt;testFilesExcluded&gt; Using Regex](Selecting-Tests-To-Run#wiki-5)
 * [Specifying the &lt;testFilesDirectory&gt;](Selecting-Tests-To-Run#wiki-6)
 
-## Test Results File Format
+##Test Results File Format
 
 * Disabling The &lt;testResultsTimestamp&gt;
 * Enabling &lt;appendResultsTimestamp&gt;
@@ -20,7 +20,7 @@
 
 * [How To &lt;overrideRootLogLevel&gt;](Log-Levels#wiki-1)
 
-## Modifying Properties
+##Modifying Properties
 
 * [Using Your Own Properties Files](Modifying-Properties#wiki-1)
 * [Adding Additional Properties To &lt;propertiesJMeter&gt;](Modifying-Properties#wiki-2)
@@ -32,15 +32,15 @@
 * [Setting &lt;propertiesReplacedByCustomFiles&gt;](Modifying-Properties#wiki-8)
 * [Specifying A &lt;customPropertiesFile&gt;](Modifying-Properties#wiki-9)
 
-## Proxy Configuration
+##Proxy Configuration
 
 * [Setting The &lt;proxyConfig&gt;](Proxy-Configuration)
 
-## Remote Server Configuration
+##Remote Server Configuration
 
 * [Setting The &lt;remoteConfig&gt;](Remote-Server-Configuration)
 
-## Additional Configuration options
+##Additional Configuration Options
 
 * Setting &lt;ignoreResultFailures&gt;
 * Setting &lt;suppressJMeterOutput&gt;
