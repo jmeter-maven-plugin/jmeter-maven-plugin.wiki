@@ -4,19 +4,11 @@ The current release of this plugin is **1.8.0**.  See the [release notes](https:
 
 ## Documentation
 
-[Basic Configuration](https://github.com/Ronnie76er/jmeter-maven-plugin/wiki/Basic-Configuration)
+All the documentation you need to configure the plugin is available on this wiki.
 
-[Advanced Configuration](https://github.com/Ronnie76er/jmeter-maven-plugin/wiki/Advanced-Configuration)
+Beginners should start with the [Basic Configuration](https://github.com/Ronnie76er/jmeter-maven-plugin/wiki/Basic-Configuration) section.
 
-Documentation is also available by checking out the code and running the following command on the command line:
-
-    mvn site:run
-
-## Website
-
-This is a work in progress at the moment, using the mvn site:run command will give you more up to date information.
-
-[http://jmeter.lazerycode.com](http://jmeter.lazerycode.com)
+For advanced POM configuration settings have a look at the [Advanced Configuration](https://github.com/Ronnie76er/jmeter-maven-plugin/wiki/Advanced-Configuration) section.
 
 ## Users Group
 
@@ -37,3 +29,9 @@ Group Email: [maven-jmeter-plugin-devs@googlegroups.com](mailto:maven-jmeter-plu
 ## Build Server
 
 You can see the state of the current codebase by looking at the [CI Server](http://ci.lazerycode.com/overview.html).
+
+## Website
+
+This is a work in progress at the moment, please use the documentation links above for more up to date documentation.
+
+[http://jmeter.lazerycode.com](http://jmeter.lazerycode.com)
