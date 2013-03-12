@@ -275,7 +275,7 @@ This will allow you to set an absolute path to JMeter custom (test dependent) pr
 							</execution>
 						</executions>
 						<configuration>
-							<customPropertiesFile>/user/home/myuser/remote.properties</customPropertiesFile>
+							<customPropertiesFile>/user/home/myuser/myCustom.properties</customPropertiesFile>
 						</configuration>
 					</plugin>
 				</plugins>
