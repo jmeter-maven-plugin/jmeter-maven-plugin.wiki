@@ -11,10 +11,10 @@
 
 ##Test Results File Format
 
-* Disabling The &lt;testResultsTimestamp&gt;
-* Enabling &lt;appendResultsTimestamp&gt;
-* Setting The &lt;resultsFileNameDateFormat&gt;
-* Choosing The &lt;resultsFileFormat&gt;
+* [Disabling The &lt;testResultsTimestamp&gt;](Test-Results-File-Format#wiki-1)
+* [Enabling &lt;appendResultsTimestamp&gt;](Test-Results-File-Format#wiki-2)
+* [Setting The &lt;resultsFileNameDateFormat&gt;](Test-Results-File-Format#wiki-3)
+* [Choosing The &lt;resultsFileFormat&gt;](Test-Results-File-Format#wiki-4)
 
 ##Log Levels
 
