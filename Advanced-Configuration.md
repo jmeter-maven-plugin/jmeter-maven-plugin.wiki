@@ -2,12 +2,12 @@
 
 ## Selecting Tests
 
-* [Running All Tests](https://github.com/Ronnie76er/jmeter-maven-plugin/wiki/Selecting-Tests-To-Run#wiki-1)
-* [Specifying &lt;testFilesIncluded&gt;](https://github.com/Ronnie76er/jmeter-maven-plugin/wiki/Selecting-Tests-To-Run#wiki-2)
-* [Specifying &lt;testFilesIncluded&gt; Using Regex](https://github.com/Ronnie76er/jmeter-maven-plugin/wiki/Selecting-Tests-To-Run#wiki-3)
-* [Specifying &lt;testFilesExcluded&gt;](#https://github.com/Ronnie76er/jmeter-maven-plugin/wiki/Selecting-Tests-To-Run#wiki-4)
-* [Specifying &lt;testFilesExcluded&gt; Using Regex](#https://github.com/Ronnie76er/jmeter-maven-plugin/wiki/Selecting-Tests-To-Run#wiki-5)
-* [Specifying the &lt;testFilesDirectory&gt;](#https://github.com/Ronnie76er/jmeter-maven-plugin/wiki/Selecting-Tests-To-Run#wiki-6)
+* [Running All Tests](Selecting-Tests-To-Run#wiki-1)
+* [Specifying &lt;testFilesIncluded&gt;](Selecting-Tests-To-Run#wiki-2)
+* [Specifying &lt;testFilesIncluded&gt; Using Regex](Selecting-Tests-To-Run#wiki-3)
+* [Specifying &lt;testFilesExcluded&gt;](Selecting-Tests-To-Run#wiki-4)
+* [Specifying &lt;testFilesExcluded&gt; Using Regex](Selecting-Tests-To-Run#wiki-5)
+* [Specifying the &lt;testFilesDirectory&gt;](Selecting-Tests-To-Run#wiki-6)
 
 ## Test Results File Format
 
@@ -18,7 +18,7 @@
 
 ##Log Levels
 
-* [How To &lt;overrideRootLogLevel&gt;](https://github.com/Ronnie76er/jmeter-maven-plugin/wiki/Log-Levels#wiki-1)
+* [How To &lt;overrideRootLogLevel&gt;](Log-Levels#wiki-1)
 
 ## Modify Properties
 
@@ -33,11 +33,11 @@
 
 ## Proxy Configuration
 
-* [Setting The &lt;proxyConfig&gt;](https://github.com/Ronnie76er/jmeter-maven-plugin/wiki/Proxy-Configuration)
+* [Setting The &lt;proxyConfig&gt;](Proxy-Configuration)
 
 ## Remote Server Configuration
 
-* Setting The &lt;remoteConfig&gt;
+* [Setting The &lt;remoteConfig&gt;](Remote-Server-Configuration)
 
 ## Additional Configuration options
 
