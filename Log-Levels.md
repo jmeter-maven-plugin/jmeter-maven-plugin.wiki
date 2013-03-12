@@ -40,9 +40,9 @@ You can specify a root log level for debug purposes.
 	</project>
 	+---+
 
-Setting the root log level will always override any settings for individual category log levels (as a result if the &lt;overrideRootLogLevel&gt; is set all category log levels set elsewhere will be ignored.
+Setting the root log level will always override any settings for individual category log levels (as a result if the **&lt;overrideRootLogLevel&gt;** is set all category log levels set elsewhere will be ignored.
 
 <a id="2"/>
 ##Individual Log Levels
 
-You can override individual log levels by setting them in your jmeter.properties file.  If you want to override them in the POM have a look at Adding Additional Properties To &lt;propertiesJMeter&gt;.
+You can override individual log levels by setting them in your jmeter.properties file.  If you want to override them in the POM have a look at Adding Additional Properties To **&lt;propertiesJMeter&gt;**.
