@@ -33,7 +33,7 @@
 
 ## Proxy Configuration
 
-* Configuring The &lt;proxyConfig&gt;
+* [Configuring The &lt;proxyConfig&gt;](https://github.com/Ronnie76er/jmeter-maven-plugin/wiki/Proxy-Configuration)
 
 ## Remote Server Configuration
 
