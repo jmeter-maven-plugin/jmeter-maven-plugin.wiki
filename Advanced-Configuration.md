@@ -22,14 +22,15 @@
 
 ## Modifying Properties
 
-* Adding Additional Properties To &lt;propertiesJMeter&gt;(Modifying-Properties#wiki-1)
-* Adding Additional Properties To &lt;propertiesSaveService&gt;(Modifying-Properties#wiki-2)
-* Adding Additional Properties To &lt;propertiesUpgrade&gt;(Modifying-Properties#wiki-3)
-* Adding Additional Properties To &lt;propertiesUser&gt;(Modifying-Properties#wiki-4)
-* Adding Additional Properties To &lt;propertiesGlobal&gt;(Modifying-Properties#wiki-5)
-* Adding Additional Properties To &lt;propertiesSystem&gt;(Modifying-Properties#wiki-6)
-* &lt;propertiesReplacedByCustomFiles&gt;(Modifying-Properties#wiki-7)
-* Specifying A &lt;customPropertiesFile&gt;(Modifying-Properties#wiki-8)
+* [Using Your Own Properties Files]((Modifying-Properties#wiki-1))
+* [Adding Additional Properties To &lt;propertiesJMeter&gt;](Modifying-Properties#wiki-2)
+* [Adding Additional Properties To &lt;propertiesSaveService&gt;](Modifying-Properties#wiki-3)
+* [Adding Additional Properties To &lt;propertiesUpgrade&gt;](Modifying-Properties#wiki-4)
+* [Adding Additional Properties To &lt;propertiesUser&gt;](Modifying-Properties#wiki-5)
+* [Adding Additional Properties To &lt;propertiesGlobal&gt;](Modifying-Properties#wiki-6)
+* [Adding Additional Properties To &lt;propertiesSystem&gt;](Modifying-Properties#wiki-7)
+* [Setting &lt;propertiesReplacedByCustomFiles&gt;](Modifying-Properties#wiki-8)
+* [Specifying A &lt;customPropertiesFile&gt;](Modifying-Properties#wiki-9)
 
 ## Proxy Configuration
 
