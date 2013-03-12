@@ -264,7 +264,7 @@ Each property specified is merged into the JMeter properties file system.propert
 <a id="8">
 ##Setting &lt;propertiesReplacedByCustomFiles&gt;
 
-By default all properties specified in the settings above will be merged with any existing properties.  If you want them to be replaced instead you can do this by setting &lt;propertiesReplacedByCustomFiles&gt to true (it is false by default).
+By default all properties specified in the settings above will be merged with any existing properties.  If you want them to be replaced instead you can do this by setting **&lt;propertiesReplacedByCustomFiles&gt;** to true (it is false by default).
 
 	+---+
 	<project>
