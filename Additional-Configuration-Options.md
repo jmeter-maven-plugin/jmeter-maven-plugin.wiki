@@ -79,7 +79,7 @@ By default we suppress the JMeter output to keep the console readable.  If you d
 <a id="3">
 ##Setting &lt;skipTests&gt;
 
-You can now use the **&lt;skipTests&gt** configurations setting to make maven skip the performance tests.  Suggested configuration is as follows:
+You can now use the **&lt;skipTests&gt;** configurations setting to make maven skip the performance tests.  Suggested configuration is as follows:
 
     +---+
 	<project>
