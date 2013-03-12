@@ -18,7 +18,7 @@
 
 ##Log Levels
 
-* How To &lt;overrideRootLogLevel&gt;
+* [How To &lt;overrideRootLogLevel&gt;](https://github.com/Ronnie76er/jmeter-maven-plugin/wiki/Log-Levels#wiki-1)
 
 ## Modify Properties
 
