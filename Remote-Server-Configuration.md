@@ -13,9 +13,9 @@ Setting the **&lt;stopServersAfterTests&gt;** option will result in a --remoteex
 			<pluginManagement>
 				<plugins>
 					<plugin>
-						<groupId>${project.groupId}</groupId>
-						<artifactId>${project.artifactId}</artifactId>
-						<version>${project.version}</version>
+						<groupId>com.lazerycode.jmeter</groupId>
+						<artifactId>jmeter-maven-plugin</artifactId>
+						<version>1.8.0</version>
 						<executions>
 							<execution>
 								<id>jmeter-tests</id>
@@ -48,9 +48,9 @@ You can configure the plugin to perform a remote start and stop for each individ
 			<pluginManagement>
 				<plugins>
 					<plugin>
-						<groupId>${project.groupId}</groupId>
-						<artifactId>${project.artifactId}</artifactId>
-						<version>${project.version}</version>
+						<groupId>com.lazerycode.jmeter</groupId>
+						<artifactId>jmeter-maven-plugin</artifactId>
+						<version>1.8.0</version>
 						<executions>
 							<execution>
 								<id>jmeter-tests</id>
@@ -82,9 +82,9 @@ Instead of starting all remote servers, you can specify which ones to start by u
 			<pluginManagement>
 				<plugins>
 					<plugin>
-						<groupId>${project.groupId}</groupId>
-						<artifactId>${project.artifactId}</artifactId>
-						<version>${project.version}</version>
+						<groupId>com.lazerycode.jmeter</groupId>
+						<artifactId>jmeter-maven-plugin</artifactId>
+						<version>1.8.0</version>
 						<executions>
 							<execution>
 								<id>jmeter-tests</id>
