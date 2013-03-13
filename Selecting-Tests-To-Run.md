@@ -23,9 +23,9 @@ In the example below the execution phase has been set to verify:
 			<pluginManagement>
 				<plugins>
 					<plugin>
-						<groupId>${project.groupId}</groupId>
-						<artifactId>${project.artifactId}</artifactId>
-						<version>${project.version}</version>
+						<groupId>com.lazerycode.jmeter</groupId>
+						<artifactId>jmeter-maven-plugin</artifactId>
+						<version>1.8.0</version>
 						<executions>
 							<execution>
 								<id>jmeter-tests</id>
@@ -59,9 +59,9 @@ You can explicitly specify which tests in the **${project.base.directory}/src/te
 			<pluginManagement>
 				<plugins>
 					<plugin>
-						<groupId>${project.groupId}</groupId>
-						<artifactId>${project.artifactId}</artifactId>
-						<version>${project.version}</version>
+						<groupId>com.lazerycode.jmeter</groupId>
+						<artifactId>jmeter-maven-plugin</artifactId>
+						<version>1.8.0</version>
 						<executions>
 							<execution>
 								<id>jmeter-tests</id>
@@ -99,9 +99,9 @@ You can also use a regex to specify which tests to include, below is a simple ex
 			<pluginManagement>
 				<plugins>
 					<plugin>
-						<groupId>${project.groupId}</groupId>
-						<artifactId>${project.artifactId}</artifactId>
-						<version>${project.version}</version>
+						<groupId>com.lazerycode.jmeter</groupId>
+						<artifactId>jmeter-maven-plugin</artifactId>
+						<version>1.8.0</version>
 						<executions>
 							<execution>
 								<id>jmeter-tests</id>
@@ -137,9 +137,9 @@ Rather than specifying which tests should be run, you could alternatively specif
 			<pluginManagement>
 				<plugins>
 					<plugin>
-						<groupId>${project.groupId}</groupId>
-						<artifactId>${project.artifactId}</artifactId>
-						<version>${project.version}</version>
+						<groupId>com.lazerycode.jmeter</groupId>
+						<artifactId>jmeter-maven-plugin</artifactId>
+						<version>1.8.0</version>
 						<configuration>
 							<testFilesExcluded>
 								<excludeJMeterTestFile>test3.jmx</excludeJMeterTestFile>
@@ -168,9 +168,9 @@ You can also use a regex to specify which tests to exclude, below is a simple ex
 			<pluginManagement>
 				<plugins>
 					<plugin>
-						<groupId>${project.groupId}</groupId>
-						<artifactId>${project.artifactId}</artifactId>
-						<version>${project.version}</version>
+						<groupId>com.lazerycode.jmeter</groupId>
+						<artifactId>jmeter-maven-plugin</artifactId>
+						<version>1.8.0</version>
 						<configuration>
 							<testFilesExcluded>
 								<excludeJMeterTestFile>*bar.jmx</excludeJMeterTestFile>
@@ -196,9 +196,9 @@ You can specify the directory where the test files are located in your file syst
 			<pluginManagement>
 				<plugins>
 					<plugin>
-						<groupId>${project.groupId}</groupId>
-						<artifactId>${project.artifactId}</artifactId>
-						<version>${project.version}</version>
+						<groupId>com.lazerycode.jmeter</groupId>
+						<artifactId>jmeter-maven-plugin</artifactId>
+						<version>1.8.0</version>
 						<configuration>
 							<testFilesDirectory>/scratch/testfiles/</testFilesDirectory>
 						</configuration>
