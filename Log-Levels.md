@@ -17,9 +17,9 @@ You can specify a root log level for debug purposes.
 			<pluginManagement>
 				<plugins>
 					<plugin>
-						<groupId>${project.groupId}</groupId>
-						<artifactId>${project.artifactId}</artifactId>
-						<version>${project.version}</version>
+						<groupId>com.lazerycode.jmeter</groupId>
+						<artifactId>jmeter-maven-plugin</artifactId>
+						<version>1.8.0</version>
 						<executions>
 							<execution>
 								<id>jmeter-tests</id>
