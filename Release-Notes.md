@@ -1,5 +1,9 @@
 # Release Notes
 
+##Version 1.8.1 Release Notes
+
+* Issue #62 - Fixed bug where testResultsTimestamp was ignored
+
 ##Version 1.8.0 Release Notes
 
 * JMeter version 2.9 support added.
