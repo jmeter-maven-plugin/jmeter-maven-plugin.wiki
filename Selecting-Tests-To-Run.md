@@ -25,7 +25,7 @@ In the example below the execution phase has been set to verify:
 					<plugin>
 						<groupId>com.lazerycode.jmeter</groupId>
 						<artifactId>jmeter-maven-plugin</artifactId>
-						<version>1.8.0</version>
+						<version>1.8.1</version>
 						<executions>
 							<execution>
 								<id>jmeter-tests</id>
@@ -61,7 +61,7 @@ You can explicitly specify which tests in the **${project.base.directory}/src/te
 					<plugin>
 						<groupId>com.lazerycode.jmeter</groupId>
 						<artifactId>jmeter-maven-plugin</artifactId>
-						<version>1.8.0</version>
+						<version>1.8.1</version>
 						<executions>
 							<execution>
 								<id>jmeter-tests</id>
@@ -101,7 +101,7 @@ You can also use a regex to specify which tests to include, below is a simple ex
 					<plugin>
 						<groupId>com.lazerycode.jmeter</groupId>
 						<artifactId>jmeter-maven-plugin</artifactId>
-						<version>1.8.0</version>
+						<version>1.8.1</version>
 						<executions>
 							<execution>
 								<id>jmeter-tests</id>
@@ -139,7 +139,7 @@ Rather than specifying which tests should be run, you could alternatively specif
 					<plugin>
 						<groupId>com.lazerycode.jmeter</groupId>
 						<artifactId>jmeter-maven-plugin</artifactId>
-						<version>1.8.0</version>
+						<version>1.8.1</version>
 						<configuration>
 							<testFilesExcluded>
 								<excludeJMeterTestFile>test3.jmx</excludeJMeterTestFile>
@@ -170,7 +170,7 @@ You can also use a regex to specify which tests to exclude, below is a simple ex
 					<plugin>
 						<groupId>com.lazerycode.jmeter</groupId>
 						<artifactId>jmeter-maven-plugin</artifactId>
-						<version>1.8.0</version>
+						<version>1.8.1</version>
 						<configuration>
 							<testFilesExcluded>
 								<excludeJMeterTestFile>*bar.jmx</excludeJMeterTestFile>
@@ -198,7 +198,7 @@ You can specify the directory where the test files are located in your file syst
 					<plugin>
 						<groupId>com.lazerycode.jmeter</groupId>
 						<artifactId>jmeter-maven-plugin</artifactId>
-						<version>1.8.0</version>
+						<version>1.8.1</version>
 						<configuration>
 							<testFilesDirectory>/scratch/testfiles/</testFilesDirectory>
 						</configuration>
