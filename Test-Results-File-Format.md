@@ -21,7 +21,7 @@ By default this plugin will add a timestamp to each results file that it generat
 					<plugin>
 						<groupId>com.lazerycode.jmeter</groupId>
 						<artifactId>jmeter-maven-plugin</artifactId>
-						<version>1.8.0</version>
+						<version>1.8.1</version>
 						<executions>
 							<execution>
 								<id>jmeter-tests</id>
@@ -56,7 +56,7 @@ When **&lt;testResultsTimestamp&gt;** is set to true the default positioning of 
 					<plugin>
 						<groupId>com.lazerycode.jmeter</groupId>
 						<artifactId>jmeter-maven-plugin</artifactId>
-						<version>1.8.0</version>
+						<version>1.8.1</version>
 						<executions>
 							<execution>
 								<id>jmeter-tests</id>
@@ -91,7 +91,7 @@ The default format for the timestamp added to results filenames created by the p
 					<plugin>
 						<groupId>com.lazerycode.jmeter</groupId>
 						<artifactId>jmeter-maven-plugin</artifactId>
-						<version>1.8.0</version>
+						<version>1.8.1</version>
 						<executions>
 							<execution>
 								<id>jmeter-tests</id>
@@ -126,7 +126,7 @@ JMeter is capable of creating .jtl (an XML format) test results and csv test res
 					<plugin>
 						<groupId>com.lazerycode.jmeter</groupId>
 						<artifactId>jmeter-maven-plugin</artifactId>
-						<version>1.8.0</version>
+						<version>1.8.1</version>
 						<executions>
 							<execution>
 								<id>jmeter-tests</id>
