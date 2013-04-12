@@ -20,7 +20,7 @@ By default the this plugin will stop maven execution if any failures are found w
 					<plugin>
 						<groupId>com.lazerycode.jmeter</groupId>
 						<artifactId>jmeter-maven-plugin</artifactId>
-						<version>1.8.0</version>
+						<version>1.8.1</version>
 						<executions>
 							<execution>
 								<id>jmeter-tests</id>
@@ -55,7 +55,7 @@ By default we suppress the JMeter output to keep the console readable.  If you d
 					<plugin>
 						<groupId>com.lazerycode.jmeter</groupId>
 						<artifactId>jmeter-maven-plugin</artifactId>
-						<version>1.8.0</version>
+						<version>1.8.1</version>
 						<executions>
 							<execution>
 								<id>jmeter-tests</id>
@@ -93,7 +93,7 @@ You can now use the **&lt;skipTests&gt;** configurations setting to make maven s
 					<plugin>
 						<groupId>com.lazerycode.jmeter</groupId>
 						<artifactId>jmeter-maven-plugin</artifactId>
-						<version>1.8.0</version>
+						<version>1.8.1</version>
 						<executions>
 							<execution>
 								<id>jmeter-tests</id>
