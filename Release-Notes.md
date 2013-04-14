@@ -15,7 +15,7 @@
 * Set default timestamp to an ISO_8601 timestamp.  The formatter now used is a JodaTime DateTimeFormatter (See http://joda-time.sourceforge.net/apidocs/org/joda/time/format/DateTimeFormat.html)
 * Added the ability to override the root log level, new configuration option added: **&lt;overrideRootLogLevel&gt;DEBUG&lt;/overrideRootLogLevel&gt;**.  Valid log levels are **FATAL_ERROR**, **ERROR**, **WARN**, **INFO** and **DEBUG**.
 * Failure scanner refactored to use a Boyer-Moore algorithm to increase performance on large results files.
-* Added the ability to set the result file format using **&lt;resultsFileFormat&gt;CSV&lt;/resultsFileFormat&gt;**.  Valid options are **XML**|**CSV**, it will default to XML.
+* Added the ability to set the result file format using **&lt;resultsFileFormat&gt;CSV&lt;/resultsFileFormat&gt;**.  Valid options are **XML** | **CSV**, it will default to XML.
 * Modified remote configuration settings, configuration options are now self explanitory:
 
 		<remoteConfiguration>
