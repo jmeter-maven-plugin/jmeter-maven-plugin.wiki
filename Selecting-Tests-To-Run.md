@@ -85,7 +85,7 @@ You can explicitly specify which tests in the **${project.base.directory}/src/te
 	</project>
 	+---+
 
-This time when you type **mvn verify** only **test1.jmx** and **test2.jmx* will be run.
+This time when you type **mvn verify** only **test1.jmx** and **test2.jmx** will be run.
 
 <a id="3"/>
 ##Specifying &lt;testFilesIncluded&gt; Using Regex
