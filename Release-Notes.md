@@ -1,5 +1,10 @@
 # Release Notes
 
+##Next Version (Release Date TBC) Release Notes
+
+* Issue #56 - Now using a ProcessBuilder to isolate the JVM JMeter runs in.
+* Merge Pull request #70 from Erik G. H. Meade - Add requiresDirectInvocation true to JMeterMojo 
+
 ##Version 1.8.1 Release Notes
 
 * Issue #62 - Fixed bug where testResultsTimestamp was ignored
