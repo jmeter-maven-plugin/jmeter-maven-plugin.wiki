@@ -35,29 +35,27 @@ Each property specified is merged into the JMeter properties file **jmeter.prope
 	<project>
 		[...]
 		<build>
-			<pluginManagement>
-				<plugins>
-					<plugin>
-						<groupId>com.lazerycode.jmeter</groupId>
-						<artifactId>jmeter-maven-plugin</artifactId>
-						<version>1.8.1</version>
-						<executions>
-							<execution>
-								<id>jmeter-tests</id>
-								<phase>verify</phase>
-								<goals>
-									<goal>jmeter</goal>
-								</goals>
-							</execution>
-						</executions>
-						<configuration>
-							<propertiesJmeter>
-								<log_level.jmeter>DEBUG</log_level.jmeter>
-							</propertiesJmeter>
-						</configuration>
-					</plugin>
-				</plugins>
-			</pluginManagement>
+			<plugins>
+				<plugin>
+					<groupId>com.lazerycode.jmeter</groupId>
+					<artifactId>jmeter-maven-plugin</artifactId>
+					<version>1.8.1</version>
+					<executions>
+						<execution>
+							<id>jmeter-tests</id>
+							<phase>verify</phase>
+							<goals>
+								<goal>jmeter</goal>
+							</goals>
+						</execution>
+					</executions>
+					<configuration>
+						<propertiesJmeter>
+							<log_level.jmeter>DEBUG</log_level.jmeter>
+						</propertiesJmeter>
+					</configuration>
+				</plugin>
+			</plugins>
 		</build>
 		[...]
 	</project>
@@ -74,29 +72,27 @@ Each property specified is merged into the JMeter properties file **saveservice.
 	<project>
 		[...]
 		<build>
-			<pluginManagement>
-				<plugins>
-					<plugin>
-						<groupId>com.lazerycode.jmeter</groupId>
-						<artifactId>jmeter-maven-plugin</artifactId>
-						<version>1.8.1</version>
-						<executions>
-							<execution>
-								<id>jmeter-tests</id>
-								<phase>verify</phase>
-								<goals>
-									<goal>jmeter</goal>
-								</goals>
-							</execution>
-						</executions>
-						<configuration>
-							<propertiesSaveService>
-								<HTTPSampler2>org.apache.jmeter.protocol.http.sampler.HTTPSampler2</HTTPSampler2>
-							</propertiesSaveService>
-						</configuration>
-					</plugin>
-				</plugins>
-			</pluginManagement>
+			<plugins>
+				<plugin>
+					<groupId>com.lazerycode.jmeter</groupId>
+					<artifactId>jmeter-maven-plugin</artifactId>
+					<version>1.8.1</version>
+					<executions>
+						<execution>
+							<id>jmeter-tests</id>
+							<phase>verify</phase>
+							<goals>
+								<goal>jmeter</goal>
+							</goals>
+						</execution>
+					</executions>
+					<configuration>
+						<propertiesSaveService>
+							<HTTPSampler2>org.apache.jmeter.protocol.http.sampler.HTTPSampler2</HTTPSampler2>
+						</propertiesSaveService>
+					</configuration>
+				</plugin>
+			</plugins>
 		</build>
 		[...]
 	</project>
@@ -113,29 +109,27 @@ Each property specified is merged into the JMeter properties file **upgrade.prop
 	<project>
 		[...]
 		<build>
-			<pluginManagement>
-				<plugins>
-					<plugin>
-						<groupId>com.lazerycode.jmeter</groupId>
-						<artifactId>jmeter-maven-plugin</artifactId>
-						<version>1.8.1</version>
-						<executions>
-							<execution>
-								<id>jmeter-tests</id>
-								<phase>verify</phase>
-								<goals>
-									<goal>jmeter</goal>
-								</goals>
-							</execution>
-						</executions>
-						<configuration>
-							<propertiesUpgrade>
-								<my.old.ClassName>my.new.ClassName</my.old.ClassName>
-							</propertiesUpgrade>
-						</configuration>
-					</plugin>
-				</plugins>
-			</pluginManagement>
+			<plugins>
+				<plugin>
+					<groupId>com.lazerycode.jmeter</groupId>
+					<artifactId>jmeter-maven-plugin</artifactId>
+					<version>1.8.1</version>
+					<executions>
+						<execution>
+							<id>jmeter-tests</id>
+							<phase>verify</phase>
+							<goals>
+								<goal>jmeter</goal>
+							</goals>
+						</execution>
+					</executions>
+					<configuration>
+						<propertiesUpgrade>
+							<my.old.ClassName>my.new.ClassName</my.old.ClassName>
+						</propertiesUpgrade>
+					</configuration>
+				</plugin>
+			</plugins>
 		</build>
 		[...]
 	</project>
@@ -152,30 +146,28 @@ Each property specified is merged into the JMeter properties file **user.propert
 	<project>
 		[...]
 		<build>
-			<pluginManagement>
-				<plugins>
-					<plugin>
-						<groupId>com.lazerycode.jmeter</groupId>
-						<artifactId>jmeter-maven-plugin</artifactId>
-						<version>1.8.1</version>
-						<executions>
-							<execution>
-								<id>jmeter-tests</id>
-								<phase>verify</phase>
-								<goals>
-									<goal>jmeter</goal>
-								</goals>
-							</execution>
-						</executions>
-						<configuration>
-							<propertiesUser>
-								<threads>10</threads>
-								<testIterations>5</testIterations>
-							</propertiesUser>
-						</configuration>
-					</plugin>
-				</plugins>
-			</pluginManagement>
+			<plugins>
+				<plugin>
+					<groupId>com.lazerycode.jmeter</groupId>
+					<artifactId>jmeter-maven-plugin</artifactId>
+					<version>1.8.1</version>
+					<executions>
+						<execution>
+							<id>jmeter-tests</id>
+							<phase>verify</phase>
+							<goals>
+								<goal>jmeter</goal>
+							</goals>
+						</execution>
+					</executions>
+					<configuration>
+						<propertiesUser>
+							<threads>10</threads>
+							<testIterations>5</testIterations>
+						</propertiesUser>
+					</configuration>
+				</plugin>
+			</plugins>
 		</build>
 		[...]
 	</project>
@@ -193,30 +185,28 @@ Each property specified is merged into the JMeter properties file **global.prope
 	<project>
 		[...]
 		<build>
-			<pluginManagement>
-				<plugins>
-					<plugin>
-						<groupId>com.lazerycode.jmeter</groupId>
-						<artifactId>jmeter-maven-plugin</artifactId>
-						<version>1.8.1</version>
-						<executions>
-							<execution>
-								<id>jmeter-tests</id>
-								<phase>verify</phase>
-								<goals>
-									<goal>jmeter</goal>
-								</goals>
-							</execution>
-						</executions>
-						<configuration>
-							<propertiesGlobal>
-								<threads>10</threads>
-								<testIterations>5</testIterations>
-							</propertiesGlobal>
-						</configuration>
-					</plugin>
-				</plugins>
-			</pluginManagement>
+			<plugins>
+				<plugin>
+					<groupId>com.lazerycode.jmeter</groupId>
+					<artifactId>jmeter-maven-plugin</artifactId>
+					<version>1.8.1</version>
+					<executions>
+						<execution>
+							<id>jmeter-tests</id>
+							<phase>verify</phase>
+							<goals>
+								<goal>jmeter</goal>
+							</goals>
+						</execution>
+					</executions>
+					<configuration>
+						<propertiesGlobal>
+							<threads>10</threads>
+							<testIterations>5</testIterations>
+						</propertiesGlobal>
+					</configuration>
+				</plugin>
+			</plugins>
 		</build>
 		[...]
 	</project>
@@ -233,29 +223,27 @@ Each property specified is merged into the JMeter properties file system.propert
 	<project>
 		[...]
 		<build>
-			<pluginManagement>
-				<plugins>
-					<plugin>
-						<groupId>com.lazerycode.jmeter</groupId>
-						<artifactId>jmeter-maven-plugin</artifactId>
-						<version>1.8.1</version>
-						<executions>
-							<execution>
-								<id>jmeter-tests</id>
-								<phase>verify</phase>
-								<goals>
-									<goal>jmeter</goal>
-								</goals>
-							</execution>
-						</executions>
-						<configuration>
-							<propertiesSystem>
-								<my.system.property>my.system.property.value</my.system.property>
-							</propertiesSystem>
-						</configuration>
-					</plugin>
-				</plugins>
-			</pluginManagement>
+			<plugins>
+				<plugin>
+					<groupId>com.lazerycode.jmeter</groupId>
+					<artifactId>jmeter-maven-plugin</artifactId>
+					<version>1.8.1</version>
+					<executions>
+						<execution>
+							<id>jmeter-tests</id>
+							<phase>verify</phase>
+							<goals>
+								<goal>jmeter</goal>
+							</goals>
+						</execution>
+					</executions>
+					<configuration>
+						<propertiesSystem>
+							<my.system.property>my.system.property.value</my.system.property>
+						</propertiesSystem>
+					</configuration>
+				</plugin>
+			</plugins>
 		</build>
 		[...]
 	</project>
@@ -270,27 +258,25 @@ By default all properties specified in the settings above will be merged with an
 	<project>
 		[...]
 		<build>
-			<pluginManagement>
-				<plugins>
-					<plugin>
-						<groupId>com.lazerycode.jmeter</groupId>
-						<artifactId>jmeter-maven-plugin</artifactId>
-						<version>1.8.1</version>
-						<executions>
-							<execution>
-								<id>jmeter-tests</id>
-								<phase>verify</phase>
-								<goals>
-									<goal>jmeter</goal>
-								</goals>
-							</execution>
-						</executions>
-						<configuration>
-							<propertiesReplacedByCustomFiles>${basedir}true</propertiesReplacedByCustomFiles>
-						</configuration>
-					</plugin>
-				</plugins>
-			</pluginManagement>
+			<plugins>
+				<plugin>
+					<groupId>com.lazerycode.jmeter</groupId>
+					<artifactId>jmeter-maven-plugin</artifactId>
+					<version>1.8.1</version>
+					<executions>
+						<execution>
+							<id>jmeter-tests</id>
+							<phase>verify</phase>
+							<goals>
+								<goal>jmeter</goal>
+							</goals>
+						</execution>
+					</executions>
+					<configuration>
+						<propertiesReplacedByCustomFiles>${basedir}true</propertiesReplacedByCustomFiles>
+					</configuration>
+				</plugin>
+			</plugins>
 		</build>
 		[...]
 	</project>
@@ -305,27 +291,25 @@ This will allow you to set an absolute path to JMeter custom (test dependent) pr
 	<project>
 		[...]
 		<build>
-			<pluginManagement>
-				<plugins>
-					<plugin>
-						<groupId>com.lazerycode.jmeter</groupId>
-						<artifactId>jmeter-maven-plugin</artifactId>
-						<version>1.8.1</version>
-						<executions>
-							<execution>
-								<id>jmeter-tests</id>
-								<phase>verify</phase>
-								<goals>
-									<goal>jmeter</goal>
-								</goals>
-							</execution>
-						</executions>
-						<configuration>
-							<customPropertiesFile>/user/home/myuser/myCustom.properties</customPropertiesFile>
-						</configuration>
-					</plugin>
-				</plugins>
-			</pluginManagement>
+			<plugins>
+				<plugin>
+					<groupId>com.lazerycode.jmeter</groupId>
+					<artifactId>jmeter-maven-plugin</artifactId>
+					<version>1.8.1</version>
+					<executions>
+						<execution>
+							<id>jmeter-tests</id>
+							<phase>verify</phase>
+							<goals>
+								<goal>jmeter</goal>
+							</goals>
+						</execution>
+					</executions>
+					<configuration>
+						<customPropertiesFile>/user/home/myuser/myCustom.properties</customPropertiesFile>
+					</configuration>
+				</plugin>
+			</plugins>
 		</build>
 		[...]
 	</project>
