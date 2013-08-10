@@ -1,6 +1,6 @@
 ## Release Notes
 
-The current release of this plugin is **1.8.1**.  See the [release notes](Release-Notes#wiki) for change information.  This plugin requires **JDK 1.6** or higher.
+The current release of this plugin is **1.8.1**.  See the [release notes](Release-Notes#wiki-1) for change information.  This plugin requires **JDK 1.6** or higher.
 
 ## Documentation
 
