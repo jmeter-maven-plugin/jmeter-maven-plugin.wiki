@@ -10,30 +10,28 @@ Setting the **&lt;stopServersAfterTests&gt;** option will result in a --remoteex
 	<project>
 		[...]
 		<build>
-			<pluginManagement>
-				<plugins>
-					<plugin>
-						<groupId>com.lazerycode.jmeter</groupId>
-						<artifactId>jmeter-maven-plugin</artifactId>
-						<version>1.8.1</version>
-						<executions>
-							<execution>
-								<id>jmeter-tests</id>
-								<phase>verify</phase>
-								<goals>
-									<goal>jmeter</goal>
-								</goals>
-							</execution>
-						</executions>
-						<configuration>
-							<remoteConfiguration>
-								<startServersBeforeTests>true</startServersBeforeTests>
-								<stopServersAfterTests>true</stopServersAfterTests>
-							</remoteConfiguration>
-						</configuration>
-					</plugin>
-				</plugins>
-			</pluginManagement>
+			<plugins>
+				<plugin>
+					<groupId>com.lazerycode.jmeter</groupId>
+					<artifactId>jmeter-maven-plugin</artifactId>
+					<version>1.8.1</version>
+					<executions>
+						<execution>
+							<id>jmeter-tests</id>
+							<phase>verify</phase>
+							<goals>
+								<goal>jmeter</goal>
+							</goals>
+						</execution>
+					</executions>
+					<configuration>
+						<remoteConfiguration>
+							<startServersBeforeTests>true</startServersBeforeTests>
+							<stopServersAfterTests>true</stopServersAfterTests>
+						</remoteConfiguration>
+					</configuration>
+				</plugin>
+			</plugins>
 		</build>
 		[...]
 	</project>
@@ -45,29 +43,27 @@ You can configure the plugin to perform a remote start and stop for each individ
 	<project>
 		[...]
 		<build>
-			<pluginManagement>
-				<plugins>
-					<plugin>
-						<groupId>com.lazerycode.jmeter</groupId>
-						<artifactId>jmeter-maven-plugin</artifactId>
-						<version>1.8.1</version>
-						<executions>
-							<execution>
-								<id>jmeter-tests</id>
-								<phase>verify</phase>
-								<goals>
-									<goal>jmeter</goal>
-								</goals>
-							</execution>
-						</executions>
-						<configuration>
-							<remoteConfiguration>
-								<startAndStopServersForEachTest>false</startAndStopServersForEachTest>
-							</remoteConfiguration>
-						</configuration>
-					</plugin>
-				</plugins>
-			</pluginManagement>
+			<plugins>
+				<plugin>
+					<groupId>com.lazerycode.jmeter</groupId>
+					<artifactId>jmeter-maven-plugin</artifactId>
+					<version>1.8.1</version>
+					<executions>
+						<execution>
+							<id>jmeter-tests</id>
+							<phase>verify</phase>
+							<goals>
+								<goal>jmeter</goal>
+							</goals>
+						</execution>
+					</executions>
+					<configuration>
+						<remoteConfiguration>
+							<startAndStopServersForEachTest>false</startAndStopServersForEachTest>
+						</remoteConfiguration>
+					</configuration>
+				</plugin>
+			</plugins>
 		</build>
 		[...]
 	</project>
@@ -79,31 +75,29 @@ Instead of starting all remote servers, you can specify which ones to start by u
 	<project>
 		[...]
 		<build>
-			<pluginManagement>
-				<plugins>
-					<plugin>
-						<groupId>com.lazerycode.jmeter</groupId>
-						<artifactId>jmeter-maven-plugin</artifactId>
-						<version>1.8.1</version>
-						<executions>
-							<execution>
-								<id>jmeter-tests</id>
-								<phase>verify</phase>
-								<goals>
-									<goal>jmeter</goal>
-								</goals>
-							</execution>
-						</executions>
-						<configuration>
-							<remoteConfiguration>
-                                <startServersBeforeTests>true</startServersBeforeTests>
-								<serverList>server1,server2</serverList>
-								<stopServersAfterTests>true</stopServersAfterTests>
-							</remoteConfiguration>
-						</configuration>
-					</plugin>
-				</plugins>
-			</pluginManagement>
+			<plugins>
+				<plugin>
+					<groupId>com.lazerycode.jmeter</groupId>
+					<artifactId>jmeter-maven-plugin</artifactId>
+					<version>1.8.1</version>
+					<executions>
+						<execution>
+							<id>jmeter-tests</id>
+							<phase>verify</phase>
+							<goals>
+								<goal>jmeter</goal>
+							</goals>
+						</execution>
+					</executions>
+					<configuration>
+						<remoteConfiguration>
+                               <startServersBeforeTests>true</startServersBeforeTests>
+							<serverList>server1,server2</serverList>
+							<stopServersAfterTests>true</stopServersAfterTests>
+						</remoteConfiguration>
+					</configuration>
+				</plugin>
+			</plugins>
 		</build>
 		[...]
 	</project>
