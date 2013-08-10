@@ -16,27 +16,25 @@ By default this plugin will add a timestamp to each results file that it generat
 	<project>
 		[...]
 		<build>
-			<pluginManagement>
-				<plugins>
-					<plugin>
-						<groupId>com.lazerycode.jmeter</groupId>
-						<artifactId>jmeter-maven-plugin</artifactId>
-						<version>1.8.1</version>
-						<executions>
-							<execution>
-								<id>jmeter-tests</id>
-								<phase>verify</phase>
-								<goals>
-									<goal>jmeter</goal>
-								</goals>
-							</execution>
-						</executions>
-						<configuration>
-                            <testResultsTimestamp>false</testResultsTimestamp>
-						</configuration>
-					</plugin>
-				</plugins>
-			</pluginManagement>
+			<plugins>
+				<plugin>
+					<groupId>com.lazerycode.jmeter</groupId>
+					<artifactId>jmeter-maven-plugin</artifactId>
+					<version>1.8.1</version>
+					<executions>
+						<execution>
+							<id>jmeter-tests</id>
+							<phase>verify</phase>
+							<goals>
+								<goal>jmeter</goal>
+							</goals>
+						</execution>
+					</executions>
+					<configuration>
+						<testResultsTimestamp>false</testResultsTimestamp>
+					</configuration>
+				</plugin>
+			</plugins>
 		</build>
 		[...]
 	</project>
@@ -51,27 +49,25 @@ When **&lt;testResultsTimestamp&gt;** is set to true the default positioning of 
 	<project>
 		[...]
 		<build>
-			<pluginManagement>
-				<plugins>
-					<plugin>
-						<groupId>com.lazerycode.jmeter</groupId>
-						<artifactId>jmeter-maven-plugin</artifactId>
-						<version>1.8.1</version>
-						<executions>
-							<execution>
-								<id>jmeter-tests</id>
-								<phase>verify</phase>
-								<goals>
-									<goal>jmeter</goal>
-								</goals>
-							</execution>
-						</executions>
-						<configuration>
-                            <appendResultsTimestamp>true</appendResultsTimestamp>
-						</configuration>
-					</plugin>
-				</plugins>
-			</pluginManagement>
+			<plugins>
+				<plugin>
+					<groupId>com.lazerycode.jmeter</groupId>
+					<artifactId>jmeter-maven-plugin</artifactId>
+					<version>1.8.1</version>
+					<executions>
+						<execution>
+							<id>jmeter-tests</id>
+							<phase>verify</phase>
+							<goals>
+								<goal>jmeter</goal>
+							</goals>
+						</execution>
+					</executions>
+					<configuration>
+						<appendResultsTimestamp>true</appendResultsTimestamp>
+					</configuration>
+				</plugin>
+			</plugins>
 		</build>
 		[...]
 	</project>
@@ -86,27 +82,25 @@ The default format for the timestamp added to results filenames created by the p
 	<project>
 		[...]
 		<build>
-			<pluginManagement>
-				<plugins>
-					<plugin>
-						<groupId>com.lazerycode.jmeter</groupId>
-						<artifactId>jmeter-maven-plugin</artifactId>
-						<version>1.8.1</version>
-						<executions>
-							<execution>
-								<id>jmeter-tests</id>
-								<phase>verify</phase>
-								<goals>
-									<goal>jmeter</goal>
-								</goals>
-							</execution>
-						</executions>
-						<configuration>
-                            <resultsFileNameDateFormat >MMMM, yyyy</resultsFileNameDateFormat >
-						</configuration>
-					</plugin>
-				</plugins>
-			</pluginManagement>
+			<plugins>
+				<plugin>
+					<groupId>com.lazerycode.jmeter</groupId>
+					<artifactId>jmeter-maven-plugin</artifactId>
+					<version>1.8.1</version>
+					<executions>
+						<execution>
+							<id>jmeter-tests</id>
+							<phase>verify</phase>
+							<goals>
+								<goal>jmeter</goal>
+							</goals>
+						</execution>
+					</executions>
+					<configuration>
+						<resultsFileNameDateFormat >MMMM, yyyy</resultsFileNameDateFormat >
+					</configuration>
+				</plugin>
+			</plugins>
 		</build>
 		[...]
 	</project>
@@ -121,27 +115,25 @@ JMeter is capable of creating .jtl (an XML format) test results and csv test res
 	<project>
 		[...]
 		<build>
-			<pluginManagement>
-				<plugins>
-					<plugin>
-						<groupId>com.lazerycode.jmeter</groupId>
-						<artifactId>jmeter-maven-plugin</artifactId>
-						<version>1.8.1</version>
-						<executions>
-							<execution>
-								<id>jmeter-tests</id>
-								<phase>verify</phase>
-								<goals>
-									<goal>jmeter</goal>
-								</goals>
-							</execution>
-						</executions>
-						<configuration>
-                            <resultsFileFormat>csv</resultsFileFormat>
-						</configuration>
-					</plugin>
-				</plugins>
-			</pluginManagement>
+			<plugins>
+				<plugin>
+					<groupId>com.lazerycode.jmeter</groupId>
+					<artifactId>jmeter-maven-plugin</artifactId>
+					<version>1.8.1</version>
+					<executions>
+						<execution>
+							<id>jmeter-tests</id>
+							<phase>verify</phase>
+							<goals>
+								<goal>jmeter</goal>
+							</goals>
+						</execution>
+					</executions>
+					<configuration>
+						<resultsFileFormat>csv</resultsFileFormat>
+					</configuration>
+				</plugin>
+			</plugins>
 		</build>
 		[...]
 	</project>
