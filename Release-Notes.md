@@ -4,6 +4,7 @@
 
 * Issue #56 - Now using a ProcessBuilder to isolate the JVM JMeter runs in.
 * Merge Pull request #70 from Erik G. H. Meade - Add requiresDirectInvocation true to JMeterMojo 
+* Issue #71 - Fixed documentation errors.
 
 ##Version 1.8.1 Release Notes
 
