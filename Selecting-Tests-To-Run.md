@@ -20,24 +20,22 @@ In the example below the execution phase has been set to verify:
 	<project>
 		[...]
 		<build>
-			<pluginManagement>
-				<plugins>
-					<plugin>
-						<groupId>com.lazerycode.jmeter</groupId>
-						<artifactId>jmeter-maven-plugin</artifactId>
-						<version>1.8.1</version>
-						<executions>
-							<execution>
-								<id>jmeter-tests</id>
-								<phase>verify</phase>
-								<goals>
-									<goal>jmeter</goal>
-								</goals>
-							</execution>
-						</executions>
-					</plugin>
-				</plugins>
-			</pluginManagement>
+			<plugins>
+				<plugin>
+					<groupId>com.lazerycode.jmeter</groupId>
+					<artifactId>jmeter-maven-plugin</artifactId>
+					<version>1.8.1</version>
+					<executions>
+						<execution>
+							<id>jmeter-tests</id>
+							<phase>verify</phase>
+							<goals>
+								<goal>jmeter</goal>
+							</goals>
+						</execution>
+					</executions>
+				</plugin>
+			</plugins>
 		</build>
 		[...]
 	</project>
@@ -56,30 +54,28 @@ You can explicitly specify which tests in the **${project.base.directory}/src/te
 	<project>
 		[...]
 		<build>
-			<pluginManagement>
-				<plugins>
-					<plugin>
-						<groupId>com.lazerycode.jmeter</groupId>
-						<artifactId>jmeter-maven-plugin</artifactId>
-						<version>1.8.1</version>
-						<executions>
-							<execution>
-								<id>jmeter-tests</id>
-								<phase>verify</phase>
-								<goals>
-									<goal>jmeter</goal>
-								</goals>
-							</execution>
-						</executions>
-						<configuration>
-							<testFilesIncluded>
-								<jMeterTestFile>test1.jmx</jMeterTestFile>
-								<jMeterTestFile>test2.jmx</jMeterTestFile>
-							</testFilesIncluded>
-						</configuration>
-					</plugin>
-				</plugins>
-			</pluginManagement>
+			<plugins>
+				<plugin>
+					<groupId>com.lazerycode.jmeter</groupId>
+					<artifactId>jmeter-maven-plugin</artifactId>
+					<version>1.8.1</version>
+					<executions>
+						<execution>
+							<id>jmeter-tests</id>
+							<phase>verify</phase>
+							<goals>
+								<goal>jmeter</goal>
+							</goals>
+						</execution>
+					</executions>
+					<configuration>
+						<testFilesIncluded>
+							<jMeterTestFile>test1.jmx</jMeterTestFile>
+							<jMeterTestFile>test2.jmx</jMeterTestFile>
+						</testFilesIncluded>
+					</configuration>
+				</plugin>
+			</plugins>
 		</build>
 		[...]
 	</project>
@@ -96,29 +92,27 @@ You can also use a regex to specify which tests to include, below is a simple ex
 	<project>
 		[...]
 		<build>
-			<pluginManagement>
-				<plugins>
-					<plugin>
-						<groupId>com.lazerycode.jmeter</groupId>
-						<artifactId>jmeter-maven-plugin</artifactId>
-						<version>1.8.1</version>
-						<executions>
-							<execution>
-								<id>jmeter-tests</id>
-								<phase>verify</phase>
-								<goals>
-									<goal>jmeter</goal>
-								</goals>
-							</execution>
-						</executions>
-						<configuration>
-							<testFilesIncluded>
-								<jMeterTestFile>foo*.jmx</jMeterTestFile>
-							</testFilesIncluded>
-						</configuration>
-					</plugin>
-				</plugins>
-			</pluginManagement>
+			<plugins>
+				<plugin>
+					<groupId>com.lazerycode.jmeter</groupId>
+					<artifactId>jmeter-maven-plugin</artifactId>
+					<version>1.8.1</version>
+					<executions>
+						<execution>
+							<id>jmeter-tests</id>
+							<phase>verify</phase>
+							<goals>
+								<goal>jmeter</goal>
+							</goals>
+						</execution>
+					</executions>
+					<configuration>
+						<testFilesIncluded>
+							<jMeterTestFile>foo*.jmx</jMeterTestFile>
+						</testFilesIncluded>
+					</configuration>
+				</plugin>
+			</plugins>
 		</build>
 		[...]
 	</project>
@@ -134,21 +128,19 @@ Rather than specifying which tests should be run, you could alternatively specif
 	<project>
 		[...]
 		<build>
-			<pluginManagement>
-				<plugins>
-					<plugin>
-						<groupId>com.lazerycode.jmeter</groupId>
-						<artifactId>jmeter-maven-plugin</artifactId>
-						<version>1.8.1</version>
-						<configuration>
-							<testFilesExcluded>
-								<excludeJMeterTestFile>test3.jmx</excludeJMeterTestFile>
-								<excludeJMeterTestFile>test4.jmx</excludeJMeterTestFile>
-							</testFilesExcluded>
-						</configuration>
-					</plugin>
-				</plugins>
-			</pluginManagement>
+			<plugins>
+				<plugin>
+					<groupId>com.lazerycode.jmeter</groupId>
+					<artifactId>jmeter-maven-plugin</artifactId>
+					<version>1.8.1</version>
+					<configuration>
+						<testFilesExcluded>
+							<excludeJMeterTestFile>test3.jmx</excludeJMeterTestFile>
+							<excludeJMeterTestFile>test4.jmx</excludeJMeterTestFile>
+						</testFilesExcluded>
+					</configuration>
+				</plugin>
+			</plugins>
 		</build>
 		[...]
 	</project>
@@ -165,20 +157,18 @@ You can also use a regex to specify which tests to exclude, below is a simple ex
 	<project>
 		[...]
 		<build>
-			<pluginManagement>
-				<plugins>
-					<plugin>
-						<groupId>com.lazerycode.jmeter</groupId>
-						<artifactId>jmeter-maven-plugin</artifactId>
-						<version>1.8.1</version>
-						<configuration>
-							<testFilesExcluded>
-								<excludeJMeterTestFile>*bar.jmx</excludeJMeterTestFile>
-							</testFilesExcluded>
-						</configuration>
-					</plugin>
-				</plugins>
-			</pluginManagement>
+			<plugins>
+				<plugin>
+					<groupId>com.lazerycode.jmeter</groupId>
+					<artifactId>jmeter-maven-plugin</artifactId>
+					<version>1.8.1</version>
+					<configuration>
+						<testFilesExcluded>
+							<excludeJMeterTestFile>*bar.jmx</excludeJMeterTestFile>
+						</testFilesExcluded>
+					</configuration>
+				</plugin>
+			</plugins>
 		</build>
 		[...]
 	</project>
@@ -193,18 +183,16 @@ You can specify the directory where the test files are located in your file syst
 	<project>
 		[...]
 		<build>
-			<pluginManagement>
-				<plugins>
-					<plugin>
-						<groupId>com.lazerycode.jmeter</groupId>
-						<artifactId>jmeter-maven-plugin</artifactId>
-						<version>1.8.1</version>
-						<configuration>
-							<testFilesDirectory>/scratch/testfiles/</testFilesDirectory>
-						</configuration>
-					</plugin>
-				</plugins>
-			</pluginManagement>
+			<plugins>
+				<plugin>
+					<groupId>com.lazerycode.jmeter</groupId>
+					<artifactId>jmeter-maven-plugin</artifactId>
+					<version>1.8.1</version>
+					<configuration>
+						<testFilesDirectory>/scratch/testfiles/</testFilesDirectory>
+					</configuration>
+				</plugin>
+			</plugins>
 		</build>
 		[...]
 	</project>
