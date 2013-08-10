@@ -24,12 +24,12 @@
 * Added the ability to set the result file format using **&lt;resultsFileFormat&gt;CSV&lt;/resultsFileFormat&gt;**.  Valid options are **XML** | **CSV**, it will default to XML.
 * Modified remote configuration settings, configuration options are now self explanitory:
 
-		<remoteConfiguration>
+		<remoteConfig>
 			<startAndStopServersForEachTest>false</startAndStopServersForEachTest>
 			<startServersBeforeTests>true</startServersBeforeTests>
 			<stopServersAfterTests>true</stopServersAfterTests>
 			<serverList>server1,server2</serverList>
-		</remoteConfiguration>
+		</remoteConfig>
 
 ##Version 1.7.0 Release Notes
 
