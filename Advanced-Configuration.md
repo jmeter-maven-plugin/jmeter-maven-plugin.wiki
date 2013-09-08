@@ -45,3 +45,7 @@
 * [Setting &lt;ignoreResultFailures&gt;](Additional-Configuration-Options#wiki-1)
 * [Setting &lt;suppressJMeterOutput&gt;](Additional-Configuration-Options#wiki-2)
 * [Setting &lt;skipTests&gt;](Additional-Configuration-Options#wiki-3)
+
+##Using Additional Java Libraries
+
+* [Adding Additional Libraries To The Classpath](Adding Additional Libraries To The Classpath)
