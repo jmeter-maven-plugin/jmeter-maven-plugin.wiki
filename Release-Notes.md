@@ -6,6 +6,7 @@
 * Merge Pull request #70 from Erik G. H. Meade - Add requiresDirectInvocation true to JMeterMojo 
 * Issue #71 - Fixed documentation errors.
 * Issue #63 - Fixed remote configuration documentation errors.
+* Merge Pull request #73 from Zmicier Zaleznicenka - Added missed dependency causing file not found / error in NonGUIDriver error.
 
 ##Version 1.8.1 Release Notes
 
