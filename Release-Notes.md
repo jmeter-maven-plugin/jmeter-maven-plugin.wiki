@@ -3,15 +3,16 @@
 ##Next Version (Release Date TBC) Release Notes
 
 * Issue #56 - Now using a ProcessBuilder to isolate the JVM JMeter runs in.
-* Merge Pull request #70 from Erik G. H. Meade - Add requiresDirectInvocation true to JMeterMojo 
+* Merge pull request #70 from Erik G. H. Meade - Add requiresDirectInvocation true to JMeterMojo 
 * Issue #71 - Fixed documentation errors.
 * Issue #63 - Fixed remote configuration documentation errors.
-* Merge Pull request #73 from Zmicier Zaleznicenka - Added missed dependency causing file not found / error in NonGUIDriver error.
+* Merge pull request #73 from Zmicier Zaleznicenka - Added missed dependency causing file not found / error in NonGUIDriver error.
 * Issue #72 - Remove the maven site from the plugin
 * Issue #73 - Add missing dependency for ApacheJMeter-native
 * Issue #84 - Correctly place explicit dependencies in the /lib directory
 * Issue #66 - Jmeter lib directory contains additional jars.
-* Issue #74 - Allow empty propertiesUser properties.
+* Issue #75 - Allow empty propertiesUser properties.
+* Issue #80 - Integration Tests Failing With Maven 2 
 
 ##Version 1.8.1 Release Notes
 
