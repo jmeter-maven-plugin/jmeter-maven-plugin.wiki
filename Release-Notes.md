@@ -7,6 +7,10 @@
 * Issue #71 - Fixed documentation errors.
 * Issue #63 - Fixed remote configuration documentation errors.
 * Merge Pull request #73 from Zmicier Zaleznicenka - Added missed dependency causing file not found / error in NonGUIDriver error.
+* Issue #72 - Remove the maven site from the plugin
+* Issue #73 - Add missing dependency for ApacheJMeter-native
+* Issue #84 - Correctly place explicit dependencies in the /lib directory
+* Issue 66 - Jmeter lib directory contains additional jars.
 
 ##Version 1.8.1 Release Notes
 
