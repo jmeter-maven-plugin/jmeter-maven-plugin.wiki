@@ -10,7 +10,8 @@
 * Issue #72 - Remove the maven site from the plugin
 * Issue #73 - Add missing dependency for ApacheJMeter-native
 * Issue #84 - Correctly place explicit dependencies in the /lib directory
-* Issue 66 - Jmeter lib directory contains additional jars.
+* Issue #66 - Jmeter lib directory contains additional jars.
+* Issue #74 - Allow empty propertiesUser properties.
 
 ##Version 1.8.1 Release Notes
 
