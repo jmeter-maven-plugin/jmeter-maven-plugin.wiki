@@ -4,17 +4,17 @@
 
 * **JMeter version 2.10 support added.**
 * Issue #56 - Now using a ProcessBuilder to isolate the JVM JMeter runs in.
-* Merge pull request #70 from Erik G. H. Meade - Add requiresDirectInvocation true to JMeterMojo 
+* Merge pull request #70 from Erik G. H. Meade - Add requiresDirectInvocation true to JMeterMojo.
 * Issue #71 - Fixed documentation errors.
 * Issue #63 - Fixed remote configuration documentation errors.
 * Merge pull request #73 from Zmicier Zaleznicenka - Added missed dependency causing file not found / error in NonGUIDriver error.
-* Issue #72 - Remove the maven site from the plugin
-* Issue #73 - Add missing dependency for ApacheJMeter-native
-* Issue #84 - Correctly place explicit dependencies in the /lib directory
+* Issue #72 - Remove the maven site from the plugin.
+* Issue #73 - Add missing dependency for ApacheJMeter-native.
+* Issue #84 - Correctly place explicit dependencies in the /lib directory.
 * Issue #66 - Jmeter lib directory contains additional jars.
 * Issue #75 - Allow empty propertiesUser properties.
-* Issue #80 - Integration Tests Failing With Maven 2 
-* Issue #77 - JMeter plugins artifacts now placed in lib/ext directory.  You can specify which artifacts are JMeter plugins using the new jmeterPlugins configuration setting.
+* Issue #80 - Integration Tests Failing With Maven 2.
+* Issue #77 - JMeter plugins artifacts now placed in lib/ext directory.  You can specify which artifacts are JMeter plugins using the new jmeterPlugins configuration setting:
 
 		<configuration>
 		    <jmeterPlugins>
@@ -25,7 +25,7 @@
 		    </jmeterPlugins>
 		</configuration>
 
-* Added the ability to configure the JMeter JVM
+* Added the ability to configure the JMeter JVM:
 
 		<configuration>
 		    <jMeterProcessJVMSettings>
@@ -38,21 +38,23 @@
 		    </jMeterProcessJVMSettings>
 		</configuration>
 
-* Issue #82 - Allow users to specify the resultsDir
+* Issue #82 - Allow users to specify the resultsDir:
 
 		<configuration>
 		    <resultsDirectory>/tmp/jmeter</resultsDirectory>
 		</configuration>
 
+* Issue #64 - Remote execution seems to be stopping before agent stops running the tests.
+
 ##Version 1.8.1 Release Notes
 
-* Issue #62 - Fixed bug where testResultsTimestamp was ignored
+* Issue #62 - Fixed bug where testResultsTimestamp was ignored.
 
 ##Version 1.8.0 Release Notes
 
 * **JMeter version 2.9 support added.**
 * Issue #61 - Added skipTests ability.
-* Issue #58/Issue #59 - Add dependencies with custom function to /lib/ext folder
+* Issue #58/Issue #59 - Add dependencies with custom function to /lib/ext folder.
 * Removed jmx file sorting code as it was not sorting files into a determinalistic order.
 * Removed checks for **&lt;error&gt;true&lt;/error&gt;** and **&lt;failure&gt;true&lt;/failure&gt;** in .jtl files, these elements do not occur in JMeter 2.9.
 * Added ability to choose whether to Append or Prepend date to filename, new configuration option added: **&lt;appendResultsTimestamp&gt;false&lt;/appendResultsTimestamp&gt;**
