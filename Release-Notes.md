@@ -52,8 +52,8 @@
 
 ##Version 1.7.0 Release Notes
 
+* JMeter version 2.8 support added (Issue #57).
 * Issue #54 - Build directory ignored - Fix applied
-* Issue #57 - Jmeter version 2.8 support added.
 
 ##Version 1.6.1 Release Notes
 
@@ -61,7 +61,7 @@
 
 ## Version 1.6.0 Release Notes
 
-* Support for JMeter 2.7
+* JMeter version 2.7 support added.
 
 ##Version 1.5.1 Release Notes
 
@@ -83,6 +83,7 @@
 
 ## Version 1.4.0 Release Notes
 
+* JMeter version 2.6 support added.
 * New group.id -> `com.lazerycode.jmeter`
 * New artifact.id -> `jmeter-maven-plugin`
 * Depends on the official Apache JMeter 2.6 artifacts (now available at http://repo1.maven.org/maven2/org/apache/jmeter/)
