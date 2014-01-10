@@ -13,6 +13,7 @@
 * Issue #66 - Jmeter lib directory contains additional jars.
 * Issue #75 - Allow empty propertiesUser properties.
 * Issue #80 - Integration Tests Failing With Maven 2 
+* Issue #77 - JMeter plugins artifacts now placed in lib/ext directory
 
 ##Version 1.8.1 Release Notes
 
