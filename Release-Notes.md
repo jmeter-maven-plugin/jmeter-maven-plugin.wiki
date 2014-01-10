@@ -25,6 +25,19 @@
 		    </jmeterPlugins>
 		</configuration>
 
+* Added the ability to configure the JMeter JVM
+
+		<configuration>
+		    <jMeterProcessJVMSettings>
+		        <xms>1024</xms>
+		        <xmx>1024</xmx>
+		        <arguments>
+		            <argument>-Xprof</argument>
+		            <argument>-Xfuture</argument>
+		        </arguments>
+		    </jMeterProcessJVMSettings>
+		</configuration>
+
 ##Version 1.8.1 Release Notes
 
 * Issue #62 - Fixed bug where testResultsTimestamp was ignored
