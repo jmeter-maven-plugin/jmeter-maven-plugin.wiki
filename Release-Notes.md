@@ -38,6 +38,12 @@
 		    </jMeterProcessJVMSettings>
 		</configuration>
 
+* Issue #82 - Allow users to specify the resultsDir
+
+		<configuration>
+		    <resultsDirectory>/tmp/jmeter</resultsDirectory>
+		</configuration>
+
 ##Version 1.8.1 Release Notes
 
 * Issue #62 - Fixed bug where testResultsTimestamp was ignored
