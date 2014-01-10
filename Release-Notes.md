@@ -2,6 +2,7 @@
 
 ##Next Version (Release Date TBC) Release Notes
 
+* JMeter version 2.10 support added.
 * Issue #56 - Now using a ProcessBuilder to isolate the JVM JMeter runs in.
 * Merge pull request #70 from Erik G. H. Meade - Add requiresDirectInvocation true to JMeterMojo 
 * Issue #71 - Fixed documentation errors.
@@ -13,7 +14,16 @@
 * Issue #66 - Jmeter lib directory contains additional jars.
 * Issue #75 - Allow empty propertiesUser properties.
 * Issue #80 - Integration Tests Failing With Maven 2 
-* Issue #77 - JMeter plugins artifacts now placed in lib/ext directory
+* Issue #77 - JMeter plugins artifacts now placed in lib/ext directory.  You can specify which artifacts are JMeter plugins using the new jmeterPlugins configuration setting.
+
+		<configuration>
+		    <jmeterPlugins>
+		        <plugin>
+		            <groupId>my.group</groupId>
+		            <artifactId>my.artifact</artifactId>
+		        </plugin>
+		    </jmeterPlugins>
+		</configuration>
 
 ##Version 1.8.1 Release Notes
 
