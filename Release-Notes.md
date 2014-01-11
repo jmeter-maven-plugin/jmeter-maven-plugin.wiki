@@ -45,6 +45,7 @@
 		</configuration>
 
 * Issue #64 - Remote execution seems to be stopping before agent stops running the tests.
+* Merge pull request #78 from Mike Patel - Changes to allow system / global jmeter properties to be sent to remote clients.
 
 ##Version 1.8.1 Release Notes
 
