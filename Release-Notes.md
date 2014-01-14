@@ -46,6 +46,10 @@
 
 * Issue #64 - Remote execution seems to be stopping before agent stops running the tests.
 * Merge pull request #78 from Mike Patel - Changes to allow system / global jmeter properties to be sent to remote clients.
+* Issue 89 - Add support for advanced log config.  If you add a "logkit.xml" into the <testFilesDirectory> it will now be copied into the /bin folder.  If one does not exist the default one supplied with JMeter will be used instead.  If you don't want to call your advanced log config file "logkit.xml", you can specify the filename using:
+		<configuration>
+		    <logConfigFilename>myFile.xml</logConfigFilename>
+		</configuration>
 
 ##Version 1.8.1 Release Notes
 
