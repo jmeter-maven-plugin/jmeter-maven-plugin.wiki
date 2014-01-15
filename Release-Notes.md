@@ -52,6 +52,8 @@
 		    <logConfigFilename>myFile.xml</logConfigFilename>
 		</configuration>
 
+* Issue #88 - ApacheJMeter_mongodb dependency is not in POM
+
 ##Version 1.8.1 Release Notes
 
 * Issue #62 - Fixed bug where testResultsTimestamp was ignored.
