@@ -2,6 +2,10 @@
 
 ##Next Version (Release Date TBC) Release Notes
 
+* **JMeter version 2.11 support added.**
+
+##Version 1.9.0 Release Notes
+
 * **JMeter version 2.10 support added.**
 * Issue #56 - Now using a ProcessBuilder to isolate the JVM JMeter runs in.
 * Merge pull request #70 from Erik G. H. Meade - Add requiresDirectInvocation true to JMeterMojo.
