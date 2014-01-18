@@ -15,6 +15,10 @@
 * [Enabling &lt;appendResultsTimestamp&gt;](Test-Results-File-Format#wiki-2)
 * [Setting The &lt;resultsFileNameDateFormat&gt;](Test-Results-File-Format#wiki-3)
 * [Choosing The &lt;resultsFileFormat&gt;](Test-Results-File-Format#wiki-4)
+* [Specifying the results directory](Test-Results-File-Format#wiki-5)
+* [Setting &lt;ignoreResultFailures&gt;](Test-Results-File-Format#wiki-6)
+* [Setting &lt;suppressJMeterOutput&gt;](Test-Results-File-Format#wiki-7)
+* [Setting &lt;skipTests&gt;](Test-Results-File-Format#wiki-8)
 
 ##Log Levels
 
@@ -41,12 +45,6 @@
 ##Remote Server Configuration
 
 * [Setting The &lt;remoteConfig&gt;](Remote-Server-Configuration)
-
-##Additional Configuration Options
-
-* [Setting &lt;ignoreResultFailures&gt;](Additional-Configuration-Options#wiki-1)
-* [Setting &lt;suppressJMeterOutput&gt;](Additional-Configuration-Options#wiki-2)
-* [Setting &lt;skipTests&gt;](Additional-Configuration-Options#wiki-3)
 
 ##Using Additional Java Libraries
 
