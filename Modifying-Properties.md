@@ -31,35 +31,37 @@ It is possible to set properties that configure the main JMeter library.  To set
 
 Each property specified is merged into the JMeter properties file **jmeter.properties**, it will overwrite any identical properties within the file.
 
-	+---+
-	<project>
-		[...]
-		<build>
-			<plugins>
-				<plugin>
-					<groupId>com.lazerycode.jmeter</groupId>
-					<artifactId>jmeter-maven-plugin</artifactId>
-					<version>1.8.1</version>
-					<executions>
-						<execution>
-							<id>jmeter-tests</id>
-							<phase>verify</phase>
-							<goals>
-								<goal>jmeter</goal>
-							</goals>
-						</execution>
-					</executions>
-					<configuration>
-						<propertiesJmeter>
-							<log_level.jmeter>DEBUG</log_level.jmeter>
-						</propertiesJmeter>
-					</configuration>
-				</plugin>
-			</plugins>
-		</build>
-		[...]
-	</project>
-	+---+
+```xml
++---+
+<project>
+    [...]
+        <build>
+            <plugins>
+                <plugin>
+                    <groupId>com.lazerycode.jmeter</groupId>
+                    <artifactId>jmeter-maven-plugin</artifactId>
+                    <version>1.9.0</version>
+                    <executions>
+                        <execution>
+                            <id>jmeter-tests</id>
+                            <phase>verify</phase>
+                            <goals>
+                                <goal>jmeter</goal>
+                            </goals>
+                        </execution>
+                    </executions>
+                    <configuration>
+                        <propertiesJmeter>
+                            <log_level.jmeter>DEBUG</log_level.jmeter>
+                        </propertiesJmeter>
+                    </configuration>
+                </plugin>
+            </plugins>
+        </build>
+    [...]
+</project>
++---+
+```
 
 <a id="3" />
 ##Adding Additional Properties To &lt;propertiesSaveService&gt;
@@ -68,35 +70,37 @@ It is possible to set properties that configure the Saveservice of the main JMet
 
 Each property specified is merged into the JMeter properties file **saveservice.properties**, it will overwrite any identical properties within the file.
 
-	+---+
-	<project>
-		[...]
-		<build>
-			<plugins>
-				<plugin>
-					<groupId>com.lazerycode.jmeter</groupId>
-					<artifactId>jmeter-maven-plugin</artifactId>
-					<version>1.8.1</version>
-					<executions>
-						<execution>
-							<id>jmeter-tests</id>
-							<phase>verify</phase>
-							<goals>
-								<goal>jmeter</goal>
-							</goals>
-						</execution>
-					</executions>
-					<configuration>
-						<propertiesSaveService>
-							<HTTPSampler2>org.apache.jmeter.protocol.http.sampler.HTTPSampler2</HTTPSampler2>
-						</propertiesSaveService>
-					</configuration>
-				</plugin>
-			</plugins>
-		</build>
-		[...]
-	</project>
-	+---+
+```xml
++---+
+<project>
+    [...]
+        <build>
+            <plugins>
+                <plugin>
+                    <groupId>com.lazerycode.jmeter</groupId>
+                    <artifactId>jmeter-maven-plugin</artifactId>
+                    <version>1.9.0</version>
+                    <executions>
+                        <execution>
+                            <id>jmeter-tests</id>
+                            <phase>verify</phase>
+                            <goals>
+                                <goal>jmeter</goal>
+                            </goals>
+                        </execution>
+                    </executions>
+                    <configuration>
+                        <propertiesSaveService>
+                            <HTTPSampler2>org.apache.jmeter.protocol.http.sampler.HTTPSampler2</HTTPSampler2>
+                        </propertiesSaveService>
+                    </configuration>
+                </plugin>
+            </plugins>
+        </build>
+    [...]
+</project>
++---+
+```
 
 <a id="4" />
 ##Adding Additional Properties To &lt;propertiesUpgrade&gt;
@@ -105,35 +109,37 @@ It is possible to set properties that are used in the oldValue to newValue upgra
 
 Each property specified is merged into the JMeter properties file **upgrade.properties**, it will overwrite any identical properties within the file.
 
-	+---+
-	<project>
-		[...]
-		<build>
-			<plugins>
-				<plugin>
-					<groupId>com.lazerycode.jmeter</groupId>
-					<artifactId>jmeter-maven-plugin</artifactId>
-					<version>1.8.1</version>
-					<executions>
-						<execution>
-							<id>jmeter-tests</id>
-							<phase>verify</phase>
-							<goals>
-								<goal>jmeter</goal>
-							</goals>
-						</execution>
-					</executions>
-					<configuration>
-						<propertiesUpgrade>
-							<my.old.ClassName>my.new.ClassName</my.old.ClassName>
-						</propertiesUpgrade>
-					</configuration>
-				</plugin>
-			</plugins>
-		</build>
-		[...]
-	</project>
-	+---+
+```xml
++---+
+<project>
+    [...]
+        <build>
+            <plugins>
+                <plugin>
+                    <groupId>com.lazerycode.jmeter</groupId>
+                    <artifactId>jmeter-maven-plugin</artifactId>
+                    <version>1.9.0</version>
+                    <executions>
+                        <execution>
+                            <id>jmeter-tests</id>
+                            <phase>verify</phase>
+                            <goals>
+                                <goal>jmeter</goal>
+                            </goals>
+                        </execution>
+                    </executions>
+                    <configuration>
+                        <propertiesUpgrade>
+                            <my.old.ClassName>my.new.ClassName</my.old.ClassName>
+                        </propertiesUpgrade>
+                    </configuration>
+                </plugin>
+            </plugins>
+        </build>
+    [...]
+</project>
++---+
+```
 
 <a id="5" />
 ##Adding Additional Properties To &lt;propertiesUser&gt;
@@ -142,36 +148,38 @@ JMeter user properties are properties supplied to JMeter that can be used in JMe
 
 Each property specified is merged into the JMeter properties file **user.properties**, it will overwrite any identical properties within the file.
 
-	+---+
-	<project>
-		[...]
-		<build>
-			<plugins>
-				<plugin>
-					<groupId>com.lazerycode.jmeter</groupId>
-					<artifactId>jmeter-maven-plugin</artifactId>
-					<version>1.8.1</version>
-					<executions>
-						<execution>
-							<id>jmeter-tests</id>
-							<phase>verify</phase>
-							<goals>
-								<goal>jmeter</goal>
-							</goals>
-						</execution>
-					</executions>
-					<configuration>
-						<propertiesUser>
-							<threads>10</threads>
-							<testIterations>5</testIterations>
-						</propertiesUser>
-					</configuration>
-				</plugin>
-			</plugins>
-		</build>
-		[...]
-	</project>
-	+---+
+```xml
++---+
+<project>
+    [...]
+        <build>
+            <plugins>
+                <plugin>
+                    <groupId>com.lazerycode.jmeter</groupId>
+                    <artifactId>jmeter-maven-plugin</artifactId>
+                    <version>1.9.0</version>
+                    <executions>
+                        <execution>
+                            <id>jmeter-tests</id>
+                            <phase>verify</phase>
+                            <goals>
+                                <goal>jmeter</goal>
+                            </goals>
+                        </execution>
+                    </executions>
+                    <configuration>
+                        <propertiesUser>
+                            <threads>10</threads>
+                            <testIterations>5</testIterations>
+                        </propertiesUser>
+                    </configuration>
+                </plugin>
+            </plugins>
+        </build>
+    [...]
+</project>
++---+
+```
 
 <a id="6" />
 ##Adding Additional Properties To &lt;propertiesGlobal&gt;
@@ -181,36 +189,38 @@ To set those properties you will need to specify each property in your **pom.xml
 
 Each property specified is merged into the JMeter properties file **global.properties**, it will overwrite any identical properties within the file.
 
-	+---+
-	<project>
-		[...]
-		<build>
-			<plugins>
-				<plugin>
-					<groupId>com.lazerycode.jmeter</groupId>
-					<artifactId>jmeter-maven-plugin</artifactId>
-					<version>1.8.1</version>
-					<executions>
-						<execution>
-							<id>jmeter-tests</id>
-							<phase>verify</phase>
-							<goals>
-								<goal>jmeter</goal>
-							</goals>
-						</execution>
-					</executions>
-					<configuration>
-						<propertiesGlobal>
-							<threads>10</threads>
-							<testIterations>5</testIterations>
-						</propertiesGlobal>
-					</configuration>
-				</plugin>
-			</plugins>
-		</build>
-		[...]
-	</project>
-	+---+
+```xml
++---+
+<project>
+    [...]
+        <build>
+            <plugins>
+                <plugin>
+                    <groupId>com.lazerycode.jmeter</groupId>
+                    <artifactId>jmeter-maven-plugin</artifactId>
+                    <version>1.9.0</version>
+                    <executions>
+                        <execution>
+                            <id>jmeter-tests</id>
+                            <phase>verify</phase>
+                            <goals>
+                                <goal>jmeter</goal>
+                            </goals>
+                        </execution>
+                    </executions>
+                    <configuration>
+                        <propertiesGlobal>
+                            <threads>10</threads>
+                            <testIterations>5</testIterations>
+                        </propertiesGlobal>
+                    </configuration>
+                </plugin>
+            </plugins>
+        </build>
+    [...]
+</project>
++---+
+```
 
 <a id="7" />
 ##Adding Additional Properties To &lt;propertiesSystem&gt;
@@ -219,98 +229,104 @@ JMeter can set system properties, these are global environment properties access
 
 Each property specified is merged into the JMeter properties file system.properties, it will overwrite any identical properties within the file.
 
-	+---+
-	<project>
-		[...]
-		<build>
-			<plugins>
-				<plugin>
-					<groupId>com.lazerycode.jmeter</groupId>
-					<artifactId>jmeter-maven-plugin</artifactId>
-					<version>1.8.1</version>
-					<executions>
-						<execution>
-							<id>jmeter-tests</id>
-							<phase>verify</phase>
-							<goals>
-								<goal>jmeter</goal>
-							</goals>
-						</execution>
-					</executions>
-					<configuration>
-						<propertiesSystem>
-							<my.system.property>my.system.property.value</my.system.property>
-						</propertiesSystem>
-					</configuration>
-				</plugin>
-			</plugins>
-		</build>
-		[...]
-	</project>
-	+---+
-
+```xml
++---+
+<project>
+    [...]
+        <build>
+            <plugins>
+                <plugin>
+                    <groupId>com.lazerycode.jmeter</groupId>
+                    <artifactId>jmeter-maven-plugin</artifactId>
+                    <version>1.9.0</version>
+                    <executions>
+                        <execution>
+                            <id>jmeter-tests</id>
+                            <phase>verify</phase>
+                            <goals>
+                                <goal>jmeter</goal>
+                            </goals>
+                        </execution>
+                    </executions>
+                    <configuration>
+                        <propertiesSystem>
+                            <my.system.property>my.system.property.value</my.system.property>
+                        </propertiesSystem>
+                    </configuration>
+                </plugin>
+            </plugins>
+        </build>
+    [...]
+</project>
++---+
+```
+	
 <a id="8" />
 ##Setting &lt;propertiesReplacedByCustomFiles&gt;
 
 By default all properties specified in the settings above will be merged with any existing properties.  If you want them to be replaced instead you can do this by setting **&lt;propertiesReplacedByCustomFiles&gt;** to true (it is false by default).  Please think **very carefully** before doing this, the reason we merge properties by default is to ensure that all properties are merged into the latest valid versions of the properties files supplied with JMeter.  If you overwrite the properties files but are missing a property that is required by JMeter things will most likely break. 
 
-	+---+
-	<project>
-		[...]
-		<build>
-			<plugins>
-				<plugin>
-					<groupId>com.lazerycode.jmeter</groupId>
-					<artifactId>jmeter-maven-plugin</artifactId>
-					<version>1.8.1</version>
-					<executions>
-						<execution>
-							<id>jmeter-tests</id>
-							<phase>verify</phase>
-							<goals>
-								<goal>jmeter</goal>
-							</goals>
-						</execution>
-					</executions>
-					<configuration>
-						<propertiesReplacedByCustomFiles>${basedir}true</propertiesReplacedByCustomFiles>
-					</configuration>
-				</plugin>
-			</plugins>
-		</build>
-		[...]
-	</project>
-	+---+
+```xml
++---+
+<project>
+    [...]
+        <build>
+            <plugins>
+                <plugin>
+                    <groupId>com.lazerycode.jmeter</groupId>
+                    <artifactId>jmeter-maven-plugin</artifactId>
+                    <version>1.9.0</version>
+                    <executions>
+                        <execution>
+                            <id>jmeter-tests</id>
+                            <phase>verify</phase>
+                            <goals>
+                                <goal>jmeter</goal>
+                            </goals>
+                        </execution>
+                    </executions>
+                    <configuration>
+                        <propertiesReplacedByCustomFiles>${basedir}true</propertiesReplacedByCustomFiles>
+                    </configuration>
+                </plugin>
+            </plugins>
+        </build>
+    [...]
+</project>
++---+
+```
 
 <a id="9" />
 ##Specifying A &lt;customPropertiesFile&gt;
 
 This will allow you to set an absolute path to JMeter custom (test dependent) properties file.  This is the equivalent of setting " --addprop my.properties" on the command line.
 
-	+---+
-	<project>
-		[...]
-		<build>
-			<plugins>
-				<plugin>
-					<groupId>com.lazerycode.jmeter</groupId>
-					<artifactId>jmeter-maven-plugin</artifactId>
-					<version>1.8.1</version>
-					<executions>
-						<execution>
-							<id>jmeter-tests</id>
-							<phase>verify</phase>
-							<goals>
-								<goal>jmeter</goal>
-							</goals>
-						</execution>
-					</executions>
-					<configuration>
-						<customPropertiesFile>/user/home/myuser/myCustom.properties</customPropertiesFile>
-					</configuration>
-				</plugin>
-			</plugins>
-		</build>
-		[...]
-	</project>
-	+---+
+```xml
++---+
+<project>
+    [...]
+        <build>
+            <plugins>
+                <plugin>
+                    <groupId>com.lazerycode.jmeter</groupId>
+                    <artifactId>jmeter-maven-plugin</artifactId>
+                    <version>1.9.0</version>
+                    <executions>
+                        <execution>
+                            <id>jmeter-tests</id>
+                            <phase>verify</phase>
+                            <goals>
+                                <goal>jmeter</goal>
+                            </goals>
+                        </execution>
+                    </executions>
+                    <configuration>
+                        <customPropertiesFile>/user/home/myuser/myCustom.properties</customPropertiesFile>
+                    </configuration>
+                </plugin>
+            </plugins>
+        </build>
+    [...]
+</project>
++---+
+```
