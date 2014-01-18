@@ -1,0 +1,36 @@
+The JMeter Maven plugin will run the JMeter process in its own JVM.  You have full control over this JVM and can set the -Xms and -Xmx as well as any [command line arguments](http://reins.altervista.org/java/A_Collection_of_JVM_Options_MP.html) you require.  We suggest that you set the -Xms and -Xmx to the same values for optimal performance.
+
+	+---+
+	<project>
+		[...]
+		<build>
+			<plugins>
+				<plugin>
+					<groupId>com.lazerycode.jmeter</groupId>
+					<artifactId>jmeter-maven-plugin</artifactId>
+					<version>1.9.0</version>
+					<executions>
+						<execution>
+							<id>jmeter-tests</id>
+							<phase>verify</phase>
+							<goals>
+								<goal>jmeter</goal>
+							</goals>
+								<configuration>
+								    <jMeterProcessJVMSettings>
+								        <xms>1024</xms>
+								        <xmx>1024</xmx>
+								        <arguments>
+								            <argument>-Xprof</argument>
+								            <argument>-Xfuture</argument>
+								        </arguments>
+								    </jMeterProcessJVMSettings>
+								</configuration>
+						</execution>
+					</executions>
+				</plugin>
+			</plugins>
+		</build>
+		[...]
+	</project>
+	+---+
