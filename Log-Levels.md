@@ -28,11 +28,11 @@ You can specify a root log level for debug purposes.
                             <goals>
                                 <goal>jmeter</goal>
                             </goals>
+                            <configuration>
+                                <overrideRootLogLevel>debug</overrideRootLogLevel>
+                            </configuration>
                         </execution>
                     </executions>
-                    <configuration>
-                        <overrideRootLogLevel>debug</overrideRootLogLevel>
-                    </configuration>
                 </plugin>
             </plugins>
         </build>
@@ -65,11 +65,11 @@ If you add a "logkit.xml" into the `<testFilesDirectory>` it will now be copied 
                             <goals>
                                 <goal>jmeter</goal>
                             </goals>
+                            <configuration>
+                                <logConfigFilename>myFile.xml</logConfigFilename>
+                            </configuration>
                         </execution>
                     </executions>
-                    <configuration>
-                        <logConfigFilename>myFile.xml</logConfigFilename>
-                    </configuration>
                 </plugin>
             </plugins>
         </build>
