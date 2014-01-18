@@ -19,6 +19,8 @@
 ##Log Levels
 
 * [How To &lt;overrideRootLogLevel&gt;](Log-Levels#wiki-1)
+* [Advanced Log Configuration](Log-Levels#wiki-2)
+* [Individual Log Levels](Log-Levels#wiki-3)
 
 ##Modifying Properties
 
