@@ -58,8 +58,8 @@ For example you could add the JMeter Plugins library by doing the following:
                             <configuration>
                                 <jmeterPlugins>
                                     <plugin>
-                                        <groupId>my.group</groupId>
-                                        <artifactId>my.artifact</artifactId>
+                                        <groupId>kg.apc</groupId>
+                                        <artifactId>jmeter-plugins</artifactId>
                                     </plugin>
                                 </jmeterPlugins>
                             </configuration>
@@ -67,9 +67,9 @@ For example you could add the JMeter Plugins library by doing the following:
                     </executions>
                     <dependencies>
                         <dependency>
-                            <groupId>org.apache.tomcat</groupId>
-                            <artifactId>tomcat</artifactId>
-                            <version>7.0.50</version>
+                            <groupId>kg.apc</groupId>
+                            <artifactId>jmeter-plugins</artifactId>
+                            <version>1.0.0</version>
                         </dependency>
                     </dependencies>
                 </plugin>
