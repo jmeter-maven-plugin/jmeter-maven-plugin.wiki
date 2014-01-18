@@ -2,30 +2,32 @@
 
 Add the plugin to the build section of your **pom.xml** (Best practice is to define the version of the Maven JMeter plugin that you want to use in either your **pom.xml** or a parent **pom.xml**):
 
-	+---+
-	<project>
-		[...]
-		<build>
-			<plugins>
-				<plugin>
-					<groupId>com.lazerycode.jmeter</groupId>
-					<artifactId>jmeter-maven-plugin</artifactId>
-					<version>1.8.1</version>
-					<executions>
-						<execution>
-							<id>jmeter-tests</id>
-							<phase>verify</phase>
-							<goals>
-								<goal>jmeter</goal>
-							</goals>
-						</execution>
-					</executions>
-				</plugin>
-			</plugins>
-		</build>
-		[...]
-	</project>
-	+---+
+```xml
++---+
+<project>
+    [...]
+        <build>
+            <plugins>
+                <plugin>
+                    <groupId>com.lazerycode.jmeter</groupId>
+                    <artifactId>jmeter-maven-plugin</artifactId>
+                    <version>1.9.0</version>
+                    <executions>
+                        <execution>
+                            <id>jmeter-tests</id>
+                            <phase>verify</phase>
+                            <goals>
+                                <goal>jmeter</goal>
+                            </goals>
+                        </execution>
+                    </executions>
+                </plugin>
+            </plugins>
+        </build>
+    [...]
+</project>
++---+
+```
 
 By default the plugin uses the default properties files supplied with JMeter.  If you want to override any of these files you simply need to create a replacement in **${project.base.directory}/src/test/jmeter**.
 
