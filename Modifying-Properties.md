@@ -48,13 +48,13 @@ Each property specified is merged into the JMeter properties file **jmeter.prope
                             <goals>
                                 <goal>jmeter</goal>
                             </goals>
+                            <configuration>
+                                <propertiesJmeter>
+                                    <log_level.jmeter>DEBUG</log_level.jmeter>
+                                </propertiesJmeter>
+                            </configuration>
                         </execution>
-                    </executions>
-                    <configuration>
-                        <propertiesJmeter>
-                            <log_level.jmeter>DEBUG</log_level.jmeter>
-                        </propertiesJmeter>
-                    </configuration>
+                    </executions>                    
                 </plugin>
             </plugins>
         </build>
@@ -87,13 +87,13 @@ Each property specified is merged into the JMeter properties file **saveservice.
                             <goals>
                                 <goal>jmeter</goal>
                             </goals>
+                            <configuration>
+                                <propertiesSaveService>
+                                    <HTTPSampler2>org.apache.jmeter.protocol.http.sampler.HTTPSampler2</HTTPSampler2>
+                                </propertiesSaveService>
+                            </configuration>
                         </execution>
                     </executions>
-                    <configuration>
-                        <propertiesSaveService>
-                            <HTTPSampler2>org.apache.jmeter.protocol.http.sampler.HTTPSampler2</HTTPSampler2>
-                        </propertiesSaveService>
-                    </configuration>
                 </plugin>
             </plugins>
         </build>
@@ -126,13 +126,13 @@ Each property specified is merged into the JMeter properties file **upgrade.prop
                             <goals>
                                 <goal>jmeter</goal>
                             </goals>
+                            <configuration>
+                                <propertiesUpgrade>
+                                    <my.old.ClassName>my.new.ClassName</my.old.ClassName>
+                                </propertiesUpgrade>
+                            </configuration>
                         </execution>
                     </executions>
-                    <configuration>
-                        <propertiesUpgrade>
-                            <my.old.ClassName>my.new.ClassName</my.old.ClassName>
-                        </propertiesUpgrade>
-                    </configuration>
                 </plugin>
             </plugins>
         </build>
@@ -165,14 +165,14 @@ Each property specified is merged into the JMeter properties file **user.propert
                             <goals>
                                 <goal>jmeter</goal>
                             </goals>
+                            <configuration>
+                                <propertiesUser>
+                                    <threads>10</threads>
+                                    <testIterations>5</testIterations>
+                                </propertiesUser>
+                            </configuration>
                         </execution>
                     </executions>
-                    <configuration>
-                        <propertiesUser>
-                            <threads>10</threads>
-                            <testIterations>5</testIterations>
-                        </propertiesUser>
-                    </configuration>
                 </plugin>
             </plugins>
         </build>
@@ -206,14 +206,14 @@ Each property specified is merged into the JMeter properties file **global.prope
                             <goals>
                                 <goal>jmeter</goal>
                             </goals>
+                            <configuration>
+                                <propertiesGlobal>
+                                    <threads>10</threads>
+                                    <testIterations>5</testIterations>
+                                </propertiesGlobal>
+                            </configuration>
                         </execution>
                     </executions>
-                    <configuration>
-                        <propertiesGlobal>
-                            <threads>10</threads>
-                            <testIterations>5</testIterations>
-                        </propertiesGlobal>
-                    </configuration>
                 </plugin>
             </plugins>
         </build>
@@ -246,13 +246,13 @@ Each property specified is merged into the JMeter properties file system.propert
                             <goals>
                                 <goal>jmeter</goal>
                             </goals>
+                            <configuration>
+                                <propertiesSystem>
+                                    <my.system.property>my.system.property.value</my.system.property>
+                                </propertiesSystem>
+                            </configuration>
                         </execution>
                     </executions>
-                    <configuration>
-                        <propertiesSystem>
-                            <my.system.property>my.system.property.value</my.system.property>
-                        </propertiesSystem>
-                    </configuration>
                 </plugin>
             </plugins>
         </build>
@@ -283,11 +283,11 @@ By default all properties specified in the settings above will be merged with an
                             <goals>
                                 <goal>jmeter</goal>
                             </goals>
+                            <configuration>
+                                <propertiesReplacedByCustomFiles>${basedir}true</propertiesReplacedByCustomFiles>
+                            </configuration>
                         </execution>
                     </executions>
-                    <configuration>
-                        <propertiesReplacedByCustomFiles>${basedir}true</propertiesReplacedByCustomFiles>
-                    </configuration>
                 </plugin>
             </plugins>
         </build>
@@ -318,11 +318,11 @@ This will allow you to set an absolute path to JMeter custom (test dependent) pr
                             <goals>
                                 <goal>jmeter</goal>
                             </goals>
+                            <configuration>
+                                <customPropertiesFile>/user/home/myuser/myCustom.properties</customPropertiesFile>
+                            </configuration>
                         </execution>
                     </executions>
-                    <configuration>
-                        <customPropertiesFile>/user/home/myuser/myCustom.properties</customPropertiesFile>
-                    </configuration>
                 </plugin>
             </plugins>
         </build>
