@@ -49,3 +49,7 @@
 ##Using Additional Java Libraries
 
 * [Adding Additional Libraries To The Classpath](Adding Additional Libraries To The Classpath)
+
+##Configuring the JVM
+
+* [Configuring the JVM that the JMeter process runs in](Configuring the JVM that the JMeter process runs in)
