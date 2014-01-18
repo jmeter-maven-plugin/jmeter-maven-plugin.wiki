@@ -4,7 +4,7 @@
 * [Enabling &lt;appendResultsTimestamp&gt;](#2)
 * [Setting The &lt;resultsFileNameDateFormat&gt;](#3)
 * [Choosing The &lt;resultsFileFormat&gt;](#4)
-* [Specifying the results directory](#5)
+* [Specifying the `<resultsDirectory>`](#5)
 * [Setting &lt;ignoreResultFailures&gt;](#6)
 * [Setting &lt;suppressJMeterOutput&gt;](#7)
 * [Setting &lt;skipTests&gt;](#8)
@@ -152,7 +152,7 @@ JMeter is capable of creating .jtl (an XML format) test results and csv test res
 ```
 
 <a id="5" />
-##Specify the results directory
+##Specify the `<resultsDirectory>`
 
 By default all JMeter test result will be written to.  To can modify this by setting the **`<resultsDirectory>`** to an explicit file location.
 
