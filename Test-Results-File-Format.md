@@ -1,10 +1,10 @@
-#Test Results File Format
+#Test Results
 
 * [Disabling The &lt;testResultsTimestamp&gt;](#1)
 * [Enabling &lt;appendResultsTimestamp&gt;](#2)
 * [Setting The &lt;resultsFileNameDateFormat&gt;](#3)
 * [Choosing The &lt;resultsFileFormat&gt;](#4)
-* [Specify the results directory](#5)
+* [Specifying the results directory](#5)
 * [Setting &lt;ignoreResultFailures&gt;](#6)
 * [Setting &lt;suppressJMeterOutput&gt;](#7)
 * [Setting &lt;skipTests&gt;](#8)
