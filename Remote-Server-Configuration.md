@@ -73,7 +73,7 @@ You can configure the plugin to perform a remote start and stop for each individ
 +---+
 ```
 
-Instead of starting all remote servers, you can specify which ones to start by using the **&lt;serverList&gt;** option, this will accept a comma separated list of servers for JMeter to start (these must be defined in your _jmeter.properties_, see the [http://jmeter.apache.org/usermanual/remote-test.html](remote testing page) in the JMeter manual).
+Instead of starting all remote servers, you can specify which ones to start by using the **&lt;serverList&gt;** option, this will accept a comma separated list of servers for JMeter to start (these must be defined in your _jmeter.properties_, see the [remote testing page](http://jmeter.apache.org/usermanual/remote-test.html) in the JMeter manual).
 
 ```xml
 +---+
