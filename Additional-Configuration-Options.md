@@ -28,11 +28,11 @@ By default the this plugin will stop maven execution if any failures are found w
                             <goals>
                                 <goal>jmeter</goal>
                             </goals>
+                            <configuration>
+                                <ignoreResultFailures>true</ignoreResultFailures>
+                            </configuration>
                         </execution>
                     </executions>
-                    <configuration>
-                        <ignoreResultFailures>true</ignoreResultFailures>
-                    </configuration>
                 </plugin>
             </plugins>
         </build>
@@ -63,11 +63,11 @@ By default we suppress the JMeter output to keep the console readable.  If you d
                             <goals>
                                 <goal>jmeter</goal>
                             </goals>
+                            <configuration>
+                                <suppressJMeterOutput>false</suppressJMeterOutput>
+                            </configuration>
                         </execution>
                     </executions>
-                    <configuration>
-                        <suppressJMeterOutput>false</suppressJMeterOutput>
-                    </configuration>
                 </plugin>
             </plugins>
         </build>
@@ -98,11 +98,11 @@ You can now use the **&lt;skipTests&gt;** configurations setting to make maven s
                             <goals>
                                 <goal>jmeter</goal>
                             </goals>
+                            <configuration>
+                                <skipTests>${skipTests}</skipTests>
+                            </configuration>
                         </execution>
                     </executions>
-                    <configuration>
-                        <skipTests>${skipTests}</skipTests>
-                    </configuration>
                 </plugin>
             </plugins>
         </build>
