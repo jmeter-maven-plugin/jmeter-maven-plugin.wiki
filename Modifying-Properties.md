@@ -49,9 +49,9 @@ Each property specified is merged into the JMeter properties file **jmeter.prope
                                 <goal>jmeter</goal>
                             </goals>
                             <configuration>
-                                <propertiesJmeter>
+                                <propertiesJMeter>
                                     <log_level.jmeter>DEBUG</log_level.jmeter>
-                                </propertiesJmeter>
+                                </propertiesJMeter>
                             </configuration>
                         </execution>
                     </executions>                    
