@@ -6,9 +6,9 @@ The current release of this plugin is **1.9.0**.  See the [release notes](./wiki
 
 All the documentation you need to configure the plugin is available on this wiki.
 
-Beginners should start with the [Basic Configuration](./wiki/Basic-Configuration) section.
+Beginners should start with the [Basic Configuration](https://github.com/Ronnie76er/jmeter-maven-plugin/wiki/Basic-Configuration) section.
 
-For advanced POM configuration settings have a look at the [Advanced Configuration](./wiki/Advanced-Configuration) section.
+For advanced POM configuration settings have a look at the [Advanced Configuration](https://github.com/Ronnie76er/jmeter-maven-plugin/wiki/Advanced-Configuration) section.
 
 ## Users Group
 
