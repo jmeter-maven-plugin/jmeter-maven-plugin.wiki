@@ -3,6 +3,9 @@
 ##Next Version (Release Date TBC) Release Notes
 
 * **JMeter version 2.11 support added.**
+
+##Version 1.9.1 Release Notes
+
 * Merge pull request #99 from Peter Murray
 
 ##Version 1.9.0 Release Notes
