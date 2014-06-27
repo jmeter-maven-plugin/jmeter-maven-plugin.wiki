@@ -11,7 +11,7 @@ Add the plugin to the build section of your **pom.xml** (Best practice is to def
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>1.9.0</version>
+                    <version>1.9.1</version>
                     <executions>
                         <execution>
                             <id>jmeter-tests</id>
