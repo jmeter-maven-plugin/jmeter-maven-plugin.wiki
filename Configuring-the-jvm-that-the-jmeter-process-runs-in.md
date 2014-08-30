@@ -9,7 +9,7 @@ The JMeter Maven plugin will run the JMeter process in its own JVM.  You have fu
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>1.9.1</version>
+                    <version>1.10.0</version>
                     <executions>
                         <execution>
                             <id>jmeter-tests</id>
