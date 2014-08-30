@@ -3,6 +3,8 @@
 ##Next Version (Release Date TBC) Release Notes
 
 * **JMeter version 2.11 support added.**
+* Merge pull request #100 from Sascha Theves.
+* Issue #103 - system.properties and user.properties from JMeter used if custom ones are not specified.
 
 ##Version 1.9.1 Release Notes
 
