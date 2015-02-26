@@ -154,7 +154,7 @@ JMeter is capable of creating .jtl (an XML format) test results and csv test res
 <a id="5" />
 ##Specify the &lt;resultsDirectory&gt;
 
-By default all JMeter test result will be written to.  To can modify this by setting the **`<resultsDirectory>`** to an explicit file location.
+By default all JMeter test result will be written to **${project.base.directory}/target/jmeter/results**.  To can modify this by setting the **`<resultsDirectory>`** to an explicit file location.
 
 ```xml
 +---+
