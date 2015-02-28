@@ -9,6 +9,7 @@
 * [Adding Additional Properties To &lt;propertiesSystem&gt;](#7)
 * [Setting &lt;propertiesReplacedByCustomFiles&gt;](#8)
 * [Specifying A &lt;customPropertiesFile&gt;](#9)
+* [Specifying The &lt;propertiesFilesDirectory&gt;](#10)
 
 ***
 
@@ -320,6 +321,40 @@ This will allow you to set an absolute path to JMeter custom (test dependent) pr
                             </goals>
                             <configuration>
                                 <customPropertiesFile>/user/home/myuser/myCustom.properties</customPropertiesFile>
+                            </configuration>
+                        </execution>
+                    </executions>
+                </plugin>
+            </plugins>
+        </build>
+    [...]
+</project>
++---+
+```
+<a id="10" />
+##Specifying The &lt;propertiesFilesDirectory&gt;
+
+You can specify the directory where the .properties files are located in your file system (by default the plugin will assume they are in **${project.base.directory}/src/test/jmeter**)
+
+```xml
++---+
+<project>
+    [...]
+        <build>
+            <plugins>
+                <plugin>
+                    <groupId>com.lazerycode.jmeter</groupId>
+                    <artifactId>jmeter-maven-plugin</artifactId>
+                    <version>1.10.0</version>
+                    <executions>
+                        <execution>
+                            <id>jmeter-tests</id>
+                            <phase>verify</phase>
+                            <goals>
+                                <goal>jmeter</goal>
+                            </goals>
+                            <configuration>
+                                <propertiesFilesDirectory>/user/home/myuser/properties</propertiesFilesDirectory>
                             </configuration>
                         </execution>
                     </executions>
