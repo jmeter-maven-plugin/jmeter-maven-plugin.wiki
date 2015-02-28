@@ -37,6 +37,7 @@
 * [Adding Additional Properties To &lt;propertiesSystem&gt;](Modifying-Properties#wiki-7)
 * [Setting &lt;propertiesReplacedByCustomFiles&gt;](Modifying-Properties#wiki-8)
 * [Specifying A &lt;customPropertiesFile&gt;](Modifying-Properties#wiki-9)
+* [Specifying The &lt;propertiesFilesDirectory&gt;](Modifying-Properties#wiki-10)
 
 ##Proxy Configuration
 
