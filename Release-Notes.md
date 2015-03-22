@@ -4,6 +4,12 @@
 
 * TBC
 
+##Version 1.10.1 Release Notes
+
+* **JMeter version 2.13 support added by hacking about with dependencies.**
+* Issue #108 - Send log output to debug if suppressJMeterOutput is true to prevent buffer overflow
+* Merge pull request #110 from nbaars
+
 ##Version 1.10.0 Release Notes
 
 * **JMeter version 2.11 support added.**
