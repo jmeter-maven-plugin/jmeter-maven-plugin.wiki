@@ -41,7 +41,7 @@ Each property specified is merged into the JMeter properties file **jmeter.prope
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>1.10.0</version>
+                    <version>1.10.1</version>
                     <executions>
                         <execution>
                             <id>jmeter-tests</id>
@@ -80,7 +80,7 @@ Each property specified is merged into the JMeter properties file **saveservice.
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>1.10.0</version>
+                    <version>1.10.1</version>
                     <executions>
                         <execution>
                             <id>jmeter-tests</id>
@@ -119,7 +119,7 @@ Each property specified is merged into the JMeter properties file **upgrade.prop
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>1.10.0</version>
+                    <version>1.10.1</version>
                     <executions>
                         <execution>
                             <id>jmeter-tests</id>
@@ -158,7 +158,7 @@ Each property specified is merged into the JMeter properties file **user.propert
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>1.10.0</version>
+                    <version>1.10.1</version>
                     <executions>
                         <execution>
                             <id>jmeter-tests</id>
@@ -199,7 +199,7 @@ Each property specified is merged into the JMeter properties file **global.prope
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>1.10.0</version>
+                    <version>1.10.1</version>
                     <executions>
                         <execution>
                             <id>jmeter-tests</id>
@@ -239,7 +239,7 @@ Each property specified is merged into the JMeter properties file system.propert
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>1.10.0</version>
+                    <version>1.10.1</version>
                     <executions>
                         <execution>
                             <id>jmeter-tests</id>
@@ -276,7 +276,7 @@ By default all properties specified in the settings above will be merged with an
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>1.10.0</version>
+                    <version>1.10.1</version>
                     <executions>
                         <execution>
                             <id>jmeter-tests</id>
@@ -311,7 +311,7 @@ This will allow you to set an absolute path to JMeter custom (test dependent) pr
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>1.10.0</version>
+                    <version>1.10.1</version>
                     <executions>
                         <execution>
                             <id>jmeter-tests</id>
@@ -345,7 +345,7 @@ You can specify the directory where the .properties files are located in your fi
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>1.10.0</version>
+                    <version>1.10.1</version>
                     <executions>
                         <execution>
                             <id>jmeter-tests</id>
