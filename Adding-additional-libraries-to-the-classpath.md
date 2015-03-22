@@ -11,7 +11,7 @@ You can add any additional Java libraries to the classpath by using the standard
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>1.10.0</version>
+                    <version>1.10.1</version>
                     <executions>
                         <execution>
                             <id>jmeter-tests</id>
@@ -51,7 +51,7 @@ For example you could add the JMeter Plugins library by doing the following:
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>1.10.0</version>
+                    <version>1.10.1</version>
                     <executions>
                         <execution>
                             <id>jmeter-tests</id>
