@@ -43,3 +43,5 @@ You can also set an optional **&lt;hostExclusions&lt;** element to notify JMeter
 </project>
 +---+
 ```
+
+For SOCKS proxy configuration, see [Configuring the jvm that the jmeter process runs in](https://github.com/jmeter-maven-plugin/jmeter-maven-plugin/wiki/Configuring-the-jvm-that-the-jmeter-process-runs-in).
