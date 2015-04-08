@@ -36,3 +36,40 @@ The JMeter Maven plugin will run the JMeter process in its own JVM.  You have fu
 </project>
 +---+
 ```
+
+SOCKS proxy configuration relies on JVM arguments, **socksProxyHost** and **socksProxyPort**:
+
+```xml
++---+
+<project>
+    [...]
+        <build>
+            <plugins>
+                <plugin>
+                    <groupId>com.lazerycode.jmeter</groupId>
+                    <artifactId>jmeter-maven-plugin</artifactId>
+                    <version>1.10.1</version>
+                    <executions>
+                        <execution>
+                            <id>jmeter-tests</id>
+                            <phase>verify</phase>
+                            <goals>
+                                <goal>jmeter</goal>
+                            </goals>
+                            <configuration>
+                                <jMeterProcessJVMSettings>
+                                    <arguments>
+                                        <argument>-DsocksProxyHost=localhost</argument>
+                                        <argument>-DsocksProxyPort=8080</argument>
+                                    </arguments>
+                                </jMeterProcessJVMSettings>
+                            </configuration>
+                        </execution>
+                    </executions>
+                </plugin>
+            </plugins>
+        </build>
+    [...]
+</project>
++---+
+```
