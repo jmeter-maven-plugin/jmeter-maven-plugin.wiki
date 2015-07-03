@@ -40,6 +40,8 @@ You can add any additional Java libraries to the classpath by using the standard
 
 If the dependency that you have added is a JMeter plugin that should reside in the lib/ext directory you will need to explicitly specify this with the `<jmeterPlugins>` configuration setting (please note that the tag name is not related to the artefact that we are adding)
 
+Similarly, to add JARs to the **/lib/junit** directory one could use the `<junitLibraries>` execution configuration setting.
+
 For example you could add the JMeter Plugins library by doing the following:
 
 ```xml
