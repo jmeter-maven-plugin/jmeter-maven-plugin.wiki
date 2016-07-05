@@ -312,7 +312,9 @@ This will allow you to set an absolute path to JMeter custom (test dependent) pr
                                 <goal>jmeter</goal>
                             </goals>
                             <configuration>
-                                <customPropertiesFile>/user/home/myuser/myCustom.properties</customPropertiesFile>
+                                <customPropertiesFiles>
+                                    <file>/user/home/myuser/myCustom.properties</file>
+                                </customPropertiesFiles>
                             </configuration>
                         </execution>
                     </executions>
