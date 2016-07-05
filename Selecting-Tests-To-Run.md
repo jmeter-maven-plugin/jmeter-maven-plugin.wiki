@@ -25,12 +25,13 @@ In the example below the execution phase has been set to verify:
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>1.10.1</version>
+                    <version>2.0.0</version>
                     <executions>
                         <execution>
                             <id>jmeter-tests</id>
                             <phase>verify</phase>
                             <goals>
+                                <goal>configure</goal>
                                 <goal>jmeter</goal>
                             </goals>
                         </execution>
@@ -61,12 +62,13 @@ You can explicitly specify which tests in the **${project.base.directory}/src/te
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>1.10.1</version>
+                    <version>2.0.0</version>
                     <executions>
                         <execution>
                             <id>jmeter-tests</id>
                             <phase>verify</phase>
                             <goals>
+                                <goal>configure</goal>
                                 <goal>jmeter</goal>
                             </goals>
                             <configuration>
@@ -101,12 +103,13 @@ You can also use a regex to specify which tests to include, below is a simple ex
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>1.10.1</version>
+                    <version>2.0.0</version>
                     <executions>
                         <execution>
                             <id>jmeter-tests</id>
                             <phase>verify</phase>
                             <goals>
+                                <goal>configure</goal>
                                 <goal>jmeter</goal>
                             </goals>
                             <configuration>
@@ -138,12 +141,13 @@ Rather than specifying which tests should be run, you could alternatively specif
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>1.10.1</version>
+                    <version>2.0.0</version>
                     <executions>
                         <execution>
                             <id>jmeter-tests</id>
                             <phase>verify</phase>
                             <goals>
+                                <goal>configure</goal>
                                 <goal>jmeter</goal>
                             </goals>
                             <configuration>
@@ -178,12 +182,13 @@ You can also use a regex to specify which tests to exclude, below is a simple ex
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>1.10.1</version>
+                    <version>2.0.0</version>
                     <executions>
                         <execution>
                             <id>jmeter-tests</id>
                             <phase>verify</phase>
                             <goals>
+                                <goal>configure</goal>
                                 <goal>jmeter</goal>
                             </goals>
                             <configuration>
@@ -215,12 +220,13 @@ You can specify the directory where the test files are located in your file syst
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>1.10.1</version>
+                    <version>2.0.0</version>
                     <executions>
                         <execution>
                             <id>jmeter-tests</id>
                             <phase>verify</phase>
                             <goals>
+                                <goal>configure</goal>
                                 <goal>jmeter</goal>
                             </goals>
                             <configuration>
