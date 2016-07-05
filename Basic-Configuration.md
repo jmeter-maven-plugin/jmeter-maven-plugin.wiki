@@ -40,7 +40,7 @@ The following properties files will be used if they are found in **${project.bas
 * user.properties
 * global.properties
 
-The plugin will copy all of the all of the JMX test files held in the **${project.base.directory}/src/test/jmeter/**.*** directories to ${project.build.directory}/jmeter/testFiles.  Any directories will be flattened and the directory path will be used to create the test filename.  Tests will then be run using all of the files in  ${project.build.directory}/jmeter/testFiles.
+The plugin will copy all of the all of the JMX test files held in the ${project.base.directory}/src/test/jmeter/ directory, and sub-directories, to ${project.build.directory}/jmeter/testFiles.  Any sub-directories will be flattened and the directory path will be used to create the test filename.  Tests will then be run using all of the files in  ${project.build.directory}/jmeter/testFiles.
 
 To run the tests open a terminal/command prompt and then type:
 
