@@ -1,6 +1,6 @@
 ## Release Notes
 
-The current release of this plugin is **1.10.1**.  See the [release notes](https://github.com/Ronnie76er/jmeter-maven-plugin/wiki/Release-Notes) for change information.  This plugin requires **JDK 1.6** or higher.
+The current release of this plugin is **2.0.0**.  See the [release notes](https://github.com/Ronnie76er/jmeter-maven-plugin/wiki/Release-Notes) for change information.  This plugin requires **JDK 1.7** or higher.
 
 ## Documentation
 
