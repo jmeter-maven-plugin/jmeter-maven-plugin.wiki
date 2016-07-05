@@ -20,11 +20,10 @@ You can specify a root log level for debug purposes.
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>1.10.1</version>
+                    <version>2.0.1</version>
                     <executions>
                         <execution>
                             <id>jmeter-tests</id>
-                            <phase>verify</phase>
                             <goals>
                                 <goal>jmeter</goal>
                             </goals>
@@ -57,11 +56,10 @@ If you add a "logkit.xml" into the `<testFilesDirectory>` it will now be copied 
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>1.10.1</version>
+                    <version>2.0.1</version>
                     <executions>
                         <execution>
                             <id>jmeter-tests</id>
-                            <phase>verify</phase>
                             <goals>
                                 <goal>jmeter</goal>
                             </goals>
