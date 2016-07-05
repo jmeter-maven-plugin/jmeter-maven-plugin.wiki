@@ -28,10 +28,6 @@ Homepage: [ http://groups.google.com/group/maven-jmeter-plugin-devs]( http://gro
 
 Group Email: [maven-jmeter-plugin-devs@googlegroups.com](mailto:maven-jmeter-plugin-devs@googlegroups.com)
 
-## Build Server
-
-You can see the state of the current codebase by looking at the [CI Server](http://build.lazerycode.com/overview.html).
-
 ## Website
 
 The official website is available at [http://jmeter.lazerycode.com](http://jmeter.lazerycode.com)
