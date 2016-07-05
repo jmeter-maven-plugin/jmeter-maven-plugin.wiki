@@ -9,11 +9,10 @@ The JMeter Maven plugin will run the JMeter process in its own JVM.  You have fu
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>1.10.1</version>
+                    <version>2.0.1</version>
                     <executions>
                         <execution>
                             <id>jmeter-tests</id>
-                            <phase>verify</phase>
                             <goals>
                                 <goal>jmeter</goal>
                             </goals>
@@ -48,11 +47,10 @@ SOCKS proxy configuration relies on JVM arguments, **socksProxyHost** and **sock
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>1.10.1</version>
+                    <version>2.0.1</version>
                     <executions>
                         <execution>
                             <id>jmeter-tests</id>
-                            <phase>verify</phase>
                             <goals>
                                 <goal>jmeter</goal>
                             </goals>
