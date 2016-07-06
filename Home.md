@@ -1,6 +1,6 @@
 ## Release Notes
 
-The current release of this plugin is **2.0.1**.  See the [CHANGELOG](https://github.com/jmeter-maven-plugin/jmeter-maven-plugin/blob/master/CHANGELOG.md) for change information.  This plugin requires **JDK 1.7** or higher.
+The current release of this plugin is **2.0.2**.  See the [CHANGELOG](https://github.com/jmeter-maven-plugin/jmeter-maven-plugin/blob/master/CHANGELOG.md) for change information.  This plugin requires **JDK 1.7** or higher.
 
 ## Documentation
 
