@@ -24,17 +24,17 @@ You can also set an optional **&lt;hostExclusions&lt;** element to notify JMeter
                             <goals>
                                 <goal>jmeter</goal>
                             </goals>
-                            <configuration>
-                                <proxyConfig>
-                                    <host>10.10.10.53</host>
-                                    <port>80</port>
-                                    <username>jimbob</username>
-                                    <password>correct horse battery staple</password>
-                                    <hostExclusions>localhost|*.lazerycode.com</hostExclusions>
-                                </proxyConfig>
-                            </configuration>
                         </execution>
                     </executions>
+                    <configuration>
+                        <proxyConfig>
+                            <host>10.10.10.53</host>
+                            <port>80</port>
+                            <username>jimbob</username>
+                            <password>correct horse battery staple</password>
+                            <hostExclusions>localhost|*.lazerycode.com</hostExclusions>
+                        </proxyConfig>
+                    </configuration>
                 </plugin>
             </plugins>
         </build>
