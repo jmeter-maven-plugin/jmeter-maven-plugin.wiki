@@ -16,18 +16,18 @@ The JMeter Maven plugin will run the JMeter process in its own JVM.  You have fu
                             <goals>
                                 <goal>jmeter</goal>
                             </goals>
-                            <configuration>
-                                <jMeterProcessJVMSettings>
-                                    <xms>1024</xms>
-                                    <xmx>1024</xmx>
-                                    <arguments>
-                                        <argument>-Xprof</argument>
-                                        <argument>-Xfuture</argument>
-                                    </arguments>
-                                </jMeterProcessJVMSettings>
-                            </configuration>
                         </execution>
                     </executions>
+                    <configuration>
+                        <jMeterProcessJVMSettings>
+                            <xms>1024</xms>
+                            <xmx>1024</xmx>
+                            <arguments>
+                                <argument>-Xprof</argument>
+                                <argument>-Xfuture</argument>
+                            </arguments>
+                        </jMeterProcessJVMSettings>
+                    </configuration>
                 </plugin>
             </plugins>
         </build>
@@ -42,7 +42,7 @@ SOCKS proxy configuration relies on JVM arguments, **socksProxyHost** and **sock
 +---+
 <project>
     [...]
-        <build>
+                <build>
             <plugins>
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
@@ -54,16 +54,16 @@ SOCKS proxy configuration relies on JVM arguments, **socksProxyHost** and **sock
                             <goals>
                                 <goal>jmeter</goal>
                             </goals>
-                            <configuration>
-                                <jMeterProcessJVMSettings>
-                                    <arguments>
-                                        <argument>-DsocksProxyHost=localhost</argument>
-                                        <argument>-DsocksProxyPort=8080</argument>
-                                    </arguments>
-                                </jMeterProcessJVMSettings>
-                            </configuration>
                         </execution>
                     </executions>
+                    <configuration>
+                        <jMeterProcessJVMSettings>
+                            <arguments>
+                                <argument>-DsocksProxyHost=localhost</argument>
+                                <argument>-DsocksProxyPort=8080</argument>
+                            </arguments>
+                        </jMeterProcessJVMSettings>
+                    </configuration>
                 </plugin>
             </plugins>
         </build>
