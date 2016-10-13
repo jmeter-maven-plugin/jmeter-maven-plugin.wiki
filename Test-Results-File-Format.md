@@ -32,11 +32,11 @@ By default this plugin will add a timestamp to each results file that it generat
                             <goals>
                                 <goal>jmeter</goal>
                             </goals>
-                            <configuration>
-                                <testResultsTimestamp>false</testResultsTimestamp>
-                            </configuration>
                         </execution>
                     </executions>
+                    <configuration>
+                        <testResultsTimestamp>false</testResultsTimestamp>
+                    </configuration>
                 </plugin>
             </plugins>
         </build>
@@ -66,11 +66,11 @@ When **&lt;testResultsTimestamp&gt;** is set to true the default positioning of 
                             <goals>
                                 <goal>jmeter</goal>
                             </goals>
-                            <configuration>
-                                <appendResultsTimestamp>true</appendResultsTimestamp>
-                            </configuration>
                         </execution>
                     </executions>
+                    <configuration>
+                        <appendResultsTimestamp>true</appendResultsTimestamp>
+                    </configuration>
                 </plugin>
             </plugins>
         </build>
@@ -100,11 +100,11 @@ The default format for the timestamp added to results filenames created by the p
                             <goals>
                                 <goal>jmeter</goal>
                             </goals>
-                            <configuration>
-                                <resultsFileNameDateFormat>MMMM, yyyy</resultsFileNameDateFormat>
-                            </configuration>
                         </execution>
                     </executions>
+                    <configuration>
+                        <resultsFileNameDateFormat>MMMM, yyyy</resultsFileNameDateFormat>
+                    </configuration>
                 </plugin>
             </plugins>
         </build>
@@ -134,11 +134,11 @@ JMeter is capable of creating .jtl (an XML format) test results and csv test res
                             <goals>
                                 <goal>jmeter</goal>
                             </goals>
-                            <configuration>
-                                <resultsFileFormat>csv</resultsFileFormat>
-                            </configuration>
                         </execution>
                     </executions>
+                    <configuration>
+                        <resultsFileFormat>csv</resultsFileFormat>
+                    </configuration>
                 </plugin>
             </plugins>
         </build>
@@ -168,11 +168,11 @@ By default all JMeter test result will be written to **${project.base.directory}
                             <goals>
                                 <goal>jmeter</goal>
                             </goals>
-                            <configuration>
-                                <resultsDirectory>/tmp/jmeter</resultsDirectory>
-                            </configuration>
                         </execution>
                     </executions>
+                    <configuration>
+                        <resultsDirectory>/tmp/jmeter</resultsDirectory>
+                    </configuration>
                 </plugin>
             </plugins>
         </build>
@@ -202,11 +202,11 @@ By default the this plugin will stop maven execution if any failures are found w
                             <goals>
                                 <goal>jmeter</goal>
                             </goals>
-                            <configuration>
-                                <ignoreResultFailures>true</ignoreResultFailures>
-                            </configuration>
                         </execution>
                     </executions>
+                    <configuration>
+                        <ignoreResultFailures>true</ignoreResultFailures>
+                    </configuration>
                 </plugin>
             </plugins>
         </build>
@@ -236,11 +236,11 @@ By default all JMeter output is printed to the console.  If you do not want to s
                             <goals>
                                 <goal>jmeter</goal>
                             </goals>
-                            <configuration>
-                                <suppressJMeterOutput>true</suppressJMeterOutput>
-                            </configuration>
                         </execution>
                     </executions>
+                    <configuration>
+                        <suppressJMeterOutput>true</suppressJMeterOutput>
+                    </configuration>
                 </plugin>
             </plugins>
         </build>
@@ -270,11 +270,11 @@ You can now use the **&lt;skipTests&gt;** configurations setting to make maven s
                             <goals>
                                 <goal>jmeter</goal>
                             </goals>
-                            <configuration>
-                                <skipTests>${skipTests}</skipTests>
-                            </configuration>
                         </execution>
                     </executions>
+                    <configuration>
+                        <skipTests>${skipTests}</skipTests>
+                    </configuration>
                 </plugin>
             </plugins>
         </build>
