@@ -15,7 +15,7 @@ You can specify a root log level for debug purposes.
 +---+
 <project>
     [...]
-                <build>
+        <build>
             <plugins>
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
@@ -51,7 +51,7 @@ If you add a "logkit.xml" into the `<testFilesDirectory>` it will now be copied 
 +---+
 <project>
     [...]
-                <build>
+        <build>
             <plugins>
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
