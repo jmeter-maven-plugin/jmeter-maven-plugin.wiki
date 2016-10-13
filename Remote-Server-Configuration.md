@@ -22,14 +22,14 @@ Setting the **&lt;stopServersAfterTests&gt;** option will result in a --remoteex
                             <goals>
                                 <goal>jmeter</goal>
                             </goals>
-                            <configuration>
-                                <remoteConfig>
-                                    <startServersBeforeTests>true</startServersBeforeTests>
-                                    <stopServersAfterTests>true</stopServersAfterTests>
-                                </remoteConfig>
-                            </configuration>
                         </execution>
                     </executions>
+                    <configuration>
+                        <remoteConfig>
+                            <startServersBeforeTests>true</startServersBeforeTests>
+                            <stopServersAfterTests>true</stopServersAfterTests>
+                        </remoteConfig>
+                    </configuration>
                 </plugin>
             </plugins>
         </build>
@@ -56,13 +56,13 @@ You can configure the plugin to perform a remote start and stop for each individ
                             <goals>
                                 <goal>jmeter</goal>
                             </goals>
-                            <configuration>
-                                <remoteConfig>
-                                    <startAndStopServersForEachTest>false</startAndStopServersForEachTest>
-                                </remoteConfig>
-                            </configuration>
                         </execution>
                     </executions>
+                    <configuration>
+                        <remoteConfig>
+                            <startAndStopServersForEachTest>false</startAndStopServersForEachTest>
+                        </remoteConfig>
+                    </configuration>
                 </plugin>
             </plugins>
         </build>
@@ -89,15 +89,15 @@ Instead of starting all remote servers, you can specify which ones to start by u
                             <goals>
                                 <goal>jmeter</goal>
                             </goals>
-                            <configuration>
-                                <remoteConfig>
-                                    <startServersBeforeTests>true</startServersBeforeTests>
-                                    <serverList>server1,server2</serverList>
-                                    <stopServersAfterTests>true</stopServersAfterTests>
-                                </remoteConfig>
-                            </configuration>
                         </execution>
                     </executions>
+                    <configuration>
+                        <remoteConfig>
+                            <startServersBeforeTests>true</startServersBeforeTests>
+                            <serverList>server1,server2</serverList>
+                            <stopServersAfterTests>true</stopServersAfterTests>
+                        </remoteConfig>
+                    </configuration>
                 </plugin>
             </plugins>
         </build>
