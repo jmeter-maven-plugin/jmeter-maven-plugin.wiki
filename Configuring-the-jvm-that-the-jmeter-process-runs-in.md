@@ -42,7 +42,7 @@ SOCKS proxy configuration relies on JVM arguments, **socksProxyHost** and **sock
 +---+
 <project>
     [...]
-                <build>
+        <build>
             <plugins>
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
