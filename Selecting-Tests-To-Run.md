@@ -67,14 +67,14 @@ You can explicitly specify which tests in the **${project.base.directory}/src/te
                             <goals>
                                 <goal>jmeter</goal>
                             </goals>
-                            <configuration>
-                                <testFilesIncluded>
-                                    <jMeterTestFile>test1.jmx</jMeterTestFile>
-                                    <jMeterTestFile>test2.jmx</jMeterTestFile>
-                                </testFilesIncluded>
-                            </configuration>
                         </execution>
                     </executions>
+                    <configuration>
+                        <testFilesIncluded>
+                            <jMeterTestFile>test1.jmx</jMeterTestFile>
+                            <jMeterTestFile>test2.jmx</jMeterTestFile>
+                        </testFilesIncluded>
+                    </configuration>
                 </plugin>
             </plugins>
         </build>
@@ -106,13 +106,13 @@ You can also use a regex to specify which tests to include, below is a simple ex
                             <goals>
                                 <goal>jmeter</goal>
                             </goals>
-                            <configuration>
-                                <testFilesIncluded>
-                                    <jMeterTestFile>foo*.jmx</jMeterTestFile>
-                                </testFilesIncluded>
-                            </configuration>
                         </execution>
                     </executions>
+                    <configuration>
+                        <testFilesIncluded>
+                            <jMeterTestFile>foo*.jmx</jMeterTestFile>
+                        </testFilesIncluded>
+                    </configuration>
                 </plugin>
             </plugins>
         </build>
@@ -142,14 +142,14 @@ Rather than specifying which tests should be run, you could alternatively specif
                             <goals>
                                 <goal>jmeter</goal>
                             </goals>
-                            <configuration>
-                                <testFilesExcluded>
-                                    <excludeJMeterTestFile>test3.jmx</excludeJMeterTestFile>
-                                    <excludeJMeterTestFile>test4.jmx</excludeJMeterTestFile>
-                                </testFilesExcluded>
-                            </configuration>
                         </execution>
                     </executions>
+                    <configuration>
+                        <testFilesExcluded>
+                            <excludeJMeterTestFile>test3.jmx</excludeJMeterTestFile>
+                            <excludeJMeterTestFile>test4.jmx</excludeJMeterTestFile>
+                        </testFilesExcluded>
+                    </configuration>
                 </plugin>
             </plugins>
         </build>
@@ -169,28 +169,28 @@ You can also use a regex to specify which tests to exclude, below is a simple ex
 +---+
 <project>
     [...]
-        <build>
-            <plugins>
-                <plugin>
-                    <groupId>com.lazerycode.jmeter</groupId>
-                    <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>2.0.3</version>
-                    <executions>
-                        <execution>
-                            <id>jmeter-tests</id>
-                            <goals>
-                                <goal>jmeter</goal>
-                            </goals>
-                            <configuration>
-                                <testFilesExcluded>
-                                    <excludeJMeterTestFile>*bar.jmx</excludeJMeterTestFile>
-                                </testFilesExcluded>
-                            </configuration>
-                        </execution>
-                    </executions>
-                </plugin>
-            </plugins>
-        </build>
+<build>
+    <plugins>
+        <plugin>
+            <groupId>com.lazerycode.jmeter</groupId>
+            <artifactId>jmeter-maven-plugin</artifactId>
+            <version>2.0.3</version>
+            <executions>
+                <execution>
+                    <id>jmeter-tests</id>
+                    <goals>
+                        <goal>jmeter</goal>
+                    </goals>
+                </execution>
+            </executions>
+            <configuration>
+                <testFilesExcluded>
+                    <excludeJMeterTestFile>*bar.jmx</excludeJMeterTestFile>
+                </testFilesExcluded>
+            </configuration>
+        </plugin>
+    </plugins>
+</build>
     [...]
 </project>
 +---+
@@ -217,11 +217,11 @@ You can specify the directory where the test files are located in your file syst
                             <goals>
                                 <goal>jmeter</goal>
                             </goals>
-                            <configuration>
-                                <testFilesDirectory>/scratch/testfiles/</testFilesDirectory>
-                            </configuration>
                         </execution>
                     </executions>
+                    <configuration>
+                        <testFilesDirectory>/scratch/testfiles/</testFilesDirectory>
+                    </configuration>
                 </plugin>
             </plugins>
         </build>
