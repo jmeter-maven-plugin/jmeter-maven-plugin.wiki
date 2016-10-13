@@ -64,8 +64,7 @@ It will need to be changed to either:
                             <goals>
                                 <goal>jmeter</goal>
                             </goals>
-                        </execution>
-                        
+                        </execution>     
                     </executions>                    
                 </plugin>
             </plugins>
