@@ -348,9 +348,9 @@ You can specify the directory where the .properties files are located in your fi
                             </goals>
                         </execution>
                     </executions>
-                            <configuration>
-                                <propertiesFilesDirectory>/user/home/myuser/properties</propertiesFilesDirectory>
-                            </configuration>
+                    <configuration>
+                        <propertiesFilesDirectory>/user/home/myuser/properties</propertiesFilesDirectory>
+                    </configuration>
                 </plugin>
             </plugins>
         </build>
