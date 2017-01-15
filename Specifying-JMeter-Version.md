@@ -1,0 +1,72 @@
+### Specifying JMeter Version
+
+In the 2.x version of the JMeter Maven Plugin you can specify the version of JMeter to use via config. There is of course a caveat with this method, it assumes that the list of libraries required has not changed (If the list of libraries that JMeter has used changes see below).
+
+```xml
++---+
+<project>
+    [...]
+        <build>
+            <plugins>
+                <plugin>
+                    <groupId>com.lazerycode.jmeter</groupId>
+                    <artifactId>jmeter-maven-plugin</artifactId>
+                    <version>2.0.3</version>
+                    <executions>
+                        <execution>
+                            <id>jmeter-tests</id>
+                            <goals>
+                                <goal>jmeter</goal>
+                            </goals>
+                        </execution>
+                    </executions>
+                    <configuration>
+                        <jmeterVersion>3.1</jmeterVersion>
+                    </configuration>
+                </plugin>
+            </plugins>
+        </build>
+    [...]
+</project>
++---+
+```
+
+### Specifying JMeter Libraries
+
+In the 2.x version of the JMeter Maven Plugin you can also specify the list of libraries that make up JMeter.  This gives you the flexibility to specify old and new versions of JMeter where the list of dependant libraries has changed.  The caveat is that we perform some configuration that depends upon files that are in ApacheJMeter_config, if this changes it may break the plugin and will require a code change.
+
+We will only ever support the current version of JMeter in code, if you want to try and use other versions we have given you the tools to try and get it working, but we don't expect to support it.
+
+```xml
++---+
+<project>
+    [...]
+        <build>
+            <plugins>
+                <plugin>
+                    <groupId>com.lazerycode.jmeter</groupId>
+                    <artifactId>jmeter-maven-plugin</artifactId>
+                    <version>2.0.3</version>
+                    <executions>
+                        <execution>
+                            <id>jmeter-tests</id>
+                            <goals>
+                                <goal>jmeter</goal>
+                            </goals>
+                        </execution>
+                    </executions>
+                    <configuration>
+                        <jmeterArtifacts>
+                            <jmeterArtifact>org.apache.jmeter:ApacheJMeter:3.0</jmeterArtifact>
+                            [...]
+                            [...]
+                            <jmeterArtifact>org.apache.jmeter:ApacheJMeter_tcp:3.0</jmeterArtifact>
+                        </jmeterArtifacts>
+                    </configuration>
+                </plugin>
+            </plugins>
+        </build>
+    [...]
+</project>
++---+
+```
