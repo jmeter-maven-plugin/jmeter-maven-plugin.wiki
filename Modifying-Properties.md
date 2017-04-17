@@ -1,4 +1,3 @@
-## Modifying Properties
 
 * [Using Your Own Properties Files](#1)
 * [Adding Additional Properties To &lt;propertiesJMeter&gt;](#2)
