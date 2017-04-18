@@ -10,7 +10,8 @@
 ***
 
 <a id="1"/>
-##Running All Tests
+
+## Running All Tests
 
 To run all tests held in the **${project.base.directory}/src/test/jmeter** you just need to run the phase you have assigned to the execution phase.
 
@@ -47,7 +48,8 @@ So to run all the tests type:
 	mvn verify
 
 <a id="2"/>
-##Specifying &lt;testFilesIncluded&gt;
+
+## Specifying &lt;testFilesIncluded&gt;
 
 You can explicitly specify which tests in the **${project.base.directory}/src/test/jmeter** should be run by using the &lt;jMeterTestFiles&gt; tag:
 
@@ -86,6 +88,7 @@ You can explicitly specify which tests in the **${project.base.directory}/src/te
 This time when you type **mvn verify** only **test1.jmx** and **test2.jmx** will be run.
 
 <a id="3"/>
+
 ##Specifying &lt;testFilesIncluded&gt; Using Regex
 
 You can also use a regex to specify which tests to include, below is a simple example showing how to include all tests starting with the text **foo**:
@@ -122,7 +125,8 @@ You can also use a regex to specify which tests to include, below is a simple ex
 ```
 
 <a id="4"/>
-##Specifying &lt;testFilesExcluded&gt;
+
+## Specifying &lt;testFilesExcluded&gt;
 
 Rather than specifying which tests should be run, you could alternatively specify which tests in the **${project.base.directory}/src/test/jmeter** you do not wish to run by using the &lt;excludeJMeterTestFiles&gt; tag:
 
@@ -161,6 +165,7 @@ Rather than specifying which tests should be run, you could alternatively specif
 This time when you type **mvn verify** all tests in the tests in the **${project.base.directory}/src/test/jmeter** apart from **test3.jmx** and **test4.jmx** will be run.
 
 <a id="5"/>
+
 ##Specifying &lt;testFilesExcluded&gt; Using Regex
 
 You can also use a regex to specify which tests to exclude, below is a simple example showing how to include all tests ending with the text **bar**:
@@ -197,7 +202,8 @@ You can also use a regex to specify which tests to exclude, below is a simple ex
 ```
 
 <a id="6"/>
-##Specifying The &lt;testFilesDirectory&gt;
+
+## Specifying The &lt;testFilesDirectory&gt;
 
 You can specify the directory where the test files are located in your file system (by default the plugin will assume they are in **${project.base.directory}/src/test/jmeter**)
 
