@@ -166,7 +166,7 @@ This time when you type **mvn verify** all tests in the tests in the **${project
 
 <a id="5"/>
 
-##Specifying &lt;testFilesExcluded&gt; Using Regex
+## Specifying &lt;testFilesExcluded&gt; Using Regex
 
 You can also use a regex to specify which tests to exclude, below is a simple example showing how to include all tests ending with the text **bar**:
 
