@@ -1,4 +1,4 @@
-#Is there a bug in the plugin, I have added configuration but it's not being picked up?
+# Is there a bug in the plugin, I have added configuration but it's not being picked up?
 
 In version 2.x of the jmeter-maven-plugin we are now using the maven phases and goals correctly.  This means that all configuration happens inside the configuration phase, and running the tests happens in the verify phase.  One of the side effects of this is that you can now no longer apply configuration overrides to the jmeter goal, because it is bound to the verify phase.  You will instead need to apply configuration to either the configure goal, or outside the execution block.
 
