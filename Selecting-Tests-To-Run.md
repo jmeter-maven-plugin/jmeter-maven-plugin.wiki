@@ -89,7 +89,7 @@ This time when you type **mvn verify** only **test1.jmx** and **test2.jmx** will
 
 <a id="3"/>
 
-##Specifying &lt;testFilesIncluded&gt; Using Regex
+## Specifying &lt;testFilesIncluded&gt; Using Regex
 
 You can also use a regex to specify which tests to include, below is a simple example showing how to include all tests starting with the text **foo**:
 
