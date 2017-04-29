@@ -49,8 +49,8 @@
 
 ## Using Additional Java Libraries
 
-* [Adding Additional Libraries To The Classpath](Adding additional libraries to the classpath)
+* [Adding Additional Libraries To The Classpath](Adding-additional-libraries-to-the-classpath)
 
 ## Configuring the JVM
 
-* [Configuring the JVM that the JMeter process runs in](Configuring the JVM that the JMeter process runs in)
+* [Configuring the JVM that the JMeter process runs in](Configuring-the-jvm-that-the-jmeter-process-runs-in)
