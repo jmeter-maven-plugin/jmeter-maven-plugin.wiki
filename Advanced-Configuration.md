@@ -49,7 +49,7 @@
 
 ## Using Additional Java Libraries
 
-* [Adding Additional Libraries To The Classpath](Adding Additional Libraries To The Classpath)
+* [Adding additional libraries to the Classpath](Adding Additional Libraries To The Classpath)
 
 ## Configuring the JVM
 
