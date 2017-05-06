@@ -13,7 +13,7 @@ This is now wrong:
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>2.0.3</version>
+                    <version>2.2.0</version>
                     <executions>
                         <execution>
                             <id>jmeter-tests</id>
@@ -46,7 +46,7 @@ It will need to be changed to either:
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>2.0.3</version>
+                    <version>2.2.0</version>
                     <executions>
                         <execution>
                             <id>jmeter-configuration</id>
@@ -85,7 +85,7 @@ or
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>2.0.3</version>
+                    <version>2.2.0</version>
                     <executions>
                         <execution>
                             <id>jmeter-tests</id>
