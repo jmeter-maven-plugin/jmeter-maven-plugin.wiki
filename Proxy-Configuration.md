@@ -6,7 +6,7 @@ Setting a proxy host is mandatory, if you do not set a proxy host the rest of th
 
 **&lt;username&gt;** and **&lt;password&gt;** are optional settings that do not have to be set.
 
-You can also set an optional **&lt;hostExclusions&lt;** element to notify JMeter of hosts that should not be proxied, this is a regular expression based setting.
+You can also set an optional **&lt;hostExclusions&gt;** element to notify JMeter of hosts that should not be proxied, this is a regular expression based setting.
 
 ```xml
 +---+
@@ -17,7 +17,7 @@ You can also set an optional **&lt;hostExclusions&lt;** element to notify JMeter
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>2.0.3</version>
+                    <version>2.2.0</version>
                     <executions>
                         <execution>
                             <id>jmeter-tests</id>
