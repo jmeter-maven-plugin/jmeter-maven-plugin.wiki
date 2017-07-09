@@ -47,36 +47,7 @@ Setting the root log level will always override any settings for individual cate
 
 ## Advanced Log Configuration
 
-If you add a "logkit.xml" into the `<testFilesDirectory>` it will now be copied into the /bin folder.  If one does not exist the default one supplied with JMeter will be used instead.  If you don't want to call your advanced log config file "logkit.xml", you can specify the filename using:
-
-```xml
-+---+
-<project>
-    [...]
-        <build>
-            <plugins>
-                <plugin>
-                    <groupId>com.lazerycode.jmeter</groupId>
-                    <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>2.2.0</version>
-                    <executions>
-                        <execution>
-                            <id>jmeter-tests</id>
-                            <goals>
-                                <goal>jmeter</goal>
-                            </goals>
-                        </execution>
-                    </executions>
-                    <configuration>
-                        <logConfigFilename>myFile.xml</logConfigFilename>
-                    </configuration>
-                </plugin>
-            </plugins>
-        </build>
-    [...]
-</project>
-+---+
-```
+If you add a "log4j2.xml" into the `<confFilesDirectory>` it will now be copied into the /bin folder.  If one does not exist the default one supplied with JMeter will be used instead.
 
 <a id="3" />
 
