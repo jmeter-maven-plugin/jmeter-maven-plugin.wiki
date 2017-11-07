@@ -120,7 +120,7 @@ The default format for the timestamp added to results filenames created by the p
 
 ## Choosing The &lt;resultsFileFormat&gt;
 
-JMeter is capable of creating .jtl (an XML format) test results and csv test results.  By default this plugin uses the .jtl format so that it can scan the result file for failures.  You can switch thos to csv format if you would prefer, but the plugin is currently unable to parse .csv files for failures and .csv files will not work with the JMeter Analysis Maven Plugin.
+JMeter is capable of creating .jtl (an XML format) test results and csv test results.  By default this plugin uses the .jtl format.  You can switch this to csv format if you prefer. Note that if you use CSV format, the JMeter Analysis Maven Plugin does not support it yet.
 
 ```xml
 +---+
@@ -190,7 +190,7 @@ By default all JMeter test result will be written to **${project.base.directory}
 
 ## Setting &lt;ignoreResultFailures&gt;
 
-By default the this plugin will stop maven execution if any failures are found within the .jtl results file (it is currently unable to scan .csv results files so any failures in a csv file will be ignored).  If you don't want the maven execution to stop you can tell the plugin to ignore failures using the **&lt;ignoreResultFailures&gt;** configuration setting.
+By default the this plugin will stop maven execution if any failures are found within the .jtl or .csv results file.  If you don't want the maven execution to stop you can tell the plugin to ignore failures using the **&lt;ignoreResultFailures&gt;** configuration setting.
 
 ```xml
 +---+
