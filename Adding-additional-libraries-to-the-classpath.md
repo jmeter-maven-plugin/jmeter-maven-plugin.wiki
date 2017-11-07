@@ -11,7 +11,7 @@ You can add any additional Java libraries to JMeter's lib/ext directory by using
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>2.4.1</version>
+                    <version>USE LAST VERSION</version>
                     <executions>
                         <execution>
                             <id>jmeter-tests</id>
@@ -46,7 +46,7 @@ You can add any additional Java libraries to JMeter's lib/junit directory by usi
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>2.4.1</version>
+                    <version>USE LAST VERSION</version>
                     <executions>
                         <execution>
                             <id>jmeter-tests</id>
