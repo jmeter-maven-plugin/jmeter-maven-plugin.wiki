@@ -11,7 +11,7 @@ Add the plugin to the build section of your **pom.xml** (Best practice is to def
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>2.2.0</version>
+                    <version>USE LAST VERSION</version>
                     <executions>
                         <execution>
                             <id>jmeter-tests</id>
@@ -39,7 +39,11 @@ The following properties files will be used if they are found in **${project.bas
 * user.properties
 * global.properties
 
-The plugin will copy all of the all of the JMX test files held in the **${project.base.directory}/src/test/jmeter/** directory, and sub-directories, to **${project.build.directory}/jmeter/testFiles**.  Any sub-directories will be flattened and the directory path will be used to create the test filename.  Tests will then be run using all of the files in  **${project.build.directory}/jmeter/testFiles**.
+The plugin will copy all of the all of the JMX test files held in the **${project.base.directory}/src/test/jmeter/** directory, and sub-directories, to **${project.build.directory}/jmeter/testFiles**.  
+
+Any sub-directories will be flattened and the directory path will be used to create the test filename.  Tests will then be run using all of the files in  **${project.build.directory}/jmeter/testFiles**.
+
+For other configuration files like log4j2.xml, use folder **${project.base.directory}/src/test/conf**.
 
 To run the tests open a terminal/command prompt and then type:
 
