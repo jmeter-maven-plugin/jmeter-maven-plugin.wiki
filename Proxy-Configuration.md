@@ -17,7 +17,7 @@ You can also set an optional **&lt;hostExclusions&gt;** element to notify JMeter
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>2.2.0</version>
+                    <version>USE LAST VERSION</version>
                     <executions>
                         <execution>
                             <id>jmeter-tests</id>
