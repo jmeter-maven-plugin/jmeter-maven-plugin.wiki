@@ -11,7 +11,7 @@ In the 2.x version of the JMeter Maven Plugin you can specify the version of JMe
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>2.2.0</version>
+                    <version>USE LAST VERSION</version>
                     <executions>
                         <execution>
                             <id>jmeter-tests</id>
@@ -46,7 +46,7 @@ We will only ever support the current version of JMeter in code, if you want to 
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>2.1.0</version>
+                    <version>USE LAST VERSION</version>
                     <executions>
                         <execution>
                             <id>jmeter-tests</id>
