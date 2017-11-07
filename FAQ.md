@@ -2,7 +2,9 @@
 
 In version 2.x of the jmeter-maven-plugin we are now using the maven phases and goals correctly.  This means that all configuration happens inside the configuration phase, and running the tests happens in the verify phase.  One of the side effects of this is that you can now no longer apply configuration overrides to the jmeter goal, because it is bound to the verify phase.  You will instead need to apply configuration to either the configure goal, or outside the execution block.
 
-This is now wrong:
+**This is now wrong:**
+***
+
 
 ```xml
 +---+
@@ -13,7 +15,7 @@ This is now wrong:
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>2.2.0</version>
+                    <version>USE LAST VERSION</version>
                     <executions>
                         <execution>
                             <id>jmeter-tests</id>
@@ -35,7 +37,9 @@ This is now wrong:
 +---+
 ```
 
-It will need to be changed to either:
+**It will need to be changed to either:**
+***
+
 
 ```xml
 +---+
@@ -46,7 +50,7 @@ It will need to be changed to either:
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>2.2.0</version>
+                    <version>USE LAST VERSION</version>
                     <executions>
                         <execution>
                             <id>jmeter-configuration</id>
