@@ -47,7 +47,7 @@ Setting the root log level will always override any settings for individual cate
 
 ## Advanced Log Configuration
 
-If you add a "log4j2.xml" into the `<confFilesDirectory>` (defaults to **<Project Dir>/src/test/conf**) it will now be copied into the /bin folder.  If one does not exist the default one supplied with JMeter will be used instead.
+If you add a "log4j2.xml" into the `<confFilesDirectory>` (defaults to **${project.base.directory}/src/test/conf**) it will now be copied into the /bin folder.  If one does not exist the default one supplied with JMeter will be used instead.
 
 <a id="3" />
 
