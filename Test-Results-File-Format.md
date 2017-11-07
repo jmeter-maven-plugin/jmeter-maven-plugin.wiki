@@ -26,7 +26,7 @@ By default this plugin will add a timestamp to each results file that it generat
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>2.2.0</version>
+                    <version>USE LAST VERSION</version>
                     <executions>
                         <execution>
                             <id>jmeter-tests</id>
@@ -61,7 +61,7 @@ When **&lt;testResultsTimestamp&gt;** is set to true the default positioning of 
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>2.2.0</version>
+                    <version>USE LAST VERSION</version>
                     <executions>
                         <execution>
                             <id>jmeter-tests</id>
@@ -96,7 +96,7 @@ The default format for the timestamp added to results filenames created by the p
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>2.2.0</version>
+                    <version>USE LAST VERSION</version>
                     <executions>
                         <execution>
                             <id>jmeter-tests</id>
@@ -131,7 +131,7 @@ JMeter is capable of creating .jtl (an XML format) test results and csv test res
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>2.2.0</version>
+                    <version>USE LAST VERSION</version>
                     <executions>
                         <execution>
                             <id>jmeter-tests</id>
@@ -166,7 +166,7 @@ By default all JMeter test result will be written to **${project.base.directory}
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>2.2.0</version>
+                    <version>USE LAST VERSION</version>
                     <executions>
                         <execution>
                             <id>jmeter-tests</id>
@@ -201,7 +201,7 @@ By default the this plugin will stop maven execution if any failures are found w
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>2.2.0</version>
+                    <version>USE LAST VERSION</version>
                     <executions>
                         <execution>
                             <id>jmeter-tests</id>
@@ -236,7 +236,7 @@ By default all JMeter output is printed to the console.  If you do not want to s
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>2.2.0</version>
+                    <version>USE LAST VERSION</version>
                     <executions>
                         <execution>
                             <id>jmeter-tests</id>
@@ -271,7 +271,7 @@ You can now use the **&lt;skipTests&gt;** configurations setting to make maven s
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>2.2.0</version>
+                    <version>USE LAST VERSION</version>
                     <executions>
                         <execution>
                             <id>jmeter-tests</id>
