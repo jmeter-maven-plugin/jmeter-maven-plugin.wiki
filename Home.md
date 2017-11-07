@@ -1,6 +1,10 @@
 ## Release Notes
 
-The current release of this plugin is **2.4.1** and uses version 3.3 of Apache JMeter.  See the [CHANGELOG](https://github.com/jmeter-maven-plugin/jmeter-maven-plugin/blob/master/CHANGELOG.md) for change information.  This plugin requires **JDK 1.8** or higher.
+The current release of this plugin is **2.4.1**, it requires **JDK 8** and uses **Apache JMeter 3.3**. 
+
+**Java 9 is not yet supported as it is not supported yet by Apache JMeter.**
+
+See the [CHANGELOG](https://github.com/jmeter-maven-plugin/jmeter-maven-plugin/blob/master/CHANGELOG.md) for change information.  
 
 ## Documentation
 
