@@ -24,6 +24,10 @@ You can add any additional Java libraries to JMeter's lib/ext directory by using
                         <jmeterExtensions>
                             <artifact>kg.apc:jmeter-plugins-casutg:2.4</artifact>
                         </jmeterExtensions>
+                        <!-- The plugin uses some broken dependencies 
+                             An alternative is to set this to true and use excludedArtifacts, see below
+                        -->
+                        <downloadExtensionDependencies>false</downloadExtensionDependencies>
                     </configuration>
                 </plugin>
             </plugins>
