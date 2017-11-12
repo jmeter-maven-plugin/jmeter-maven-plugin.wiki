@@ -22,7 +22,7 @@ You can add any additional Java libraries to JMeter's lib/ext directory by using
                     </executions>
                     <configuration>
                         <jmeterExtensions>
-                            <artifact>kg.apc:jmeter-plugins:1.3.1</artifact>
+                            <artifact>kg.apc:jmeter-plugins-casutg:2.4</artifact>
                         </jmeterExtensions>
                     </configuration>
                 </plugin>
@@ -59,6 +59,49 @@ You can add any additional Java libraries to JMeter's lib/junit directory by usi
                         <junitLibraries>
                             <artifact>com.lazerycode.junit:junit-test:1.0.0</artifact>
                         </junitLibraries>
+                    </configuration>
+                </plugin>
+            </plugins>
+        </build>
+    [...]
+</project>
++---+
+```
+
+### Fixing conflicts
+
+You may face issues with some broken dependencies of a used extension. To fix it you can use excludedArtifacts tag:
+
+```xml
++---+
+<project>
+    [...]
+        <build>
+            <plugins>
+                <plugin>
+                    <groupId>com.lazerycode.jmeter</groupId>
+                    <artifactId>jmeter-maven-plugin</artifactId>
+                    <version>USE LAST VERSION</version>
+                    <executions>
+                        <execution>
+                            <id>jmeter-tests</id>
+                            <goals>
+                                <goal>jmeter</goal>
+                            </goals>
+                        </execution>
+                    </executions>
+                    <configuration>
+                        <excludedArtifacts>
+                             <exclusion>commons-pool2:commons-pool2</exclusion>
+                             <exclusion>commons-math3:commons-math3</exclusion>
+                             <exclusion>org.slf4j:slf4j-nop</exclusion>
+                             <exclusion>logkit:logkit</exclusion>
+                             <exclusion>avalon-logkit:avalon-logkit</exclusion>
+                             <exclusion>jdom:jdom</exclusion>
+                             <exclusion>log4j:log4j</exclusion>
+                             <exclusion>commons-logging:commons-logging</exclusion>
+                             <exclusion>excalibur-logger:excalibur-logger</exclusion>
+                        </excludedArtifacts>
                     </configuration>
                 </plugin>
             </plugins>
