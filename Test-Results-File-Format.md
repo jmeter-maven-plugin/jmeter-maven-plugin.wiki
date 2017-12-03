@@ -120,7 +120,7 @@ The default format for the timestamp added to results filenames created by the p
 
 ## Choosing The &lt;resultsFileFormat&gt;
 
-JMeter is capable of creating .jtl (an XML format) test results and csv test results.  By default this plugin uses the .jtl format.  You can switch this to csv format if you prefer. Note that if you use CSV format, the JMeter Analysis Maven Plugin does not support it yet.
+JMeter is capable of creating .jtl (an XML format) test results and csv test results.  By default this plugin uses the .csv format since version 2.6.0.  You can switch this to xml format if you prefer. Note that if you use CSV format, the JMeter Analysis Maven Plugin does not support it yet.
 
 ```xml
 +---+
@@ -155,7 +155,7 @@ JMeter is capable of creating .jtl (an XML format) test results and csv test res
 
 ## Specify the &lt;resultsDirectory&gt;
 
-By default all JMeter test result will be written to **${project.base.directory}/target/jmeter/results**.  To can modify this by setting the **`<resultsDirectory>`** to an explicit file location.
+By default all JMeter test result will be written to **${project.base.directory}/target/jmeter/results**.  You can modify this by setting the **`<resultsDirectory>`** to an explicit file location.
 
 ```xml
 +---+
