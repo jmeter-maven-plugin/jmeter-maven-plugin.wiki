@@ -209,6 +209,12 @@ By default the this plugin will stop maven execution if any failures are found w
                                 <goal>jmeter</goal>
                             </goals>
                         </execution>
+                        <execution>
+                            <id>jmeter-check-results</id>
+                            <goals>
+                                <goal>results</goal>
+                            </goals>
+                        </execution>
                     </executions>
                     <configuration>
                         <ignoreResultFailures>true</ignoreResultFailures>
