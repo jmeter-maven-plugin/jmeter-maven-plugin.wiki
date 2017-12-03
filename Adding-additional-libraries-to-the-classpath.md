@@ -1,3 +1,43 @@
+### Adding jar's to the /lib directory
+You can add any additional Java libraries to JMeter's lib/ directory by using the `<testPlanLibraries>` configuration element.  This uses the Eclipse Aether libraries to perform dependency resolution.  
+
+```xml
++---+
+<project>
+    [...]
+        <build>
+            <plugins>
+                <plugin>
+                    <groupId>com.lazerycode.jmeter</groupId>
+                    <artifactId>jmeter-maven-plugin</artifactId>
+                    <version>USE LAST VERSION</version>
+                    <executions>
+                        <execution>
+                            <id>jmeter-tests</id>
+                            <goals>
+                                <goal>jmeter</goal>
+                            </goals>
+                        </execution>
+                    </executions>
+                    <configuration>
+                        <testPlanLibraries>
+                             <artifact>org.apache.activemq:activemq-spring:5.15.2</artifact>
+			     <artifact>org.apache.activemq:activemq-client:5.15.2</artifact>
+			     <artifact>org.apache.activemq:activemq-broker:5.15.2</artifact>
+		        </testPlanLibraries>
+                        <excludedArtifacts>
+                             <exclusion>com.sun.jdmk:jmxtools</exclusion>
+                             <exclusion>com.sun.jmx:jmxri</exclusion>
+			</excludedArtifacts>
+                    </configuration>
+                </plugin>
+            </plugins>
+        </build>
+    [...]
+</project>
++---+
+```
+
 ### Adding jar's to the /lib/ext directory
 
 You can add any additional Java libraries to JMeter's lib/ext directory by using the `<jmeterExtensions>` configuration element.  This uses the Eclipse Aether libraries to perform dependency resolution.  
