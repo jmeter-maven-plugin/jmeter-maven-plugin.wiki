@@ -1,6 +1,6 @@
 ## Release Notes
 
-The current release of this plugin is **2.4.1**, it requires **JDK 8** and uses **Apache JMeter 3.3**. 
+The current release of this plugin is **2.7.0**, it requires **JDK 8** and uses **Apache JMeter 4.0**. 
 
 **Java 9 is not yet supported as it is not supported yet by Apache JMeter.**
 
