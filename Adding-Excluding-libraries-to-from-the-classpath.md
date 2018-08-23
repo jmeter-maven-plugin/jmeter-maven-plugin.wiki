@@ -111,8 +111,7 @@ You can add any additional Java libraries to JMeter's lib/junit directory by usi
 </project>
 +---+
 ```
-
-### Fixing conflicts
+### Excluding a jar from classpath to fix jar conflict
 
 You may face issues with some broken dependencies of a used extension. To fix it you can use excludedArtifacts tag:
 
@@ -152,21 +151,5 @@ You may face issues with some broken dependencies of a used extension. To fix it
         </build>
     [...]
 </project>
-+---+
-```
-
-### Excluding a jar from classpath
-
-Sometimes you might get a conflicting library in classpath which you want to exclude.
-
-To do that, add this:
-
-```xml
-+---+
- <excludedArtifacts>
- <exclusion>commons-pool2:commons-pool2</exclusion>
- <exclusion>avalon-logkit:avalon-logkit</exclusion>
- </excludedArtifacts>
-
 +---+
 ```
