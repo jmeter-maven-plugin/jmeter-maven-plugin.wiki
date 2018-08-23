@@ -151,6 +151,19 @@ JMeter is capable of creating .jtl (an XML format) test results and csv test res
 +---+
 ```
 
+To generate the JTL in xml format, ensure you add generateReports=false as below:
+
+```xml
++---+
+
+<configuration>
+                        <resultsFileFormat>csv</resultsFileFormat>
+  <generateReports>true</generateReports>
+           </configuration>
+
++---+
+```
+
 <a id="5" />
 
 ## Specify the &lt;resultsDirectory&gt;
