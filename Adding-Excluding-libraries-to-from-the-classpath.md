@@ -154,3 +154,19 @@ You may face issues with some broken dependencies of a used extension. To fix it
 </project>
 +---+
 ```
+
+### Excluding a jar from classpath
+
+Sometimes you might get a conflicting library in classpath which you want to exclude.
+
+To do that, add this:
+
+```xml
++---+
+ <excludedArtifacts>
+ <exclusion>commons-pool2:commons-pool2</exclusion>
+ <exclusion>avalon-logkit:avalon-logkit</exclusion>
+ </excludedArtifacts>
+
++---+
+```
