@@ -157,9 +157,9 @@ To generate the JTL in xml format, ensure you add generateReports=false as below
 +---+
 
 <configuration>
-                        <resultsFileFormat>csv</resultsFileFormat>
-  <generateReports>true</generateReports>
-           </configuration>
+    <resultsFileFormat>xml</resultsFileFormat>
+    <generateReports>false</generateReports>
+</configuration>
 
 +---+
 ```
