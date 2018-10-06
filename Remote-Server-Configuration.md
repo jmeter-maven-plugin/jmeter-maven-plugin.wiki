@@ -1,3 +1,13 @@
+# Distributed testing pre-requisite
+
+Since JMeter 4.0, you need to create a keystore that will be used by JMeter to secure RMI communication between client and server.
+
+See [Setting up SSL](https://jmeter.apache.org/usermanual/remote-test.html#setup_ssl) in JMeter documentation.
+
+It mainly consists of calling jmeter/bin/create-rmi-keystore.(sh/bat) and putting the generated file **rmi_keystore.jks** in:
+
+* src/test/conf/rmi_keystore.jks
+
 # Remote Start And Stop Of Servers Via &lt;remoteConfig&gt;
 
 Setting the **&lt;startServersBeforeTests&gt;** option will result in a --runremote command being send to JMeter which will start up any remote servers you have defined in your _jmeter.properties_ when your first test starts.
