@@ -315,3 +315,44 @@ This will allow you to run:
 	mvn verify –DskipTests=true
 
 And the performance test step will be skipped
+
+<a id="9" />
+## Setting &lt;errorRateThresholdInPercent&gt;
+
+By default this plugin will stop maven execution if any failures are found within the .jtl or .csv results file.  If you want the maven execution to consider build as failed only if the error rate is higher than expected value, then set **&lt;errorRateThresholdInPercent&gt;** configuration setting.
+Below configuration will fail build only if error rate is higher than 1%.
+
+```xml
++---+
+<project>
+    [...]
+        <build>
+            <plugins>
+                <plugin>
+                    <groupId>com.lazerycode.jmeter</groupId>
+                    <artifactId>jmeter-maven-plugin</artifactId>
+                    <version>USE LAST VERSION</version>
+                    <executions>
+                        <execution>
+                            <id>jmeter-tests</id>
+                            <goals>
+                                <goal>jmeter</goal>
+                            </goals>
+                        </execution>
+                        <execution>
+                            <id>jmeter-check-results</id>
+                            <goals>
+                                <goal>results</goal>
+                            </goals>
+                        </execution>
+                    </executions>
+                    <configuration>
+                        <errorRateThresholdInPercent>1</errorRateThresholdInPercent>
+                    </configuration>
+                </plugin>
+            </plugins>
+        </build>
+    [...]
+</project>
++---+
+```
