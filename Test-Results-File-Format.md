@@ -8,6 +8,7 @@
 * [Setting &lt;ignoreResultFailures&gt;](#6)
 * [Setting &lt;suppressJMeterOutput&gt;](#7)
 * [Setting &lt;skipTests&gt;](#8)
+* [Setting &lt;errorRateThresholdInPercent&gt;](#9)
 
 ***
 
@@ -317,6 +318,7 @@ This will allow you to run:
 And the performance test step will be skipped
 
 <a id="9" />
+
 ## Setting &lt;errorRateThresholdInPercent&gt;
 
 By default this plugin will stop maven execution if any failures are found within the .jtl or .csv results file.  If you want the maven execution to consider build as failed only if the error rate is higher than expected value, then set **&lt;errorRateThresholdInPercent&gt;** configuration setting.
