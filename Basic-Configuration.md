@@ -48,6 +48,6 @@ For other configuration files like log4j2.xml, use folder **${project.base.direc
 To run the tests open a terminal/command prompt and then type:
 
 	cd ${project.base.directory}
-	mvn verify
+	mvn clean verify
 
 There are a series of configuration options available, see the [advanced configuration](Advanced-Configuration) section.
