@@ -287,7 +287,7 @@ By default all properties specified in the settings above will be merged with an
                         </execution>
                     </executions>
                     <configuration>
-                        <propertiesReplacedByCustomFiles>${basedir}true</propertiesReplacedByCustomFiles>
+                        <propertiesReplacedByCustomFiles>true</propertiesReplacedByCustomFiles>
                     </configuration>
                 </plugin>
             </plugins>
