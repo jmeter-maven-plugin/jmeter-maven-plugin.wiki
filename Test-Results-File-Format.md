@@ -1,9 +1,9 @@
 # Test Results
 
+* [Choosing The &lt;resultsFileFormat&gt;](#4)
 * [Disabling The &lt;testResultsTimestamp&gt;](#1)
 * [Enabling &lt;appendResultsTimestamp&gt;](#2)
 * [Setting The &lt;resultsFileNameDateFormat&gt;](#3)
-* [Choosing The &lt;resultsFileFormat&gt;](#4)
 * [Specifying the &lt;resultsDirectory&gt;](#5)
 * [Setting &lt;ignoreResultFailures&gt;](#6)
 * [Setting &lt;suppressJMeterOutput&gt;](#7)
@@ -11,6 +11,54 @@
 * [Setting &lt;errorRateThresholdInPercent&gt;](#9)
 
 ***
+
+<a id="4" />
+
+## Choosing The &lt;resultsFileFormat&gt;
+
+JMeter is capable of creating .jtl (an XML format) test results and csv test results.  By default this plugin uses the .csv format since version 2.6.0.  You can switch this to xml format if you prefer. Note that if you use CSV format, the JMeter Analysis Maven Plugin does not support it yet.
+
+```xml
++---+
+<project>
+    [...]
+        <build>
+            <plugins>
+                <plugin>
+                    <groupId>com.lazerycode.jmeter</groupId>
+                    <artifactId>jmeter-maven-plugin</artifactId>
+                    <version>USE LAST VERSION</version>
+                    <executions>
+                        <execution>
+                            <id>jmeter-tests</id>
+                            <goals>
+                                <goal>jmeter</goal>
+                            </goals>
+                        </execution>
+                    </executions>
+                    <configuration>
+                        <resultsFileFormat>csv</resultsFileFormat>
+                    </configuration>
+                </plugin>
+            </plugins>
+        </build>
+    [...]
+</project>
++---+
+```
+
+To generate the JTL in xml format, ensure you add generateReports=false as below:
+
+```xml
++---+
+
+<configuration>
+    <resultsFileFormat>xml</resultsFileFormat>
+    <generateReports>false</generateReports>
+</configuration>
+
++---+
+```
 
 <a id="1" />
 
@@ -114,54 +162,6 @@ The default format for the timestamp added to results filenames created by the p
         </build>
     [...]
 </project>
-+---+
-```
-
-<a id="4" />
-
-## Choosing The &lt;resultsFileFormat&gt;
-
-JMeter is capable of creating .jtl (an XML format) test results and csv test results.  By default this plugin uses the .csv format since version 2.6.0.  You can switch this to xml format if you prefer. Note that if you use CSV format, the JMeter Analysis Maven Plugin does not support it yet.
-
-```xml
-+---+
-<project>
-    [...]
-        <build>
-            <plugins>
-                <plugin>
-                    <groupId>com.lazerycode.jmeter</groupId>
-                    <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>USE LAST VERSION</version>
-                    <executions>
-                        <execution>
-                            <id>jmeter-tests</id>
-                            <goals>
-                                <goal>jmeter</goal>
-                            </goals>
-                        </execution>
-                    </executions>
-                    <configuration>
-                        <resultsFileFormat>csv</resultsFileFormat>
-                    </configuration>
-                </plugin>
-            </plugins>
-        </build>
-    [...]
-</project>
-+---+
-```
-
-To generate the JTL in xml format, ensure you add generateReports=false as below:
-
-```xml
-+---+
-
-<configuration>
-    <resultsFileFormat>xml</resultsFileFormat>
-    <generateReports>false</generateReports>
-</configuration>
-
 +---+
 ```
 
