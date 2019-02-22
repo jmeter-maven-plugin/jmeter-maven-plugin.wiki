@@ -33,9 +33,12 @@ In the 2.x version of the JMeter Maven Plugin you can specify the version of JMe
 
 ### Specifying JMeter Libraries
 
-In the 2.x version of the JMeter Maven Plugin you can also specify the list of libraries that make up JMeter.  This gives you the flexibility to specify old and new versions of JMeter where the list of dependant libraries has changed.  The caveat is that we perform some configuration that depends upon files that are in ApacheJMeter_config, if this changes it may break the plugin and will require a code change.
+In the 2.x version of the JMeter Maven Plugin you can also specify the list of libraries that make up JMeter.  This gives you the flexibility to specify old and new versions of JMeter where the list of dependent libraries has changed.  
+
+The caveat is that we perform some configuration that depends upon files that are in ApacheJMeter_config, if this changes it may break the plugin and will require a code change. 
 
 We will only ever support the current version of JMeter in code, if you want to try and use other versions we have given you the tools to try and get it working, but we don't expect to support it.
+
 
 ```xml
 +---+
@@ -70,3 +73,5 @@ We will only ever support the current version of JMeter in code, if you want to 
 </project>
 +---+
 ```
+
+Note that for example, if you need to modify the file used by JMeter HTML report, you can bundle the files in a jar following same layout as ApacheJMeter_config, and reference it instead of core ApacheJMeter_config.
