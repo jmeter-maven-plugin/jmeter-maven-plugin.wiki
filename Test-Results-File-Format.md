@@ -47,7 +47,7 @@ JMeter is capable of creating .jtl (an XML format) test results and csv test res
 +---+
 ```
 
-If you have enabled reports using the `<generateReports>true</generateReports>` configuration setting, this setting will be overridden!  See [Generating Reports](https://github.com/jmeter-maven-plugin/jmeter-maven-plugin/wiki/Generating-Reports) for more information.
+If you have enabled reports using the `<generateReports>true</generateReports>` configuration setting, this setting will be overridden!  See [Generating Reports](Generating-Reports) for more information.
 
 <a id="1" />
 
