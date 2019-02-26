@@ -29,4 +29,4 @@ JMeter now supports the ability to [generate reports](https://jmeter.apache.org/
 +---+
 ```
 
-***Note:* JMeter only supports report generation if your results file format is CSV.  As a result enabling `<generateReports>true</generateReports>` will result in your results file format automatically being changed to CSV format _even if you have explicitly set it to XML format_!**
+**Note:** JMeter only supports report generation if your results file format is CSV.  As a result enabling `<generateReports>true</generateReports>` will result in your results file format automatically being changed to CSV format **_even if you have explicitly set it to XML format!_**
