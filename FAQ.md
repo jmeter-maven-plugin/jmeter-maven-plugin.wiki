@@ -110,3 +110,8 @@ or
 </project>
 +---+
 ```
+
+# I have set the results format to XML, but they are still being generated as CSV?
+
+Have you enabled report generation?  This will override the results format settings.  See [Generating Reports](Generating-Reports) for more information.
+
