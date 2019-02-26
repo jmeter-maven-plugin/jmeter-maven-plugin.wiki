@@ -16,7 +16,7 @@
 
 ## Choosing The &lt;resultsFileFormat&gt;
 
-JMeter is capable of creating .jtl (an XML format) test results and csv test results.  By default this plugin uses the .csv format since version 2.6.0.  You can switch this to xml format if you prefer. Note that if you use CSV format, the JMeter Analysis Maven Plugin does not support it yet.
+JMeter is capable of creating .jtl (an XML format) test results and csv test results.  By default this plugin uses the .csv format since version 2.6.0.  You can switch this to xml format if you prefer.
 
 ```xml
 +---+
@@ -47,18 +47,7 @@ JMeter is capable of creating .jtl (an XML format) test results and csv test res
 +---+
 ```
 
-To generate the JTL in xml format, ensure you add generateReports=false as below:
-
-```xml
-+---+
-
-<configuration>
-    <resultsFileFormat>xml</resultsFileFormat>
-    <generateReports>false</generateReports>
-</configuration>
-
-+---+
-```
+If you have enabled reports using the `<generateReports>true</generateReports>` configuration setting, this setting will be overridden!  See [Generating Reports](https://github.com/jmeter-maven-plugin/jmeter-maven-plugin/wiki/Generating-Reports) for more information.
 
 <a id="1" />
 
