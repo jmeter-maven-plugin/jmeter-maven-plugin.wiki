@@ -9,6 +9,10 @@
 * [Specifying &lt;testFilesExcluded&gt; Using Regex](Selecting-Tests-To-Run#wiki-5)
 * [Specifying the &lt;testFilesDirectory&gt;](Selecting-Tests-To-Run#wiki-6)
 
+## Generating Reports
+
+* [Generating reports](Generating-Reports)
+
 ## Test Results
 
 * [Disabling The &lt;testResultsTimestamp&gt;](Test-Results-File-Format#wiki-1)
