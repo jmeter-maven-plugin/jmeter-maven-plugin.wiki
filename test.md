@@ -1,1 +1,1 @@
-site.data
+${site.data}
