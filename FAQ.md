@@ -115,3 +115,29 @@ or
 
 Have you enabled report generation?  This will override the results format settings.  See [Generating Reports](Generating-Reports) for more information.
 
+# How do I filter results after execution?  I want to run something like `jmeter/bin/FilterResults.sh --input-file` after the JMeter run has completed.
+
+You can use the maven exec plugin (https://www.mojohaus.org/exec-maven-plugin/) to do this.
+
+An example plugin configuration to do this is as follows:
+
+```
+<plugin>
+    <artifactId>exec-maven-plugin</artifactId>
+    <version>1.6.0</version>
+    <groupId>org.codehaus.mojo</groupId>
+    <executions>
+        <execution>
+            <id>Filter Results</id>
+            <phase>post-integration-test</phase>
+            <goals>
+                <goal>exec</goal>
+            </goals>
+            <configuration>
+                <executable>bash</executable>
+                <commandlineArgs>${project.build.directory}/jmeter/bin/FilterResults.sh --input-file</commandlineArgs>
+            </configuration>
+        </execution>
+    </executions>
+</plugin>
+```
