@@ -141,3 +141,24 @@ An example plugin configuration to do this is as follows:
     </executions>
 </plugin>
 ```
+
+# I'm seeing errors after upgrading to the latest version of the plugin/Modifying the JMeter version!
+
+Whenever it is run, the JMeter Maven Plugin will download a clean install of JMeter and build up a JMeter directory structure that it will copy files into in your target directory.  If you have done anything that could change the JMeter version that is being downloaded you will need to perform a `mvn clean` to delete all of the old files from the JMeter directory in your target directory.  If you do not do this you may end up with a mix of dependencies from different JMeter versions which could cause errors like this:
+
+> [INFO] Starting process with:[java, -Xms512M, -Xmx512M, -jar, ApacheJMeter-4.0.jar, -d, /jmeter-testproject/target/jmeter, -e, -j, /jmeter-testproject/target/jmeter/logs/PythonServer Perf Testing.jmx.log, -l, /jmeter-testproject/target/jmeter/results/20180516-PythonServer Perf Testing.csv, -n, -o, /jmeter-testproject/target/jmeter/reports/PythonServer Perf Testing_20180516_115645, -t, jmeter/testFiles/PythonServer Perf Testing.jmx]
+> [INFO] java.lang.InstantiationError: org.apache.log.Logger
+> [INFO] 	at org.apache.log.Hierarchy.<init>(Hierarchy.java:73)
+> [INFO] 	at org.apache.log.Hierarchy.<clinit>(Hierarchy.java:39)
+> [INFO] 	at org.apache.jorphan.logging.LoggingManager.getLoggerForClass(LoggingManager.java:243)
+> [INFO] 	at org.apache.jmeter.JMeter.<clinit>(JMeter.java:106)
+> [INFO] 	at sun.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+> [INFO] 	at sun.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:62)
+> [INFO] 	at sun.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+> [INFO] 	at java.lang.reflect.Constructor.newInstance(Constructor.java:423)
+> [INFO] 	at java.lang.Class.newInstance(Class.java:442)
+> [INFO] 	at org.apache.jmeter.NewDriver.main(NewDriver.java:243)
+ 
+The fix is make sure that after upgrading the JMeter Maven Plugin to a new version, or changing your JMeter configuration in the plugin configuration block, you should do the following:
+
+`mvn clean verify`
