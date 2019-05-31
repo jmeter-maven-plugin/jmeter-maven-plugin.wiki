@@ -53,7 +53,7 @@
 
 ## Using Additional Java Libraries
 
-* [Adding Additional Libraries To The Classpath](Adding-additional-libraries-to-the-classpath)
+* [Adding Additional/Excluding Libraries To/From The Classpath](Adding-Excluding-libraries-to-from-the-classpath)
 
 ## Configuring the JVM
 
