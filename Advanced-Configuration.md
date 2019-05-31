@@ -1,5 +1,10 @@
 # Advanced Configuration
 
+## Selecting Jmeter Libraries Used By Plugin
+
+* [Specifying JMeter Version](Specifying-JMeter-Version#specifying-jmeter-version)
+* [Specifying JMeter Libraries](Specifying-JMeter-Version#specifying-jmeter-libraries)
+
 ## Selecting Tests
 
 * [Running All Tests](Selecting-Tests-To-Run#wiki-1)
