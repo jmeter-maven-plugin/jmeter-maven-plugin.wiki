@@ -31,6 +31,10 @@ In the 2.x version of the JMeter Maven Plugin you can specify the version of JMe
 +---+
 ```
 
+If you don't want to modify your POM you can also pass in a Jmeter version on the command line like so:
+
+```mvn clean verify -Djmeter.version=5.0```
+
 ### Specifying JMeter Libraries
 
 In the 2.x version of the JMeter Maven Plugin you can also specify the list of libraries that make up JMeter.  This gives you the flexibility to specify old and new versions of JMeter where the list of dependent libraries has changed.  You could even run your own customised build of JMeter in this way.
