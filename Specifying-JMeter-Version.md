@@ -21,7 +21,7 @@ In the 2.x version of the JMeter Maven Plugin you can specify the version of JMe
                         </execution>
                     </executions>
                     <configuration>
-                        <jmeterVersion>3.2</jmeterVersion>
+                        <jmeterVersion>5.1.1</jmeterVersion>
                     </configuration>
                 </plugin>
             </plugins>
@@ -64,10 +64,22 @@ We will only ever support the current version of JMeter in code, if you want to 
                     </executions>
                     <configuration>
                         <jmeterArtifacts>
-                            <jmeterArtifact>org.apache.jmeter:ApacheJMeter:3.0</jmeterArtifact>
-                            [...]
-                            [...]
-                            <jmeterArtifact>org.apache.jmeter:ApacheJMeter_tcp:3.0</jmeterArtifact>
+                            <jmeterArtifact>org.apache.jmeter:ApacheJMeter:5.1.1</jmeterArtifact>
+                            <jmeterArtifact>org.apache.jmeter:ApacheJMeter_components:5.1.1</jmeterArtifact>
+                            <jmeterArtifact>org.apache.jmeter:ApacheJMeter_config:5.1.1</jmeterArtifact>
+                            <jmeterArtifact>org.apache.jmeter:ApacheJMeter_core:5.1.1</jmeterArtifact>
+                            <jmeterArtifact>org.apache.jmeter:ApacheJMeter_ftp:5.1.1</jmeterArtifact>
+                            <jmeterArtifact>org.apache.jmeter:ApacheJMeter_functions:5.1.1</jmeterArtifact>
+                            <jmeterArtifact>org.apache.jmeter:ApacheJMeter_http:5.1.1</jmeterArtifact>
+                            <jmeterArtifact>org.apache.jmeter:ApacheJMeter_java:5.1.1</jmeterArtifact>
+                            <jmeterArtifact>org.apache.jmeter:ApacheJMeter_jdbc:5.1.1</jmeterArtifact>
+                            <jmeterArtifact>org.apache.jmeter:ApacheJMeter_jms:5.1.1</jmeterArtifact>
+                            <jmeterArtifact>org.apache.jmeter:ApacheJMeter_junit:5.1.1</jmeterArtifact>
+                            <jmeterArtifact>org.apache.jmeter:ApacheJMeter_ldap:5.1.1</jmeterArtifact>
+                            <jmeterArtifact>org.apache.jmeter:ApacheJMeter_mail:5.1.1</jmeterArtifact>
+                            <jmeterArtifact>org.apache.jmeter:ApacheJMeter_mongodb:5.1.1</jmeterArtifact>
+                            <jmeterArtifact>org.apache.jmeter:ApacheJMeter_native:5.1.1</jmeterArtifact>
+                            <jmeterArtifact>org.apache.jmeter:ApacheJMeter_tcp:5.1.1</jmeterArtifact>
                         </jmeterArtifacts>
                     </configuration>
                 </plugin>
