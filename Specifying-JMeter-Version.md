@@ -31,9 +31,11 @@ In the 2.x version of the JMeter Maven Plugin you can specify the version of JMe
 +---+
 ```
 
-If you don't want to modify your POM you can also pass in a Jmeter version on the command line like so:
+If you don't want to modify your POM you can also pass in a JMeter version on the command line like so:
 
 ```mvn clean verify -Djmeter.version=5.0```
+
+**Note JMeter 5.2 cannot be supported due to issues in its pom.xml files.**
 
 ### Specifying JMeter Libraries
 
