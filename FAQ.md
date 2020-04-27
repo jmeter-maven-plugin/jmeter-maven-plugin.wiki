@@ -166,3 +166,11 @@ The fix is make sure that after upgrading the JMeter Maven Plugin to a new versi
 ```
 mvn clean verify
 ```
+
+# How to I execute a specific configuration from the command line?
+
+If you want to execute a specific configuration you can specify it with the following command:
+
+```
+mvn jmeter:configure@configuration jmeter:gui@configuration
+```
