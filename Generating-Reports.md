@@ -1,4 +1,4 @@
-JMeter now supports the ability to [generate reports](https://jmeter.apache.org/usermanual/generating-dashboard.html), as a result you can do the same with the this plugin.
+JMeter now supports the ability to [generate reports](https://jmeter.apache.org/usermanual/generating-dashboard.html), as a result you can do the same with this plugin.
 
 ```xml
 +---+
