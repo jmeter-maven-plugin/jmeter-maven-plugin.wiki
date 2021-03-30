@@ -1,34 +1,47 @@
-# Basic Configuration
+## Basic Configuration
 
 Add the plugin to the build section of your **pom.xml** (Best practice is to define the version of the Maven JMeter plugin that you want to use in either your **pom.xml** or a parent **pom.xml**):
 
 ```xml
-+---+
 <project>
     [...]
         <build>
             <plugins>
                 <plugin>
-                    <groupId>com.lazerycode.jmeter</groupId>
-                    <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>USE LAST VERSION</version>
-                    <executions>
-                        <execution>
-                            <id>jmeter-tests</id>
-                            <goals>
-                                <goal>jmeter</goal>
-                            </goals>
-                        </execution>
-                    </executions>
-                </plugin>
+                <groupId>com.lazerycode.jmeter</groupId>
+                <artifactId>jmeter-maven-plugin</artifactId>
+                <version>3.3.0</version>
+                <executions>
+                    <!-- Generate JMeter configuration -->
+                    <execution>
+                        <id>configuration</id>
+                        <goals>
+                            <goal>configure</goal>
+                        </goals>
+                    </execution>
+                    <!-- Run JMeter tests -->
+                    <execution>
+                        <id>jmeter-tests</id>
+                        <goals>
+                            <goal>jmeter</goal>
+                        </goals>
+                    </execution>
+                    <!-- Fail build on errors in test -->
+                    <execution>
+                        <id>jmeter-check-results</id>
+                        <goals>
+                            <goal>results</goal>
+                        </goals>
+                    </execution>
+                </executions>
+            </plugin>
             </plugins>
         </build>
     [...]
 </project>
-+---+
 ```
 
-By default the plugin uses the default properties files supplied with JMeter.  If you want to override any of these files you simply need to create a replacement in **${project.base.directory}/src/test/jmeter**.
+By default, the plugin uses the default properties files supplied with JMeter.  If you want to override any of these files you simply need to create a replacement in **${project.base.directory}/src/test/jmeter**.
 
 The following properties files will be used if they are found in **${project.base.directory}/src/test/jmeter**:
 
@@ -39,15 +52,82 @@ The following properties files will be used if they are found in **${project.bas
 * user.properties
 * global.properties
 
-The plugin will copy all of the all of the JMX test files held in the **${project.base.directory}/src/test/jmeter/** directory, and sub-directories, to **${project.build.directory}/jmeter/testFiles**.  
+The plugin will copy all of the JMX test files held in the **${project.base.directory}/src/test/jmeter/** directory, as well as any sub-directories, to **${project.build.directory}/jmeter/testFiles**.  
 
-Any sub-directories will be flattened and the directory path will be used to create the test filename.  Tests will then be run using all of the files in  **${project.build.directory}/jmeter/testFiles**.
+Any sub-directories will be flattened and the directory path will be used to create the test filename.  Tests will then be run using all of the files in **${project.build.directory}/jmeter/testFiles**.
 
-For other configuration files like log4j2.xml, use folder **${project.base.directory}/src/test/conf**.
+For other configuration files like log4j2.xml, use the folder **${project.base.directory}/src/test/conf**.
 
-To run the tests open a terminal/command prompt and then type:
+There are many more configuration options available, see the [advanced configuration](Advanced-Configuration.md) section for more information.
 
-	cd ${project.base.directory}
-	mvn clean verify
+## Running on the command line
 
-There are a series of configuration options available, see the [advanced configuration](Advanced-Configuration) section.
+Once you have configured your POM, you will be able to run your tests.  Open a terminal/command prompt and then type:
+
+```bash
+mvn clean verify
+```
+
+The jmeter-maven-plugin breaks the process of running JMeter tests up into multiple phases:
+
+| Maven Phase | Jmeter Maven Plugin Action | Description |
+| --- | --- | --- |
+| Compile | Configure JMeter | This will download all required dependencies and configure a local instance of JMeter in a unique directory in your target directory to run your tests. |
+| Integration-Test | Run tests | This will run your tests using the locally configured instance of JMeter that was created in the Compile phase. |
+| Verify | Verify results | This will scan the results of your test run and work out if the build should fail. |
+
+When JMeter is configured, the configuration is associated with the Execution ID.  This execution ID is then supplied by the other phases to ensure we run the correctly configured instance of JMeter.  Since we suggest an Execution ID of `configuration` in the above documentation, we default the expected Execution ID of the later phases to `configuration` as well.
+
+You can change the default Execution ID, for example:
+
+```xml
+<!-- Generate JMeter configuration -->
+<execution>
+  <id>bananas</id>
+  <goals>
+    <goal>configure</goal>
+  </goals>
+</execution>
+```
+However, if you do this you will need to modify the configuration for your other phases so that it knows which Execution ID to use, for example:
+
+```xml
+<!-- Run JMeter tests -->
+<execution>
+  <id>jmeter-tests</id>
+  <goals>
+    <goal>jmeter</goal>
+  </goals>
+  <configuration>
+    <selectedConfiguration>bananas</selectedConfiguration>
+  </configuration>
+</execution>
+```
+
+It is important to understand the above when trying to run a specific goal on the command line.
+
+If you have run your tests once, but you want to run them again you do not need to run the compile phase again, you can just run the jmeter goal.
+
+```bash
+mvn jmeter:jmeter@configuration
+```
+
+Notice that we have specified the Execution ID (in this case `configure`).  
+
+If you do not specify an Execution ID maven will set a default one of `default-cli`.  If you have not run the configure goal using this Execution ID the jmeter-maven-plugin will not be able to find a  valid JMeter configuration to use for the test run, which will cause it to fail.
+
+## Running the JMeter GUI
+
+It is possible to run the JMeter GUI by using the following command:
+
+```bash
+mvn jmeter:configure jmeter:gui
+```
+
+Note that since an Execution ID has not been specified, both of the above commands will use the default maven specified Execution ID of `default-cli`.
+
+If you want to start the GUI up using a specific configuration you can specify the associated Execution ID. If we assume that we have already run the compile phase using the above configuration and we want to load that up into the GUI we can specify the Excution ID configured in our POM.
+
+```bash
+mvn jmeter:gui@configuration
+```
