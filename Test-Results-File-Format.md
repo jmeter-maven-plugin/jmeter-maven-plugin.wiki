@@ -26,7 +26,7 @@ JMeter is capable of creating .jtl (an XML format) test results and csv test res
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>3.3.0</version>
+                    <version>3.4.0</version>
                     <executions>
                         <!-- Generate JMeter configuration -->
                         <execution>
@@ -76,7 +76,7 @@ By default this plugin will add a timestamp to each results file that it generat
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>3.3.0</version>
+                    <version>3.4.0</version>
                     <executions>
                         <!-- Generate JMeter configuration -->
                         <execution>
@@ -124,7 +124,7 @@ When **&lt;testResultsTimestamp&gt;** is set to true the default positioning of 
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>3.3.0</version>
+                    <version>3.4.0</version>
                     <executions>
                         <!-- Generate JMeter configuration -->
                         <execution>
@@ -172,7 +172,7 @@ The default format for the timestamp added to results filenames created by the p
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>3.3.0</version>
+                    <version>3.4.0</version>
                     <executions>
                         <!-- Generate JMeter configuration -->
                         <execution>
@@ -220,7 +220,7 @@ By default all JMeter test result will be written to **${project.base.directory}
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>3.3.0</version>
+                    <version>3.4.0</version>
                     <executions>
                         <!-- Generate JMeter configuration -->
                         <execution>
@@ -268,7 +268,7 @@ By default the this plugin will stop maven execution if any failures are found w
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>3.3.0</version>
+                    <version>3.4.0</version>
                     <executions>
                         <executions>
                             <!-- Generate JMeter configuration -->
@@ -318,7 +318,7 @@ By default all JMeter output is printed to the console.  If you do not want to s
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>3.3.0</version>
+                    <version>3.4.0</version>
                     <executions>
                         <!-- Generate JMeter configuration -->
                         <execution>
@@ -366,7 +366,7 @@ You can now use the **&lt;skipTests&gt;** configurations setting to make maven s
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>3.3.0</version>
+                    <version>3.4.0</version>
                     <executions>
                         <!-- Generate JMeter configuration -->
                         <execution>
@@ -421,7 +421,7 @@ Below configuration will fail build only if error rate is higher than 1%.
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>3.3.0</version>
+                    <version>3.4.0</version>
                     <executions>
                         <!-- Generate JMeter configuration -->
                         <execution>

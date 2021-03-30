@@ -20,7 +20,7 @@ You can specify a root log level for debug purposes.
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>3.3.0</version>
+                    <version>3.4.0</version>
                     <executions>
                         <!-- Generate JMeter configuration -->
                         <execution>

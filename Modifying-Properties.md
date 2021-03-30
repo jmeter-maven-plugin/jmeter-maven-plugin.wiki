@@ -41,7 +41,7 @@ Each property specified is merged into the JMeter properties file **jmeter.prope
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>3.3.0</version>
+                    <version>3.4.0</version>
                     <executions>
                         <!-- Generate JMeter configuration -->
                         <execution>
@@ -93,7 +93,7 @@ Each property specified is merged into the JMeter properties file **saveservice.
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>3.3.0</version>
+                    <version>3.4.0</version>
                     <executions>
                         <!-- Generate JMeter configuration -->
                         <execution>
@@ -145,7 +145,7 @@ Each property specified is merged into the JMeter properties file **upgrade.prop
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>3.3.0</version>
+                    <version>3.4.0</version>
                     <executions>
                         <!-- Generate JMeter configuration -->
                         <execution>
@@ -197,7 +197,7 @@ Each property specified is merged into the JMeter properties file **user.propert
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>3.3.0</version>
+                    <version>3.4.0</version>
                     <executions>
                         <!-- Generate JMeter configuration -->
                         <execution>
@@ -251,7 +251,7 @@ Each property specified is merged into the JMeter properties file **global.prope
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>3.3.0</version>
+                    <version>3.4.0</version>
                     <executions>
                         <!-- Generate JMeter configuration -->
                         <execution>
@@ -304,7 +304,7 @@ Each property specified is merged into the JMeter properties file system.propert
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>3.3.0</version>
+                    <version>3.4.0</version>
                     <executions>
                         <!-- Generate JMeter configuration -->
                         <execution>
@@ -354,7 +354,7 @@ By default all properties specified in the settings above will be merged with an
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>3.3.0</version>
+                    <version>3.4.0</version>
                     <executions>
                         <!-- Generate JMeter configuration -->
                         <execution>
@@ -402,7 +402,7 @@ This will allow you to set an absolute path to JMeter custom (test dependent) pr
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>3.3.0</version>
+                    <version>3.4.0</version>
                     <executions>
                         <!-- Generate JMeter configuration -->
                         <execution>
@@ -451,7 +451,7 @@ You can specify the directory where the .properties files are located in your fi
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>3.3.0</version>
+                    <version>3.4.0</version>
                     <executions>
                         <!-- Generate JMeter configuration -->
                         <execution>
