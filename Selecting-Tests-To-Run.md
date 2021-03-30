@@ -18,7 +18,6 @@ To run all tests held in the **${project.base.directory}/src/test/jmeter** you j
 In the example below the execution phase has been set to verify:
 
 ```xml
-+---+
 <project>
     [...]
         <build>
@@ -26,12 +25,27 @@ In the example below the execution phase has been set to verify:
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>USE LAST VERSION</version>
+                    <version>3.3.0</version>
                     <executions>
+                        <!-- Generate JMeter configuration -->
+                        <execution>
+                            <id>configuration</id>
+                            <goals>
+                                <goal>configure</goal>
+                            </goals>
+                        </execution>
+                        <!-- Run JMeter tests -->
                         <execution>
                             <id>jmeter-tests</id>
                             <goals>
                                 <goal>jmeter</goal>
+                            </goals>
+                        </execution>
+                        <!-- Fail build on errors in test -->
+                        <execution>
+                            <id>jmeter-check-results</id>
+                            <goals>
+                                <goal>results</goal>
                             </goals>
                         </execution>
                     </executions>
@@ -40,7 +54,6 @@ In the example below the execution phase has been set to verify:
         </build>
     [...]
 </project>
-+---+
 ```
 
 So to run all the tests type:
@@ -54,7 +67,6 @@ So to run all the tests type:
 You can explicitly specify which tests in the **${project.base.directory}/src/test/jmeter** should be run by using the &lt;jMeterTestFiles&gt; tag:
 
 ```xml
-+---+
 <project>
     [...]
         <build>
@@ -62,12 +74,27 @@ You can explicitly specify which tests in the **${project.base.directory}/src/te
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>USE LAST VERSION</version>
+                    <version>3.3.0</version>
                     <executions>
+                        <!-- Generate JMeter configuration -->
+                        <execution>
+                            <id>configuration</id>
+                            <goals>
+                                <goal>configure</goal>
+                            </goals>
+                        </execution>
+                        <!-- Run JMeter tests -->
                         <execution>
                             <id>jmeter-tests</id>
                             <goals>
                                 <goal>jmeter</goal>
+                            </goals>
+                        </execution>
+                        <!-- Fail build on errors in test -->
+                        <execution>
+                            <id>jmeter-check-results</id>
+                            <goals>
+                                <goal>results</goal>
                             </goals>
                         </execution>
                     </executions>
@@ -82,7 +109,6 @@ You can explicitly specify which tests in the **${project.base.directory}/src/te
         </build>
     [...]
 </project>
-+---+
 ```
 
 This time when you type **mvn verify** only **test1.jmx** and **test2.jmx** will be run.
@@ -94,7 +120,6 @@ This time when you type **mvn verify** only **test1.jmx** and **test2.jmx** will
 You can also use a regex to specify which tests to include, below is a simple example showing how to include all tests starting with the text **foo**:
 
 ```xml
-+---+
 <project>
     [...]
         <build>
@@ -102,12 +127,27 @@ You can also use a regex to specify which tests to include, below is a simple ex
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>USE LAST VERSION</version>
+                    <version>3.3.0</version>
                     <executions>
+                        <!-- Generate JMeter configuration -->
+                        <execution>
+                            <id>configuration</id>
+                            <goals>
+                                <goal>configure</goal>
+                            </goals>
+                        </execution>
+                        <!-- Run JMeter tests -->
                         <execution>
                             <id>jmeter-tests</id>
                             <goals>
                                 <goal>jmeter</goal>
+                            </goals>
+                        </execution>
+                        <!-- Fail build on errors in test -->
+                        <execution>
+                            <id>jmeter-check-results</id>
+                            <goals>
+                                <goal>results</goal>
                             </goals>
                         </execution>
                     </executions>
@@ -121,7 +161,6 @@ You can also use a regex to specify which tests to include, below is a simple ex
         </build>
     [...]
 </project>
-+---+
 ```
 
 <a id="4"/>
@@ -131,7 +170,6 @@ You can also use a regex to specify which tests to include, below is a simple ex
 Rather than specifying which tests should be run, you could alternatively specify which tests in the **${project.base.directory}/src/test/jmeter** you do not wish to run by using the &lt;excludeJMeterTestFiles&gt; tag:
 
 ```xml
-+---+
 <project>
     [...]
         <build>
@@ -139,12 +177,27 @@ Rather than specifying which tests should be run, you could alternatively specif
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>USE LAST VERSION</version>
+                    <version>3.3.0</version>
                     <executions>
+                        <!-- Generate JMeter configuration -->
+                        <execution>
+                            <id>configuration</id>
+                            <goals>
+                                <goal>configure</goal>
+                            </goals>
+                        </execution>
+                        <!-- Run JMeter tests -->
                         <execution>
                             <id>jmeter-tests</id>
                             <goals>
                                 <goal>jmeter</goal>
+                            </goals>
+                        </execution>
+                        <!-- Fail build on errors in test -->
+                        <execution>
+                            <id>jmeter-check-results</id>
+                            <goals>
+                                <goal>results</goal>
                             </goals>
                         </execution>
                     </executions>
@@ -159,7 +212,6 @@ Rather than specifying which tests should be run, you could alternatively specif
         </build>
     [...]
 </project>
-+---+
 ```
 
 This time when you type **mvn verify** all tests in the tests in the **${project.base.directory}/src/test/jmeter** apart from **test3.jmx** and **test4.jmx** will be run.
@@ -171,7 +223,6 @@ This time when you type **mvn verify** all tests in the tests in the **${project
 You can also use a regex to specify which tests to exclude, below is a simple example showing how to include all tests ending with the text **bar**:
 
 ```xml
-+---+
 <project>
     [...]
 <build>
@@ -179,12 +230,27 @@ You can also use a regex to specify which tests to exclude, below is a simple ex
         <plugin>
             <groupId>com.lazerycode.jmeter</groupId>
             <artifactId>jmeter-maven-plugin</artifactId>
-            <version>USE LAST VERSION</version>
+            <version>3.3.0</version>
             <executions>
+                <!-- Generate JMeter configuration -->
+                <execution>
+                    <id>configuration</id>
+                    <goals>
+                        <goal>configure</goal>
+                    </goals>
+                </execution>
+                <!-- Run JMeter tests -->
                 <execution>
                     <id>jmeter-tests</id>
                     <goals>
                         <goal>jmeter</goal>
+                    </goals>
+                </execution>
+                <!-- Fail build on errors in test -->
+                <execution>
+                    <id>jmeter-check-results</id>
+                    <goals>
+                        <goal>results</goal>
                     </goals>
                 </execution>
             </executions>
@@ -198,7 +264,6 @@ You can also use a regex to specify which tests to exclude, below is a simple ex
 </build>
     [...]
 </project>
-+---+
 ```
 
 <a id="6"/>
@@ -208,7 +273,6 @@ You can also use a regex to specify which tests to exclude, below is a simple ex
 You can specify the directory where the test files are located in your file system (by default the plugin will assume they are in **${project.base.directory}/src/test/jmeter**)
 
 ```xml
-+---+
 <project>
     [...]
         <build>
@@ -216,12 +280,27 @@ You can specify the directory where the test files are located in your file syst
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>USE LAST VERSION</version>
+                    <version>3.3.0</version>
                     <executions>
+                        <!-- Generate JMeter configuration -->
+                        <execution>
+                            <id>configuration</id>
+                            <goals>
+                                <goal>configure</goal>
+                            </goals>
+                        </execution>
+                        <!-- Run JMeter tests -->
                         <execution>
                             <id>jmeter-tests</id>
                             <goals>
                                 <goal>jmeter</goal>
+                            </goals>
+                        </execution>
+                        <!-- Fail build on errors in test -->
+                        <execution>
+                            <id>jmeter-check-results</id>
+                            <goals>
+                                <goal>results</goal>
                             </goals>
                         </execution>
                     </executions>
@@ -233,5 +312,4 @@ You can specify the directory where the test files are located in your file syst
         </build>
     [...]
 </project>
-+---+
 ```

@@ -17,7 +17,6 @@ Setting the **&lt;stopServersAfterTests&gt;** option will result in a --remoteex
 **&lt;startServersBeforeTests&gt;** and **&lt;stopServersAfterTests&gt;** can be used independantly so that it is possible to use another process to start and stop servers if required.
 
 ```xml
-+---+
 <project>
     [...]
         <build>
@@ -25,12 +24,27 @@ Setting the **&lt;stopServersAfterTests&gt;** option will result in a --remoteex
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>USE LAST VERSION</version>
+                    <version>3.3.0</version>
                     <executions>
+                        <!-- Generate JMeter configuration -->
+                        <execution>
+                            <id>configuration</id>
+                            <goals>
+                                <goal>configure</goal>
+                            </goals>
+                        </execution>
+                        <!-- Run JMeter tests -->
                         <execution>
                             <id>jmeter-tests</id>
                             <goals>
                                 <goal>jmeter</goal>
+                            </goals>
+                        </execution>
+                        <!-- Fail build on errors in test -->
+                        <execution>
+                            <id>jmeter-check-results</id>
+                            <goals>
+                                <goal>results</goal>
                             </goals>
                         </execution>
                     </executions>
@@ -45,13 +59,11 @@ Setting the **&lt;stopServersAfterTests&gt;** option will result in a --remoteex
         </build>
     [...]
 </project>
-+---+
 ```
 
 You can configure the plugin to perform a remote start and stop for each individual test by setting the **&lt;startAndStopServersForEachTest&gt;** variable to true.  If you set this along with **&lt;startServersBeforeTests&gt;** and **&lt;stopServersAfterTests&gt;** the **&lt;startServersBeforeTests&gt;** and **&lt;stopServersAfterTests&gt;** settings will be ignored.
 
 ```xml
-+---+
 <project>
     [...]
         <build>
@@ -59,12 +71,27 @@ You can configure the plugin to perform a remote start and stop for each individ
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>USE LAST VERSION</version>
+                    <version>3.3.0</version>
                     <executions>
+                        <!-- Generate JMeter configuration -->
+                        <execution>
+                            <id>configuration</id>
+                            <goals>
+                                <goal>configure</goal>
+                            </goals>
+                        </execution>
+                        <!-- Run JMeter tests -->
                         <execution>
                             <id>jmeter-tests</id>
                             <goals>
                                 <goal>jmeter</goal>
+                            </goals>
+                        </execution>
+                        <!-- Fail build on errors in test -->
+                        <execution>
+                            <id>jmeter-check-results</id>
+                            <goals>
+                                <goal>results</goal>
                             </goals>
                         </execution>
                     </executions>
@@ -78,13 +105,11 @@ You can configure the plugin to perform a remote start and stop for each individ
         </build>
     [...]
 </project>
-+---+
 ```
 
 Instead of starting all remote servers, you can specify which ones to start by using the **&lt;serverList&gt;** option, this will accept a comma separated list of servers for JMeter to start (these must be defined in your _jmeter.properties_, see the [remote testing page](http://jmeter.apache.org/usermanual/remote-test.html) in the JMeter manual).
 
 ```xml
-+---+
 <project>
     [...]
         <build>
@@ -92,12 +117,27 @@ Instead of starting all remote servers, you can specify which ones to start by u
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>USE LAST VERSION</version>
+                    <version>3.3.0</version>
                     <executions>
+                        <!-- Generate JMeter configuration -->
+                        <execution>
+                            <id>configuration</id>
+                            <goals>
+                                <goal>configure</goal>
+                            </goals>
+                        </execution>
+                        <!-- Run JMeter tests -->
                         <execution>
                             <id>jmeter-tests</id>
                             <goals>
                                 <goal>jmeter</goal>
+                            </goals>
+                        </execution>
+                        <!-- Fail build on errors in test -->
+                        <execution>
+                            <id>jmeter-check-results</id>
+                            <goals>
+                                <goal>results</goal>
                             </goals>
                         </execution>
                     </executions>
@@ -113,5 +153,4 @@ Instead of starting all remote servers, you can specify which ones to start by u
         </build>
     [...]
 </project>
-+---+
 ```

@@ -7,7 +7,6 @@ In version 2.x of the jmeter-maven-plugin we are now using the maven phases and 
 
 
 ```xml
-+---+
 <project>
     [...]
         <build>
@@ -15,7 +14,7 @@ In version 2.x of the jmeter-maven-plugin we are now using the maven phases and 
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>USE LAST VERSION</version>
+                    <version>3.3.0</version>
                     <executions>
                         <execution>
                             <id>jmeter-tests</id>
@@ -34,7 +33,6 @@ In version 2.x of the jmeter-maven-plugin we are now using the maven phases and 
         </build>
     [...]
 </project>
-+---+
 ```
 
 **It will need to be changed to either:**
@@ -42,7 +40,6 @@ In version 2.x of the jmeter-maven-plugin we are now using the maven phases and 
 
 
 ```xml
-+---+
 <project>
     [...]
         <build>
@@ -50,10 +47,11 @@ In version 2.x of the jmeter-maven-plugin we are now using the maven phases and 
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>USE LAST VERSION</version>
+                    <version>3.3.0</version>
                     <executions>
+                        <!-- Generate JMeter configuration -->
                         <execution>
-                            <id>jmeter-configuration</id>
+                            <id>configuration</id>
                             <goals>
                                 <goal>configure</goal>
                             </goals>
@@ -63,25 +61,31 @@ In version 2.x of the jmeter-maven-plugin we are now using the maven phases and 
                                 </propertiesJMeter>
                             </configuration>
                         </execution>
+                        <!-- Run JMeter tests -->
                         <execution>
                             <id>jmeter-tests</id>
                             <goals>
                                 <goal>jmeter</goal>
                             </goals>
-                        </execution>     
-                    </executions>                    
+                        </execution>
+                        <!-- Fail build on errors in test -->
+                        <execution>
+                            <id>jmeter-check-results</id>
+                            <goals>
+                                <goal>results</goal>
+                            </goals>
+                        </execution>
+                    </executions>
                 </plugin>
             </plugins>
         </build>
     [...]
 </project>
-+---+
 ```
 
 or
 
 ```xml
-+---+
 <project>
     [...]
         <build>
@@ -89,15 +93,30 @@ or
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>USE LAST VERSION</version>
+                    <version>3.3.0</version>
                     <executions>
+                        <!-- Generate JMeter configuration -->
+                        <execution>
+                            <id>configuration</id>
+                            <goals>
+                                <goal>configure</goal>
+                            </goals>
+                        </execution>
+                        <!-- Run JMeter tests -->
                         <execution>
                             <id>jmeter-tests</id>
                             <goals>
                                 <goal>jmeter</goal>
                             </goals>
                         </execution>
-                    </executions>   
+                        <!-- Fail build on errors in test -->
+                        <execution>
+                            <id>jmeter-check-results</id>
+                            <goals>
+                                <goal>results</goal>
+                            </goals>
+                        </execution>
+                    </executions> 
                     <configuration>
                         <propertiesJMeter>
                             <log_level.jmeter>DEBUG</log_level.jmeter>
@@ -108,12 +127,11 @@ or
         </build>
     [...]
 </project>
-+---+
 ```
 
 # I have set the results format to XML, but they are still being generated as CSV?
 
-Have you enabled report generation?  This will override the results format settings.  See [Generating Reports](Generating-Reports) for more information.
+Have you enabled report generation?  This will override the results format settings.  See [Generating Reports](Generating-Reports.md) for more information.
 
 # How do I filter results after execution?  
 

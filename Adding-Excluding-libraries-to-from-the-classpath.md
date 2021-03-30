@@ -2,7 +2,6 @@
 You can add any additional Java libraries to JMeter's lib/ directory by using the `<testPlanLibraries>` configuration element.  This uses the Eclipse Aether libraries to perform dependency resolution.  
 
 ```xml
-+---+
 <project>
     [...]
         <build>
@@ -10,12 +9,27 @@ You can add any additional Java libraries to JMeter's lib/ directory by using th
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>USE LAST VERSION</version>
+                    <version>3.3.0</version>
                     <executions>
+                        <!-- Generate JMeter configuration -->
+                        <execution>
+                            <id>configuration</id>
+                            <goals>
+                                <goal>configure</goal>
+                            </goals>
+                        </execution>
+                        <!-- Run JMeter tests -->
                         <execution>
                             <id>jmeter-tests</id>
                             <goals>
                                 <goal>jmeter</goal>
+                            </goals>
+                        </execution>
+                        <!-- Fail build on errors in test -->
+                        <execution>
+                            <id>jmeter-check-results</id>
+                            <goals>
+                                <goal>results</goal>
                             </goals>
                         </execution>
                     </executions>
@@ -35,7 +49,6 @@ You can add any additional Java libraries to JMeter's lib/ directory by using th
         </build>
     [...]
 </project>
-+---+
 ```
 
 ### Adding jar's to the /lib/ext directory
@@ -43,7 +56,6 @@ You can add any additional Java libraries to JMeter's lib/ directory by using th
 You can add any additional Java libraries to JMeter's lib/ext directory by using the `<jmeterExtensions>` configuration element.  This uses the Eclipse Aether libraries to perform dependency resolution.  
 
 ```xml
-+---+
 <project>
     [...]
         <build>
@@ -51,12 +63,27 @@ You can add any additional Java libraries to JMeter's lib/ext directory by using
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>USE LAST VERSION</version>
+                    <version>3.3.0</version>
                     <executions>
+                        <!-- Generate JMeter configuration -->
+                        <execution>
+                            <id>configuration</id>
+                            <goals>
+                                <goal>configure</goal>
+                            </goals>
+                        </execution>
+                        <!-- Run JMeter tests -->
                         <execution>
                             <id>jmeter-tests</id>
                             <goals>
                                 <goal>jmeter</goal>
+                            </goals>
+                        </execution>
+                        <!-- Fail build on errors in test -->
+                        <execution>
+                            <id>jmeter-check-results</id>
+                            <goals>
+                                <goal>results</goal>
                             </goals>
                         </execution>
                     </executions>
@@ -74,7 +101,6 @@ You can add any additional Java libraries to JMeter's lib/ext directory by using
         </build>
     [...]
 </project>
-+---+
 ```
 
 ### Adding jar's to the /lib/junit directory
@@ -82,7 +108,6 @@ You can add any additional Java libraries to JMeter's lib/ext directory by using
 You can add any additional Java libraries to JMeter's lib/junit directory by using the `<junitLibraries>` configuration element.  This uses the Eclipse Aether libraries to perform dependency resolution.  
 
 ```xml
-+---+
 <project>
     [...]
         <build>
@@ -90,12 +115,27 @@ You can add any additional Java libraries to JMeter's lib/junit directory by usi
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>USE LAST VERSION</version>
+                    <version>3.3.0</version>
                     <executions>
+                        <!-- Generate JMeter configuration -->
+                        <execution>
+                            <id>configuration</id>
+                            <goals>
+                                <goal>configure</goal>
+                            </goals>
+                        </execution>
+                        <!-- Run JMeter tests -->
                         <execution>
                             <id>jmeter-tests</id>
                             <goals>
                                 <goal>jmeter</goal>
+                            </goals>
+                        </execution>
+                        <!-- Fail build on errors in test -->
+                        <execution>
+                            <id>jmeter-check-results</id>
+                            <goals>
+                                <goal>results</goal>
                             </goals>
                         </execution>
                     </executions>
@@ -109,14 +149,12 @@ You can add any additional Java libraries to JMeter's lib/junit directory by usi
         </build>
     [...]
 </project>
-+---+
 ```
 ### Excluding a jar from classpath to fix jar conflict
 
 You may face issues with some broken dependencies of a used extension. To fix it you can use excludedArtifacts tag:
 
 ```xml
-+---+
 <project>
     [...]
         <build>
@@ -124,12 +162,27 @@ You may face issues with some broken dependencies of a used extension. To fix it
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>USE LAST VERSION</version>
+                    <version>3.3.0</version>
                     <executions>
+                        <!-- Generate JMeter configuration -->
+                        <execution>
+                            <id>configuration</id>
+                            <goals>
+                                <goal>configure</goal>
+                            </goals>
+                        </execution>
+                        <!-- Run JMeter tests -->
                         <execution>
                             <id>jmeter-tests</id>
                             <goals>
                                 <goal>jmeter</goal>
+                            </goals>
+                        </execution>
+                        <!-- Fail build on errors in test -->
+                        <execution>
+                            <id>jmeter-check-results</id>
+                            <goals>
+                                <goal>results</goal>
                             </goals>
                         </execution>
                     </executions>
@@ -151,5 +204,4 @@ You may face issues with some broken dependencies of a used extension. To fix it
         </build>
     [...]
 </project>
-+---+
 ```

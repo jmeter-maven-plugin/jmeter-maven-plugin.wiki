@@ -34,7 +34,6 @@ It is possible to set properties that configure the main JMeter library.  To set
 Each property specified is merged into the JMeter properties file **jmeter.properties**, it will overwrite any identical properties within the file.
 
 ```xml
-+---+
 <project>
     [...]
         <build>
@@ -42,12 +41,27 @@ Each property specified is merged into the JMeter properties file **jmeter.prope
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>USE LAST VERSION</version>
+                    <version>3.3.0</version>
                     <executions>
+                        <!-- Generate JMeter configuration -->
+                        <execution>
+                            <id>configuration</id>
+                            <goals>
+                                <goal>configure</goal>
+                            </goals>
+                        </execution>
+                        <!-- Run JMeter tests -->
                         <execution>
                             <id>jmeter-tests</id>
                             <goals>
                                 <goal>jmeter</goal>
+                            </goals>
+                        </execution>
+                        <!-- Fail build on errors in test -->
+                        <execution>
+                            <id>jmeter-check-results</id>
+                            <goals>
+                                <goal>results</goal>
                             </goals>
                         </execution>
                     </executions>
@@ -61,7 +75,6 @@ Each property specified is merged into the JMeter properties file **jmeter.prope
         </build>
     [...]
 </project>
-+---+
 ```
 
 <a id="3" />
@@ -73,7 +86,6 @@ It is possible to set properties that configure the Saveservice of the main JMet
 Each property specified is merged into the JMeter properties file **saveservice.properties**, it will overwrite any identical properties within the file.
 
 ```xml
-+---+
 <project>
     [...]
         <build>
@@ -81,12 +93,27 @@ Each property specified is merged into the JMeter properties file **saveservice.
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>USE LAST VERSION</version>
+                    <version>3.3.0</version>
                     <executions>
+                        <!-- Generate JMeter configuration -->
+                        <execution>
+                            <id>configuration</id>
+                            <goals>
+                                <goal>configure</goal>
+                            </goals>
+                        </execution>
+                        <!-- Run JMeter tests -->
                         <execution>
                             <id>jmeter-tests</id>
                             <goals>
                                 <goal>jmeter</goal>
+                            </goals>
+                        </execution>
+                        <!-- Fail build on errors in test -->
+                        <execution>
+                            <id>jmeter-check-results</id>
+                            <goals>
+                                <goal>results</goal>
                             </goals>
                         </execution>
                     </executions>
@@ -100,7 +127,6 @@ Each property specified is merged into the JMeter properties file **saveservice.
         </build>
     [...]
 </project>
-+---+
 ```
 
 <a id="4" />
@@ -112,7 +138,6 @@ It is possible to set properties that are used in the oldValue to newValue upgra
 Each property specified is merged into the JMeter properties file **upgrade.properties**, it will overwrite any identical properties within the file.
 
 ```xml
-+---+
 <project>
     [...]
         <build>
@@ -120,12 +145,27 @@ Each property specified is merged into the JMeter properties file **upgrade.prop
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>USE LAST VERSION</version>
+                    <version>3.3.0</version>
                     <executions>
+                        <!-- Generate JMeter configuration -->
+                        <execution>
+                            <id>configuration</id>
+                            <goals>
+                                <goal>configure</goal>
+                            </goals>
+                        </execution>
+                        <!-- Run JMeter tests -->
                         <execution>
                             <id>jmeter-tests</id>
                             <goals>
                                 <goal>jmeter</goal>
+                            </goals>
+                        </execution>
+                        <!-- Fail build on errors in test -->
+                        <execution>
+                            <id>jmeter-check-results</id>
+                            <goals>
+                                <goal>results</goal>
                             </goals>
                         </execution>
                     </executions>
@@ -139,7 +179,6 @@ Each property specified is merged into the JMeter properties file **upgrade.prop
         </build>
     [...]
 </project>
-+---+
 ```
 
 <a id="5" />
@@ -151,7 +190,6 @@ JMeter user properties are properties supplied to JMeter that can be used in JMe
 Each property specified is merged into the JMeter properties file **user.properties**, it will overwrite any identical properties within the file.
 
 ```xml
-+---+
 <project>
     [...]
         <build>
@@ -159,12 +197,27 @@ Each property specified is merged into the JMeter properties file **user.propert
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>USE LAST VERSION</version>
+                    <version>3.3.0</version>
                     <executions>
+                        <!-- Generate JMeter configuration -->
+                        <execution>
+                            <id>configuration</id>
+                            <goals>
+                                <goal>configure</goal>
+                            </goals>
+                        </execution>
+                        <!-- Run JMeter tests -->
                         <execution>
                             <id>jmeter-tests</id>
                             <goals>
                                 <goal>jmeter</goal>
+                            </goals>
+                        </execution>
+                        <!-- Fail build on errors in test -->
+                        <execution>
+                            <id>jmeter-check-results</id>
+                            <goals>
+                                <goal>results</goal>
                             </goals>
                         </execution>
                     </executions>
@@ -179,7 +232,6 @@ Each property specified is merged into the JMeter properties file **user.propert
         </build>
     [...]
 </project>
-+---+
 ```
 
 <a id="6" />
@@ -192,7 +244,6 @@ To set those properties you will need to specify each property in your **pom.xml
 Each property specified is merged into the JMeter properties file **global.properties**, it will overwrite any identical properties within the file.
 
 ```xml
-+---+
 <project>
     [...]
         <build>
@@ -200,12 +251,27 @@ Each property specified is merged into the JMeter properties file **global.prope
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>USE LAST VERSION</version>
+                    <version>3.3.0</version>
                     <executions>
+                        <!-- Generate JMeter configuration -->
+                        <execution>
+                            <id>configuration</id>
+                            <goals>
+                                <goal>configure</goal>
+                            </goals>
+                        </execution>
+                        <!-- Run JMeter tests -->
                         <execution>
                             <id>jmeter-tests</id>
                             <goals>
                                 <goal>jmeter</goal>
+                            </goals>
+                        </execution>
+                        <!-- Fail build on errors in test -->
+                        <execution>
+                            <id>jmeter-check-results</id>
+                            <goals>
+                                <goal>results</goal>
                             </goals>
                         </execution>
                     </executions>
@@ -220,7 +286,6 @@ Each property specified is merged into the JMeter properties file **global.prope
         </build>
     [...]
 </project>
-+---+
 ```
 
 <a id="7" />
@@ -232,7 +297,6 @@ JMeter can set system properties, these are global environment properties access
 Each property specified is merged into the JMeter properties file system.properties, it will overwrite any identical properties within the file.
 
 ```xml
-+---+
 <project>
     [...]
         <build>
@@ -240,12 +304,27 @@ Each property specified is merged into the JMeter properties file system.propert
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>USE LAST VERSION</version>
+                    <version>3.3.0</version>
                     <executions>
+                        <!-- Generate JMeter configuration -->
+                        <execution>
+                            <id>configuration</id>
+                            <goals>
+                                <goal>configure</goal>
+                            </goals>
+                        </execution>
+                        <!-- Run JMeter tests -->
                         <execution>
                             <id>jmeter-tests</id>
                             <goals>
                                 <goal>jmeter</goal>
+                            </goals>
+                        </execution>
+                        <!-- Fail build on errors in test -->
+                        <execution>
+                            <id>jmeter-check-results</id>
+                            <goals>
+                                <goal>results</goal>
                             </goals>
                         </execution>
                     </executions>
@@ -259,7 +338,6 @@ Each property specified is merged into the JMeter properties file system.propert
         </build>
     [...]
 </project>
-+---+
 ```
 	
 <a id="8" />
@@ -269,7 +347,6 @@ Each property specified is merged into the JMeter properties file system.propert
 By default all properties specified in the settings above will be merged with any existing properties.  If you want them to be replaced instead you can do this by setting **&lt;propertiesReplacedByCustomFiles&gt;** to true (it is false by default).  Please think **very carefully** before doing this, the reason we merge properties by default is to ensure that all properties are merged into the latest valid versions of the properties files supplied with JMeter.  If you overwrite the properties files but are missing a property that is required by JMeter things will most likely break. 
 
 ```xml
-+---+
 <project>
     [...]
         <build>
@@ -277,12 +354,27 @@ By default all properties specified in the settings above will be merged with an
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>USE LAST VERSION</version>
+                    <version>3.3.0</version>
                     <executions>
+                        <!-- Generate JMeter configuration -->
+                        <execution>
+                            <id>configuration</id>
+                            <goals>
+                                <goal>configure</goal>
+                            </goals>
+                        </execution>
+                        <!-- Run JMeter tests -->
                         <execution>
                             <id>jmeter-tests</id>
                             <goals>
                                 <goal>jmeter</goal>
+                            </goals>
+                        </execution>
+                        <!-- Fail build on errors in test -->
+                        <execution>
+                            <id>jmeter-check-results</id>
+                            <goals>
+                                <goal>results</goal>
                             </goals>
                         </execution>
                     </executions>
@@ -294,7 +386,6 @@ By default all properties specified in the settings above will be merged with an
         </build>
     [...]
 </project>
-+---+
 ```
 
 <a id="9" />
@@ -304,7 +395,6 @@ By default all properties specified in the settings above will be merged with an
 This will allow you to set an absolute path to JMeter custom (test dependent) properties file.  This is the equivalent of setting " --addprop my.properties" on the command line.
 
 ```xml
-+---+
 <project>
     [...]
         <build>
@@ -312,12 +402,27 @@ This will allow you to set an absolute path to JMeter custom (test dependent) pr
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>USE LAST VERSION</version>
+                    <version>3.3.0</version>
                     <executions>
+                        <!-- Generate JMeter configuration -->
+                        <execution>
+                            <id>configuration</id>
+                            <goals>
+                                <goal>configure</goal>
+                            </goals>
+                        </execution>
+                        <!-- Run JMeter tests -->
                         <execution>
                             <id>jmeter-tests</id>
                             <goals>
                                 <goal>jmeter</goal>
+                            </goals>
+                        </execution>
+                        <!-- Fail build on errors in test -->
+                        <execution>
+                            <id>jmeter-check-results</id>
+                            <goals>
+                                <goal>results</goal>
                             </goals>
                         </execution>
                     </executions>
@@ -331,7 +436,6 @@ This will allow you to set an absolute path to JMeter custom (test dependent) pr
         </build>
     [...]
 </project>
-+---+
 ```
 <a id="10" />
 
@@ -340,7 +444,6 @@ This will allow you to set an absolute path to JMeter custom (test dependent) pr
 You can specify the directory where the .properties files are located in your file system (by default the plugin will assume they are in **${project.base.directory}/src/test/jmeter**)
 
 ```xml
-+---+
 <project>
     [...]
         <build>
@@ -348,12 +451,27 @@ You can specify the directory where the .properties files are located in your fi
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>USE LAST VERSION</version>
+                    <version>3.3.0</version>
                     <executions>
+                        <!-- Generate JMeter configuration -->
+                        <execution>
+                            <id>configuration</id>
+                            <goals>
+                                <goal>configure</goal>
+                            </goals>
+                        </execution>
+                        <!-- Run JMeter tests -->
                         <execution>
                             <id>jmeter-tests</id>
                             <goals>
                                 <goal>jmeter</goal>
+                            </goals>
+                        </execution>
+                        <!-- Fail build on errors in test -->
+                        <execution>
+                            <id>jmeter-check-results</id>
+                            <goals>
+                                <goal>results</goal>
                             </goals>
                         </execution>
                     </executions>
@@ -365,5 +483,4 @@ You can specify the directory where the .properties files are located in your fi
         </build>
     [...]
 </project>
-+---+
 ```

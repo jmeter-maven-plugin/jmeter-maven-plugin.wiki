@@ -3,7 +3,6 @@
 In the 2.x version of the JMeter Maven Plugin you can specify the version of JMeter to use via config. There is of course a caveat with this method, it assumes that the list of libraries required has not changed (If the list of libraries that JMeter has used changes see below).
 
 ```xml
-+---+
 <project>
     [...]
         <build>
@@ -11,12 +10,27 @@ In the 2.x version of the JMeter Maven Plugin you can specify the version of JMe
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>USE LAST VERSION</version>
+                    <version>3.3.0</version>
                     <executions>
+                        <!-- Generate JMeter configuration -->
+                        <execution>
+                            <id>configuration</id>
+                            <goals>
+                                <goal>configure</goal>
+                            </goals>
+                        </execution>
+                        <!-- Run JMeter tests -->
                         <execution>
                             <id>jmeter-tests</id>
                             <goals>
                                 <goal>jmeter</goal>
+                            </goals>
+                        </execution>
+                        <!-- Fail build on errors in test -->
+                        <execution>
+                            <id>jmeter-check-results</id>
+                            <goals>
+                                <goal>results</goal>
                             </goals>
                         </execution>
                     </executions>
@@ -28,7 +42,6 @@ In the 2.x version of the JMeter Maven Plugin you can specify the version of JMe
         </build>
     [...]
 </project>
-+---+
 ```
 
 If you don't want to modify your POM you can also pass in a JMeter version on the command line like so:
@@ -47,7 +60,6 @@ We will only ever support the current version of JMeter in code, if you want to 
 
 
 ```xml
-+---+
 <project>
     [...]
         <build>
@@ -55,12 +67,27 @@ We will only ever support the current version of JMeter in code, if you want to 
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>USE LAST VERSION</version>
+                    <version>3.3.0</version>
                     <executions>
+                        <!-- Generate JMeter configuration -->
+                        <execution>
+                            <id>configuration</id>
+                            <goals>
+                                <goal>configure</goal>
+                            </goals>
+                        </execution>
+                        <!-- Run JMeter tests -->
                         <execution>
                             <id>jmeter-tests</id>
                             <goals>
                                 <goal>jmeter</goal>
+                            </goals>
+                        </execution>
+                        <!-- Fail build on errors in test -->
+                        <execution>
+                            <id>jmeter-check-results</id>
+                            <goals>
+                                <goal>results</goal>
                             </goals>
                         </execution>
                     </executions>
@@ -89,7 +116,6 @@ We will only ever support the current version of JMeter in code, if you want to 
         </build>
     [...]
 </project>
-+---+
 ```
 
 Note that for example, if you need to modify the file used by JMeter HTML report, you can bundle the files in a jar following same layout as ApacheJMeter_config, and reference it instead of core ApacheJMeter_config.

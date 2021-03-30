@@ -19,7 +19,6 @@
 JMeter is capable of creating .jtl (an XML format) test results and csv test results.  By default this plugin uses the .csv format since version 2.6.0.  You can switch this to xml format if you prefer.
 
 ```xml
-+---+
 <project>
     [...]
         <build>
@@ -27,12 +26,27 @@ JMeter is capable of creating .jtl (an XML format) test results and csv test res
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>USE LAST VERSION</version>
+                    <version>3.3.0</version>
                     <executions>
+                        <!-- Generate JMeter configuration -->
+                        <execution>
+                            <id>configuration</id>
+                            <goals>
+                                <goal>configure</goal>
+                            </goals>
+                        </execution>
+                        <!-- Run JMeter tests -->
                         <execution>
                             <id>jmeter-tests</id>
                             <goals>
                                 <goal>jmeter</goal>
+                            </goals>
+                        </execution>
+                        <!-- Fail build on errors in test -->
+                        <execution>
+                            <id>jmeter-check-results</id>
+                            <goals>
+                                <goal>results</goal>
                             </goals>
                         </execution>
                     </executions>
@@ -44,10 +58,9 @@ JMeter is capable of creating .jtl (an XML format) test results and csv test res
         </build>
     [...]
 </project>
-+---+
 ```
 
-If you have enabled reports using the `<generateReports>true</generateReports>` configuration setting, this setting will be overridden!  See [Generating Reports](Generating-Reports) for more information.
+If you have enabled reports using the `<generateReports>true</generateReports>` configuration setting, this setting will be overridden!  See [Generating Reports](Generating-Reports.md) for more information.
 
 <a id="1" />
 
@@ -56,7 +69,6 @@ If you have enabled reports using the `<generateReports>true</generateReports>` 
 By default this plugin will add a timestamp to each results file that it generates.  If you do not want a timestamp added you can disable this behaviour by setting the **&lt;testResultsTimestamp&gt;** configuration setting to false.
 
 ```xml
-+---+
 <project>
     [...]
         <build>
@@ -64,12 +76,27 @@ By default this plugin will add a timestamp to each results file that it generat
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>USE LAST VERSION</version>
+                    <version>3.3.0</version>
                     <executions>
+                        <!-- Generate JMeter configuration -->
+                        <execution>
+                            <id>configuration</id>
+                            <goals>
+                                <goal>configure</goal>
+                            </goals>
+                        </execution>
+                        <!-- Run JMeter tests -->
                         <execution>
                             <id>jmeter-tests</id>
                             <goals>
                                 <goal>jmeter</goal>
+                            </goals>
+                        </execution>
+                        <!-- Fail build on errors in test -->
+                        <execution>
+                            <id>jmeter-check-results</id>
+                            <goals>
+                                <goal>results</goal>
                             </goals>
                         </execution>
                     </executions>
@@ -81,7 +108,6 @@ By default this plugin will add a timestamp to each results file that it generat
         </build>
     [...]
 </project>
-+---+
 ```
 
 <a id="2" />
@@ -91,7 +117,6 @@ By default this plugin will add a timestamp to each results file that it generat
 When **&lt;testResultsTimestamp&gt;** is set to true the default positioning of the timestamp is at the start of the results filename.  You can set the **&lt;appendResultsTimestamp&gt;** to true to make the plugin add the timestamp to the end of the results filename.
 
 ```xml
-+---+
 <project>
     [...]
         <build>
@@ -99,12 +124,27 @@ When **&lt;testResultsTimestamp&gt;** is set to true the default positioning of 
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>USE LAST VERSION</version>
+                    <version>3.3.0</version>
                     <executions>
+                        <!-- Generate JMeter configuration -->
+                        <execution>
+                            <id>configuration</id>
+                            <goals>
+                                <goal>configure</goal>
+                            </goals>
+                        </execution>
+                        <!-- Run JMeter tests -->
                         <execution>
                             <id>jmeter-tests</id>
                             <goals>
                                 <goal>jmeter</goal>
+                            </goals>
+                        </execution>
+                        <!-- Fail build on errors in test -->
+                        <execution>
+                            <id>jmeter-check-results</id>
+                            <goals>
+                                <goal>results</goal>
                             </goals>
                         </execution>
                     </executions>
@@ -116,7 +156,6 @@ When **&lt;testResultsTimestamp&gt;** is set to true the default positioning of 
         </build>
     [...]
 </project>
-+---+
 ```
 
 <a id="3" />
@@ -126,7 +165,6 @@ When **&lt;testResultsTimestamp&gt;** is set to true the default positioning of 
 The default format for the timestamp added to results filenames created by the plugin is a basic ISO_8601 date format (YYYMMDD).  You can modify the format of the timestamp by setting the **&lt;resultsFileNameDateFormat&gt;** configuration setting, we use a JodaTime DateTimeFormatter (See [http://joda-time.sourceforge.net/apidocs/org/joda/time/format/DateTimeFormat.html](http://joda-time.sourceforge.net/apidocs/org/joda/time/format/DateTimeFormat.html))
 
 ```xml
-+---+
 <project>
     [...]
         <build>
@@ -134,12 +172,27 @@ The default format for the timestamp added to results filenames created by the p
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>USE LAST VERSION</version>
+                    <version>3.3.0</version>
                     <executions>
+                        <!-- Generate JMeter configuration -->
+                        <execution>
+                            <id>configuration</id>
+                            <goals>
+                                <goal>configure</goal>
+                            </goals>
+                        </execution>
+                        <!-- Run JMeter tests -->
                         <execution>
                             <id>jmeter-tests</id>
                             <goals>
                                 <goal>jmeter</goal>
+                            </goals>
+                        </execution>
+                        <!-- Fail build on errors in test -->
+                        <execution>
+                            <id>jmeter-check-results</id>
+                            <goals>
+                                <goal>results</goal>
                             </goals>
                         </execution>
                     </executions>
@@ -151,7 +204,6 @@ The default format for the timestamp added to results filenames created by the p
         </build>
     [...]
 </project>
-+---+
 ```
 
 <a id="5" />
@@ -161,7 +213,6 @@ The default format for the timestamp added to results filenames created by the p
 By default all JMeter test result will be written to **${project.base.directory}/target/jmeter/results**.  You can modify this by setting the **`<resultsDirectory>`** to an explicit file location.
 
 ```xml
-+---+
 <project>
     [...]
         <build>
@@ -169,12 +220,27 @@ By default all JMeter test result will be written to **${project.base.directory}
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>USE LAST VERSION</version>
+                    <version>3.3.0</version>
                     <executions>
+                        <!-- Generate JMeter configuration -->
+                        <execution>
+                            <id>configuration</id>
+                            <goals>
+                                <goal>configure</goal>
+                            </goals>
+                        </execution>
+                        <!-- Run JMeter tests -->
                         <execution>
                             <id>jmeter-tests</id>
                             <goals>
                                 <goal>jmeter</goal>
+                            </goals>
+                        </execution>
+                        <!-- Fail build on errors in test -->
+                        <execution>
+                            <id>jmeter-check-results</id>
+                            <goals>
+                                <goal>results</goal>
                             </goals>
                         </execution>
                     </executions>
@@ -186,7 +252,6 @@ By default all JMeter test result will be written to **${project.base.directory}
         </build>
     [...]
 </project>
-+---+
 ```
 
 <a id="6" />
@@ -196,7 +261,6 @@ By default all JMeter test result will be written to **${project.base.directory}
 By default the this plugin will stop maven execution if any failures are found within the .jtl or .csv results file.  If you don't want the maven execution to stop you can tell the plugin to ignore failures using the **&lt;ignoreResultFailures&gt;** configuration setting.
 
 ```xml
-+---+
 <project>
     [...]
         <build>
@@ -204,20 +268,31 @@ By default the this plugin will stop maven execution if any failures are found w
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>USE LAST VERSION</version>
+                    <version>3.3.0</version>
                     <executions>
-                        <execution>
-                            <id>jmeter-tests</id>
-                            <goals>
-                                <goal>jmeter</goal>
-                            </goals>
-                        </execution>
-                        <execution>
-                            <id>jmeter-check-results</id>
-                            <goals>
-                                <goal>results</goal>
-                            </goals>
-                        </execution>
+                        <executions>
+                            <!-- Generate JMeter configuration -->
+                            <execution>
+                                <id>configuration</id>
+                                <goals>
+                                    <goal>configure</goal>
+                                </goals>
+                            </execution>
+                            <!-- Run JMeter tests -->
+                            <execution>
+                                <id>jmeter-tests</id>
+                                <goals>
+                                    <goal>jmeter</goal>
+                                </goals>
+                            </execution>
+                            <!-- Fail build on errors in test -->
+                            <execution>
+                                <id>jmeter-check-results</id>
+                                <goals>
+                                    <goal>results</goal>
+                                </goals>
+                            </execution>
+                        </executions>
                     </executions>
                     <configuration>
                         <ignoreResultFailures>true</ignoreResultFailures>
@@ -227,7 +302,6 @@ By default the this plugin will stop maven execution if any failures are found w
         </build>
     [...]
 </project>
-+---+
 ```
 
 <a id="7" />
@@ -237,7 +311,6 @@ By default the this plugin will stop maven execution if any failures are found w
 By default all JMeter output is printed to the console.  If you do not want to see all of the output generated by JMeter you can turn it off by setting the **&lt;suppressJMeterOutput&gt;** configurations setting to true.
 
 ```xml
-+---+
 <project>
     [...]
         <build>
@@ -245,12 +318,27 @@ By default all JMeter output is printed to the console.  If you do not want to s
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>USE LAST VERSION</version>
+                    <version>3.3.0</version>
                     <executions>
+                        <!-- Generate JMeter configuration -->
+                        <execution>
+                            <id>configuration</id>
+                            <goals>
+                                <goal>configure</goal>
+                            </goals>
+                        </execution>
+                        <!-- Run JMeter tests -->
                         <execution>
                             <id>jmeter-tests</id>
                             <goals>
                                 <goal>jmeter</goal>
+                            </goals>
+                        </execution>
+                        <!-- Fail build on errors in test -->
+                        <execution>
+                            <id>jmeter-check-results</id>
+                            <goals>
+                                <goal>results</goal>
                             </goals>
                         </execution>
                     </executions>
@@ -262,7 +350,6 @@ By default all JMeter output is printed to the console.  If you do not want to s
         </build>
     [...]
 </project>
-+---+
 ```
 
 <a id="8" />
@@ -272,7 +359,6 @@ By default all JMeter output is printed to the console.  If you do not want to s
 You can now use the **&lt;skipTests&gt;** configurations setting to make maven skip the performance tests.  Suggested configuration is as follows:
 
 ```xml
-+---+
 <project>
     [...]
         <build>
@@ -280,12 +366,27 @@ You can now use the **&lt;skipTests&gt;** configurations setting to make maven s
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>USE LAST VERSION</version>
+                    <version>3.3.0</version>
                     <executions>
+                        <!-- Generate JMeter configuration -->
+                        <execution>
+                            <id>configuration</id>
+                            <goals>
+                                <goal>configure</goal>
+                            </goals>
+                        </execution>
+                        <!-- Run JMeter tests -->
                         <execution>
                             <id>jmeter-tests</id>
                             <goals>
                                 <goal>jmeter</goal>
+                            </goals>
+                        </execution>
+                        <!-- Fail build on errors in test -->
+                        <execution>
+                            <id>jmeter-check-results</id>
+                            <goals>
+                                <goal>results</goal>
                             </goals>
                         </execution>
                     </executions>
@@ -297,7 +398,6 @@ You can now use the **&lt;skipTests&gt;** configurations setting to make maven s
         </build>
     [...]
 </project>
-+---+
 ```
 
 This will allow you to run:
@@ -314,7 +414,6 @@ By default this plugin will stop maven execution if any failures are found withi
 Below configuration will fail build only if error rate is higher than 1%.
 
 ```xml
-+---+
 <project>
     [...]
         <build>
@@ -322,14 +421,23 @@ Below configuration will fail build only if error rate is higher than 1%.
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>USE LAST VERSION</version>
+                    <version>3.3.0</version>
                     <executions>
+                        <!-- Generate JMeter configuration -->
+                        <execution>
+                            <id>configuration</id>
+                            <goals>
+                                <goal>configure</goal>
+                            </goals>
+                        </execution>
+                        <!-- Run JMeter tests -->
                         <execution>
                             <id>jmeter-tests</id>
                             <goals>
                                 <goal>jmeter</goal>
                             </goals>
                         </execution>
+                        <!-- Fail build on errors in test -->
                         <execution>
                             <id>jmeter-check-results</id>
                             <goals>
@@ -345,5 +453,4 @@ Below configuration will fail build only if error rate is higher than 1%.
         </build>
     [...]
 </project>
-+---+
 ```

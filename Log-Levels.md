@@ -13,7 +13,6 @@
 You can specify a root log level for debug purposes.
 
 ```xml
-+---+
 <project>
     [...]
         <build>
@@ -21,12 +20,27 @@ You can specify a root log level for debug purposes.
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>USE LAST VERSION</version>
+                    <version>3.3.0</version>
                     <executions>
+                        <!-- Generate JMeter configuration -->
+                        <execution>
+                            <id>configuration</id>
+                            <goals>
+                                <goal>configure</goal>
+                            </goals>
+                        </execution>
+                        <!-- Run JMeter tests -->
                         <execution>
                             <id>jmeter-tests</id>
                             <goals>
                                 <goal>jmeter</goal>
+                            </goals>
+                        </execution>
+                        <!-- Fail build on errors in test -->
+                        <execution>
+                            <id>jmeter-check-results</id>
+                            <goals>
+                                <goal>results</goal>
                             </goals>
                         </execution>
                     </executions>
@@ -38,7 +52,6 @@ You can specify a root log level for debug purposes.
         </build>
     [...]
 </project>
-+---+
 ```
 
 Setting the root log level will always override any settings for individual category log levels (as a result if the **&lt;overrideRootLogLevel&gt;** is set all category log levels set elsewhere will be ignored.
