@@ -70,11 +70,11 @@ mvn clean verify
 
 The jmeter-maven-plugin breaks the process of running JMeter tests up into multiple phases:
 
-| Maven Phase | Jmeter Maven Plugin Action | Description |
+| Maven Phase | Jmeter Maven Plugin Goal | Description |
 | --- | --- | --- |
-| Compile | Configure JMeter | This will download all required dependencies and configure a local instance of JMeter in a unique directory in your target directory to run your tests. |
-| Integration-Test | Run tests | This will run your tests using the locally configured instance of JMeter that was created in the Compile phase. |
-| Verify | Verify results | This will scan the results of your test run and work out if the build should fail. |
+| compile | configure | This will download all required dependencies and configure a local instance of JMeter in a unique directory in your target directory to run your tests. |
+| integration-test | jmeter | This will run your tests using the locally configured instance of JMeter that was created in the Compile phase. |
+| verify | results | This will scan the results of your test run and work out if the build should fail. |
 
 When JMeter is configured, the configuration is associated with the Execution ID.  This execution ID is then supplied by the other phases to ensure we run the correctly configured instance of JMeter.  Since we suggest an Execution ID of `configuration` in the above documentation, we default the expected Execution ID of the later phases to `configuration` as well.
 
@@ -109,12 +109,14 @@ It is important to understand the above when trying to run a specific goal on th
 If you have run your tests once, but you want to run them again you do not need to run the compile phase again, you can just run the jmeter goal.
 
 ```bash
-mvn jmeter:jmeter@configuration
+mvn jmeter:jmeter
 ```
 
-Notice that we have specified the Execution ID (in this case `configure`).  
+The jmeter goal will always use the `<selectedConfiguration>` specified in your POM to find a specific Jmeter configuration.  If you want to run the tests against a different configuration that you have already run the configuration goal for you can specify the configuration you want to use with the command:
 
-If you do not specify an Execution ID maven will set a default one of `default-cli`.  If you have not run the configure goal using this Execution ID the jmeter-maven-plugin will not be able to find a  valid JMeter configuration to use for the test run, which will cause it to fail.
+```bash
+mvn jmeter:jmeter -DselectConfiguration=configuration
+```
 
 ## Running the JMeter GUI
 
@@ -124,9 +126,9 @@ It is possible to run the JMeter GUI by using the following command:
 mvn jmeter:configure jmeter:gui
 ```
 
-Note that since an Execution ID has not been specified, both of the above commands will use the default maven specified Execution ID of `default-cli`.
+The `jmeter:gui` goal uses the current Execution ID to set its selected configuration instead of the `selectConfiguration` property.  This is because it is designed to run in isolation without any configuration in your POM.xml.  Since no Execution IDs have been specified in the above example both commands will use the default Maven Execution ID of `default-cli` 
 
-If you want to start the GUI up using a specific configuration you can specify the associated Execution ID. If we assume that we have already run the compile phase using the above configuration and we want to load that up into the GUI we can specify the Excution ID configured in our POM.
+If you want to start the GUI up using a specific configuration you can specify the associated Execution ID. If we assume that we have already run the configure goal using an Execution ID of `configuration` specified in our POM.xml, to load the GUI we would run the following:
 
 ```bash
 mvn jmeter:gui@configuration
