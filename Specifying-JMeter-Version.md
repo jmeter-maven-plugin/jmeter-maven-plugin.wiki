@@ -1,6 +1,6 @@
 ### Specifying JMeter Version
 
-In the 2.x version of the JMeter Maven Plugin you can specify the version of JMeter to use via config. There is of course a caveat with this method, it assumes that the list of libraries required has not changed (If the list of libraries that JMeter has used changes see below).
+In the 3.x.x version of the JMeter Maven Plugin you can specify the version of JMeter to use via config. There is of course a caveat with this method, it assumes that the list of libraries required has not changed (If the list of libraries that JMeter has used changes see below).
 
 ```xml
 <project>
