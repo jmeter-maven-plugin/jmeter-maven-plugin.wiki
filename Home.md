@@ -5,7 +5,7 @@
 [![Javadocs](https://www.javadoc.io/badge/com.lazerycode.jmeter/jmeter-maven-plugin.svg)](https://www.javadoc.io/doc/com.lazerycode.jmeter/jmeter-maven-plugin)
 [![JitPack](https://jitpack.io/v/jmeter-maven-plugin/jmeter-maven-plugin.svg)](https://jitpack.io/#jmeter-maven-plugin/jmeter-maven-plugin)
 
-This plugin requires **JDK 8**, Maven **3.5.2** and uses **Apache JMeter 5.2.1**.
+This plugin requires >= **JDK 8**, Maven >= **3.5.2** and uses **Apache JMeter 5.5**.
 
 See the [CHANGELOG](https://github.com/jmeter-maven-plugin/jmeter-maven-plugin/blob/master/CHANGELOG.md) for change information.  
 
