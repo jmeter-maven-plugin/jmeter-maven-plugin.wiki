@@ -9,7 +9,7 @@ You can add any additional Java libraries to JMeter's lib/ directory by using th
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>3.4.0</version>
+                    <version>3.6.0</version>
                     <executions>
                         <!-- Generate JMeter configuration -->
                         <execution>
@@ -63,7 +63,7 @@ You can add any additional Java libraries to JMeter's lib/ext directory by using
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>3.4.0</version>
+                    <version>3.6.0</version>
                     <executions>
                         <!-- Generate JMeter configuration -->
                         <execution>
@@ -115,7 +115,7 @@ You can add any additional Java libraries to JMeter's lib/junit directory by usi
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>3.4.0</version>
+                    <version>3.6.0</version>
                     <executions>
                         <!-- Generate JMeter configuration -->
                         <execution>
@@ -162,7 +162,7 @@ You may face issues with some broken dependencies of a used extension. To fix it
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>3.4.0</version>
+                    <version>3.6.0</version>
                     <executions>
                         <!-- Generate JMeter configuration -->
                         <execution>

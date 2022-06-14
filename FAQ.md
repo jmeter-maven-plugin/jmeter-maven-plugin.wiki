@@ -14,7 +14,7 @@ In version 2.x of the jmeter-maven-plugin we are now using the maven phases and 
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>3.4.0</version>
+                    <version>3.6.0</version>
                     <executions>
                         <execution>
                             <id>jmeter-tests</id>
@@ -47,7 +47,7 @@ In version 2.x of the jmeter-maven-plugin we are now using the maven phases and 
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>3.4.0</version>
+                    <version>3.6.0</version>
                     <executions>
                         <!-- Generate JMeter configuration -->
                         <execution>
@@ -93,7 +93,7 @@ or
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>3.4.0</version>
+                    <version>3.6.0</version>
                     <executions>
                         <!-- Generate JMeter configuration -->
                         <execution>

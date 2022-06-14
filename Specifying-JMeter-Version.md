@@ -10,7 +10,7 @@ In the 3.x.x version of the JMeter Maven Plugin you can specify the version of J
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>3.4.0</version>
+                    <version>3.6.0</version>
                     <executions>
                         <!-- Generate JMeter configuration -->
                         <execution>
@@ -67,7 +67,7 @@ We will only ever support the current version of JMeter in code, if you want to 
                 <plugin>
                     <groupId>com.lazerycode.jmeter</groupId>
                     <artifactId>jmeter-maven-plugin</artifactId>
-                    <version>3.4.0</version>
+                    <version>3.6.0</version>
                     <executions>
                         <!-- Generate JMeter configuration -->
                         <execution>

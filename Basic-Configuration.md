@@ -10,7 +10,7 @@ Add the plugin to the build section of your **pom.xml** (Best practice is to def
                 <plugin>
                 <groupId>com.lazerycode.jmeter</groupId>
                 <artifactId>jmeter-maven-plugin</artifactId>
-                <version>3.4.0</version>
+                <version>3.6.0</version>
                 <executions>
                     <!-- Generate JMeter configuration -->
                     <execution>
