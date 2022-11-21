@@ -3,6 +3,7 @@
 * [How To &lt;overrideRootLogLevel&gt;](#1)
 * [Advanced Log Configuration](#2)
 * [Individual Log Levels](#3)
+* [Set the log directory](#4)
 
 ***
 
@@ -67,3 +68,16 @@ If you add a "log4j2.xml" into the `<confFilesDirectory>` (defaults to **${proje
 ## Individual Log Levels
 
 You can override individual log levels by setting them in your jmeter.properties file.  If you want to override them in the POM have a look at Adding [Additional Properties To **&lt;propertiesJMeter&gt;**](Modifying-Properties#wiki-1).
+
+<a id="4" />
+
+## Set the log directory
+
+By default the log directory is `${project.build.directory}/jmeter/logs`. If you want another directory, you can now specify where logs are saved using the `<logsDirectory>` tag.
+
+E.g. : Set the log file in the **results** directory
+```xml
+<configuration>
+    <logsDirectory>${project.build.directory}/jmeter/results</logsDirectory>
+</configuration>
+```
