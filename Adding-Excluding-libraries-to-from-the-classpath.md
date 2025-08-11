@@ -205,3 +205,15 @@ You may face issues with some broken dependencies of a used extension. To fix it
     [...]
 </project>
 ```
+## Adding jar's to the new /lib directory NOT in a MAVEN repo
+If you **add a library NOT in a MAVEN repo**, you could declare the relative path to your library in the JMeter script &gt; Test Plan &gt; Add a directory or jar to classpath.
+
+Put the library in the directory e.g:<code>src/test/jmeter/lib/my-lib-1.0.jar</code> (create a new sub directory lib to put your library)<br/> 
+When the JMeter maven plugin will start, it create a new directory for Apache JMeter<br/>
+E.g: user.dir=target/fbe2d80a-6e9f-406a-a0bc-4fb5d070fde7/jmeter/bin<br/>
+And all files and sub directories in the <code>src/test/jmeter</code> will be copied in <code>target/jmeter/testsFiles</code><br/>
+so the library will be <code>target/jmeter/testFiles/lib/my-lib-1.0.jar</code> =&gt; in the no standard lib directory.<br/>
+The relative path to declare at "Test Plan &gt; Add a directory or jar to classpath" is <br/>
+<code>../../../jmeter/testFiles/lib/my-lib-1.0.jar</code><br/>
+
+Without "JMeter Maven Plugin" directly in JMeter, if you want to test code that call function in your library the easiest way is to add the library in <JMETER_HOME>/lib (my-lib-v1.0.jar) and when all is ok, copy the library my-lib-v1.0.jar in the maven standard directory <code>src/test/jmeter</code> or add a new sub directory lib <code>src/test/jmeter/lib</code>
