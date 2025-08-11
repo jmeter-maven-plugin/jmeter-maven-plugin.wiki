@@ -205,7 +205,7 @@ You may face issues with some broken dependencies of a used extension. To fix it
     [...]
 </project>
 ```
-## Adding jar's to the new /lib directory NOT in a MAVEN repo
+## Adding jar NOT in a MAVEN repo to the new /lib directory and declare the relative path in "Test Plan" 
 If you **add a library NOT in a MAVEN repo**, you could declare the relative path to your library in the JMeter script &gt; Test Plan &gt; Add a directory or jar to classpath.
 
 Put the library in the directory e.g:<code>src/test/jmeter/lib/my-lib-1.0.jar</code> (create a new sub directory lib to put your library)<br/> 
